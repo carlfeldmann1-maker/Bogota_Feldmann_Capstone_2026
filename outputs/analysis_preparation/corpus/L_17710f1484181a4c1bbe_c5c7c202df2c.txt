@@ -1,0 +1,23 @@
+Living in Bogotá at 24 is a beautiful, dizzying ride of constant movement, rich cultural layers, and unpredictable weather. Perched high in the Andes at an altitude of $h \approx 2640$ meters above sea level, the city has a chilly, moody climate where the daily temperature $T$ behaves like a volatile variable:
+
+$$
+T \in [8^\circ\text{C}, 20^\circ\text{C}]
+$$
+
+depending entirely on whether the midday sun decides to pierce through the stubborn gray clouds. My day usually starts in Chapinero Alto, a bohemian, hilly neighborhood where historic brick houses blend with modern high-rises and towering eucalyptus trees. I grab a flat white at one of the neighborhood's many specialty coffee shops, keeping a loose mental budget of my daily caffeine expenses where my total cost $C$ for $n$ cups of specialty coffee priced at $P \approx 8500 \text{ COP}$ is:
+
+$$
+C = n \times P
+$$
+
+From there, I navigate the urban jungle to get to my university classes or remote work sessions, feeling the distinct energy of a city that never really sleeps.
+
+Getting around this sprawling metropolis is an art form in itself. The city is laid out on a grid, with *Calles* running east-west up into the mountains and *Carreras* running north-south, making navigation intuitive even when the traffic is chaotic. If I take the TransMilenio buses or ride my bike along Carrera 7, I always have to factor in the unpredictable commute. We jokingly calculate our travel time $t$ in minutes as a function of distance $d$ in kilometers, plus a highly volatile traffic delay factor $\theta$:
+
+$$
+t(d) = 3.5d + \theta
+$$
+
+where $\theta$ can range from $10$ minutes on a clear morning to $60$ minutes during a sudden Andean downpour. Despite the traffic, my absolute favorite weekly ritual is the Sunday *Ciclovía*. Every weekend, the city closes over $120\text{ km}$ of main avenues to cars, handing the streets over to cyclists, runners, and street vendors selling freshly squeezed orange juice and *salpicón*. It is a liberating experience that showcases the active, resilient spirit of the *Bogotanos*.
+
+When the sun sets, my social life revolves around a few key cultural pockets. I love spending Friday afternoons in Teusaquillo, hanging out along the grassy divide of the Parkway, where my friends and I sit on the grass, play acoustic guitars, and drink local craft beers. As night falls, Chapinero—or "Chapi," as we affectionately call it—becomes our playground. We might start with dinner in the trendy gastro-zone of Quinta Camacho, and then dance the night away at one of the electronic clubs in Chapinero Bajo or the legendary, multi-room labyrinth of Theatron. On Saturdays, we often crave a slower pace, heading north to the cobblestone streets of Usaquén for its artisan flea market, or taking a grueling hike up the steps of Monserrate. Climbing those $1605$ steps to the sanctuary at $3152$ meters is a physical challenge that leaves us gasping for oxygen, but looking down at the endless sea of city lights stretching out across the savanna makes you fall in love with this chaotic mountain home all over again.

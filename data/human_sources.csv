@@ -1,0 +1,15 @@
+﻿id,city,source_type,source_url,date_collected,perspective,language
+H001,"Bogotá, Colombia",Reddit,https://www.reddit.com/r/Bogota/comments/1xd3197/es_buen_salario_para_vivir/,2026-10-23 00:00:00,Local resident,Spanish
+H002,"Bogotá, Colombia",Reddit,https://www.reddit.com/r/Bogota/comments/1xcxu0b/me_da_tiempo_de_conocer_algo_en_8h/,2026-10-23 00:00:00,Unknown,Spanish
+H003,"Bogotá, Colombia",Wikipedia,https://en.wikipedia.org/wiki/Bogot%C3%A1,2026-10-25 00:00:00,Unknown,English
+H004,"Bogotá, Colombia",Wikivoyage,https://en.wikivoyage.org/wiki/Bogot%C3%A1,2026-10-25 00:00:00,Unknown,English
+H005,"Bogotá, Colombia",Tourism website,https://wikitravel.org/en/Bogot%C3%A1,2026-10-25 00:00:00,Unknown,English
+H006,"Bogotá, Colombia",Britannica,https://www.britannica.com/place/Bogota,2026-10-25 00:00:00,Unknown,English
+H007,"Bogotá, Colombia",Tourism website,https://colombia.travel/en/bogota,2026-10-25 00:00:00,Unknown,English
+H008,"Bogotá, Colombia",Reuters,https://www.reuters.com/city-memo/bogota-like-local-2025-03-29/,2026-10-27 00:00:00,Local resident,English
+H009,"Bogotá, Colombia",Travel Blog,https://www.wendyperrin.com/destination/insiders-guide-bogota-colombia/,2026-10-27 00:00:00,Unknown,English
+H010,"Bogotá, Colombia",Trip Advisor,https://www.tripadvisor.com/ShowUserReviews-g294074-r66205264-Bogota.html,2026-10-27 00:00:00,Unknown,English
+H011,"Bogotá, Colombia",Trip Advisor,https://www.tripadvisor.com/ShowUserReviews-g294074-r63401488-Bogota.html,2026-10-27 00:00:00,Tourist,English
+H012,"Bogotá, Colombia",Trip Advisor,https://www.tripadvisor.com/ShowUserReviews-g294074-r62038933-Bogota.html,2026-10-27 00:00:00,Tourist,English
+H013,"Bogotá, Colombia",Trip Advisor,https://www.tripadvisor.com/ShowUserReviews-g294074-r52432237-Bogota.html,2026-10-27 00:00:00,Tourist,English
+H014,"Bogotá, Colombia",Trip Advisor,https://www.tripadvisor.com/ShowUserReviews-g294074-r50007892-Bogota.html,2026-10-27 00:00:00,Local resident,English

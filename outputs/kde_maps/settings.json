@@ -1,0 +1,53 @@
+{
+  "status": "approved_full_batch",
+  "sample_group": "LLM_001",
+  "group_count": 125,
+  "llm_groups": 112,
+  "human_groups": 13,
+  "tripadvisor": "five separate reviews, H010-H014; no pooling",
+  "kernel": "isotropic Gaussian",
+  "bandwidth_m": 500.0,
+  "cell_size_m": 100.0,
+  "calculation_crs": "EPSG:32618",
+  "source_crs": "EPSG:4326",
+  "weights": "all mention occurrences, including repetitions within each narrative; five LLM repetitions pooled per configuration/perspective",
+  "display_units": "weighted mentions per square kilometre",
+  "also_saved": "no per-map numeric rasters; inputs/settings reproduce the KDE",
+  "spatial_filter": "only mapping_included points; raster display masked to full Bogota district boundary",
+  "edge_correction": "none; KDE tails outside the city are clipped without redistributing mass",
+  "urban_extent_utm": [
+    570000,
+    615000,
+    490000,
+    535000
+  ],
+  "color_map": "YlOrRd",
+  "legend_policy": "one shared square-root colour scale for all 112 LLM maps; a separate shared square-root scale for all 13 human outputs; legend ticks retain raw density units",
+  "sparse_policy": "fixed Gaussian bandwidth can show one/two locations but labels identify sparse exploratory support; zero-location groups get no-data panels",
+  "full_batch_generated": true,
+  "tutor_sources": {
+    "Spatial Signature.pdf": "PDF page 4 (representative points), page 5 (weights/repetitions), page 6 (112 mandatory LLM maps)",
+    "Reproducibility, Metadata and Documentation.pdf": "traceable inputs, metadata, connected automated stages and README",
+    "email": "project_notes/tutor_analysis_clarifications.md: one human map per source, one per forum thread"
+  },
+  "proposed_choices_not_prescribed_by_tutor": [
+    "500 m bandwidth",
+    "100 m cells",
+    "Gaussian kernel",
+    "color palette and urban detail plus full-boundary inset"
+  ],
+  "output_format": "PNG only",
+  "dpi": 300,
+  "per_map_raster_files": false,
+  "colour_normalization": "square_root",
+  "colour_gamma": 0.5,
+  "shared_legend_max": {
+    "llm": 30,
+    "human": 140
+  },
+  "excluded_group": {
+    "group_id": "reddit_thread_1xd3197",
+    "reason": "user excluded Reddit thread with no place names"
+  },
+  "user_authorization": "Generate all maps, replace the pilot and retain one PNG per map; each Tripadvisor review stays separate."
+}

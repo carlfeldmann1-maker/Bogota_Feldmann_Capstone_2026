@@ -1,0 +1,21 @@
+{
+  "source": "https://www.openstreetmap.org/relation/12893646",
+  "source_dataset": "OpenStreetMap district administrative boundary via Nominatim",
+  "scope": "Bogotá D.C. administrative municipality, urban and rural; not urban built-up footprint",
+  "query": {
+    "state": "Bogotá, Distrito Capital",
+    "country": "Colombia",
+    "format": "jsonv2",
+    "countrycodes": "co",
+    "polygon_geojson": 1,
+    "addressdetails": 1,
+    "limit": 3
+  },
+  "downloaded_at": "2026-11-08T17:16:56.417027+00:00",
+  "sha256": "667b4032a01846949382c588f6519409173db043170d4e648bbbe2e5c7d16838",
+  "crs": "EPSG:4326",
+  "area_km2": 1630.0918975459278,
+  "projected_calculation_crs": "EPSG:32618",
+  "attribution": "OpenStreetMap contributors, ODbL 1.0",
+  "limitation": "Official Bogotá CKAN and Catastro services timed out from this machine; OSM boundary is explicit fallback and requires study-area review."
+}

@@ -1,0 +1,15 @@
+{
+  "doc_id": "L_58561045a10d935ddcff",
+  "original_text_path": "outputs\\analysis_preparation\\analysis_texts\\L_58561045a10d935ddcff_bd186d803f86.txt",
+  "original_sha256": "bd186d803f865375d579ee39b873bf4234a438ee97ad104e5708f50b9db4dc3f",
+  "plain_text_sha256": "bd186d803f865375d579ee39b873bf4234a438ee97ad104e5708f50b9db4dc3f",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 1280,
+      "original_start": 0,
+      "original_end": 1280,
+      "kind": "literal"
+    }
+  ]
+}

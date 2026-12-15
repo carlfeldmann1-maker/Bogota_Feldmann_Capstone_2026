@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-15T19:02:38.470412+00:00",
+  "png_maps": 125,
+  "llm_maps": 112,
+  "human_outputs": 13,
+  "colour_normalization": "square_root",
+  "colour_gamma": 0.5,
+  "densities_unchanged_from_linear_batch": true,
+  "density_maps": 124,
+  "no_local_point_panels": 1,
+  "sparse_exploratory_maps": 3,
+  "mapped_occurrences_conserved": 11129,
+  "rendered_document_membership": 573,
+  "excluded_zero_place_thread": "H001 / reddit_thread_1xd3197",
+  "checks": [
+    "source fingerprints",
+    "five repetitions per LLM group",
+    "individual Tripadvisor membership and weights",
+    "all 11129 mapped occurrences conserved",
+    "no invented empty-source points",
+    "PNG decoding, dimensions, 300 dpi and hashes",
+    "one PNG per group, no PDFs or numeric rasters",
+    "fixed comparison scales without peak clipping",
+    "city coordinate coverage",
+    "analytic Gaussian value and mass",
+    "duplicate-location weight equivalence",
+    "superseded pilot plot removal",
+    "square-root normalization and inverse retain actual density units",
+    "unchanged per-map peaks, counts, limits and filenames versus previous linear-colour batch",
+    "replacement image hashes"
+  ],
+  "visual_qa": "passed representative inspection of LLM_001, LLM_003, H005, H011 and H014; square-root legends readable, dense and sparse sources and empty panel checked",
+  "limitations": [
+    "Best-fit and representative points can create artificial peaks.",
+    "No boundary edge correction.",
+    "Raw counts reflect different narrative lengths. Human and LLM colour scales differ; compare numeric legends.",
+    "Sparse-source kernels are exploratory; H014 has no estimated surface."
+  ]
+}

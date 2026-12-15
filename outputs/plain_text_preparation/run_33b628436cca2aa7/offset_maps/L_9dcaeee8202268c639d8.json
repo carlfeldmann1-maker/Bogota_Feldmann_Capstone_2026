@@ -1,0 +1,57 @@
+{
+  "doc_id": "L_9dcaeee8202268c639d8",
+  "original_text_path": "outputs\\analysis_preparation\\corpus\\L_9dcaeee8202268c639d8_3ea10e8f5b80.txt",
+  "original_sha256": "3ea10e8f5b8061c1a157035b45401f8e97c9d2f29898d05a057823e2cbff6e27",
+  "plain_text_sha256": "6fa5d9fbd7835cbb633c6a70a236c48a4db0a7020fff19eecde6353594ac2c47",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 163,
+      "original_start": 0,
+      "original_end": 163,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 163,
+      "plain_end": 168,
+      "original_start": 164,
+      "original_end": 169,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 168,
+      "plain_end": 175,
+      "original_start": 175,
+      "original_end": 182,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 175,
+      "plain_end": 1957,
+      "original_start": 184,
+      "original_end": 1966,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1957,
+      "plain_end": 1960,
+      "original_start": 1967,
+      "original_end": 1970,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1960,
+      "plain_end": 1971,
+      "original_start": 1976,
+      "original_end": 1987,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1971,
+      "plain_end": 3611,
+      "original_start": 1989,
+      "original_end": 3629,
+      "kind": "literal"
+    }
+  ]
+}

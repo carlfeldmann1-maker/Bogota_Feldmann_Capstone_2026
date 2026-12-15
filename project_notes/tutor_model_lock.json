@@ -1,0 +1,11 @@
+{
+  "model_id": "gliner-community/gliner_medium-v2.5",
+  "model_revision": "88c3b98b57ad5e7d66fb209ed61c53f4b1fd05da",
+  "local_snapshot_path": "C:\\Users\\carlf\\.cache\\huggingface\\hub\\models--gliner-community--gliner_medium-v2.5\\snapshots\\88c3b98b57ad5e7d66fb209ed61c53f4b1fd05da",
+  "encoder_id": "microsoft/deberta-v3-base",
+  "encoder_revision": "8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+  "local_encoder_path": "C:\\Users\\carlf\\.cache\\huggingface\\hub\\models--microsoft--deberta-v3-base\\snapshots\\8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+  "format": "original_fp32_pytorch_weights",
+  "spacy_model": "en_core_web_lg",
+  "network_purpose": "Public package/model downloads only; no corpus text uploaded."
+}

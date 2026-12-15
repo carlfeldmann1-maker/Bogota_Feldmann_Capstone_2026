@@ -1,0 +1,29 @@
+{
+  "doc_id": "L_0633fe50cd986d1515b9",
+  "original_text_path": "outputs\\analysis_preparation\\corpus\\L_0633fe50cd986d1515b9_1a3cef1d3a9c.txt",
+  "original_sha256": "1a3cef1d3a9cb23ba4c87399806f416ff38c42fc7b8f87d99b79df15cc9787ed",
+  "plain_text_sha256": "e4ecdeb7fe35b0c8c2cafef62fa6bf5f4cd175d11a1778b2254e965aad06c04c",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 311,
+      "original_start": 0,
+      "original_end": 311,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 311,
+      "plain_end": 316,
+      "original_start": 312,
+      "original_end": 317,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 316,
+      "plain_end": 3324,
+      "original_start": 318,
+      "original_end": 3326,
+      "kind": "literal"
+    }
+  ]
+}

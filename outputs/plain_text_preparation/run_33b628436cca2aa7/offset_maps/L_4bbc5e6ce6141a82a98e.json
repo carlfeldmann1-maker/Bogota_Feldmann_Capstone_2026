@@ -1,0 +1,113 @@
+{
+  "doc_id": "L_4bbc5e6ce6141a82a98e",
+  "original_text_path": "outputs\\analysis_preparation\\corpus\\L_4bbc5e6ce6141a82a98e_9f8adf6f3ebd.txt",
+  "original_sha256": "9f8adf6f3ebde3f4af7ba5f621fe625bc5494bf63c7ee231017f7b6cde3d3b39",
+  "plain_text_sha256": "2581def407789fe26133a7b971d1f3249548c2e21c96f13cb33a5e1bc8148365",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 122,
+      "original_start": 0,
+      "original_end": 122,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 122,
+      "plain_end": 124,
+      "original_start": 123,
+      "original_end": 125,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 124,
+      "plain_end": 125,
+      "original_start": 125,
+      "original_end": 132,
+      "kind": "replacement"
+    },
+    {
+      "plain_start": 125,
+      "plain_end": 131,
+      "original_start": 132,
+      "original_end": 138,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 131,
+      "plain_end": 138,
+      "original_start": 144,
+      "original_end": 151,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 138,
+      "plain_end": 213,
+      "original_start": 153,
+      "original_end": 228,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 213,
+      "plain_end": 214,
+      "original_start": 229,
+      "original_end": 230,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 214,
+      "plain_end": 247,
+      "original_start": 231,
+      "original_end": 264,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 247,
+      "plain_end": 249,
+      "original_start": 265,
+      "original_end": 267,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 249,
+      "plain_end": 250,
+      "original_start": 268,
+      "original_end": 273,
+      "kind": "replacement"
+    },
+    {
+      "plain_start": 250,
+      "plain_end": 251,
+      "original_start": 279,
+      "original_end": 280,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 251,
+      "plain_end": 1986,
+      "original_start": 282,
+      "original_end": 2017,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1986,
+      "plain_end": 1989,
+      "original_start": 2018,
+      "original_end": 2021,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1989,
+      "plain_end": 2000,
+      "original_start": 2027,
+      "original_end": 2038,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 2000,
+      "plain_end": 3558,
+      "original_start": 2040,
+      "original_end": 3598,
+      "kind": "literal"
+    }
+  ]
+}

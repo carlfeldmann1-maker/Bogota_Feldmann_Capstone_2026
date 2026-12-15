@@ -1,0 +1,99 @@
+{
+  "doc_id": "L_0b5038cefaf3e19a8e5b",
+  "original_text_path": "outputs\\analysis_preparation\\corpus\\L_0b5038cefaf3e19a8e5b_e3b5b38843b4.txt",
+  "original_sha256": "e3b5b38843b46b88cfa6e9bc48f9c0e2f6deea7c87b9d82ebf270893e7eedb75",
+  "plain_text_sha256": "e6355b796133092f382006d6cd08f91d17e6474d4d337fbda03fbe8342a1364e",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 352,
+      "original_start": 0,
+      "original_end": 352,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 352,
+      "plain_end": 357,
+      "original_start": 353,
+      "original_end": 358,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 357,
+      "plain_end": 366,
+      "original_start": 359,
+      "original_end": 368,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 366,
+      "plain_end": 371,
+      "original_start": 369,
+      "original_end": 374,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 371,
+      "plain_end": 3555,
+      "original_start": 375,
+      "original_end": 3559,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3555,
+      "plain_end": 3557,
+      "original_start": 3560,
+      "original_end": 3562,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3557,
+      "plain_end": 3558,
+      "original_start": 3563,
+      "original_end": 3568,
+      "kind": "replacement"
+    },
+    {
+      "plain_start": 3558,
+      "plain_end": 3559,
+      "original_start": 3574,
+      "original_end": 3575,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3559,
+      "plain_end": 3561,
+      "original_start": 3577,
+      "original_end": 3579,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3561,
+      "plain_end": 3563,
+      "original_start": 3580,
+      "original_end": 3582,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3563,
+      "plain_end": 3564,
+      "original_start": 3583,
+      "original_end": 3588,
+      "kind": "replacement"
+    },
+    {
+      "plain_start": 3564,
+      "plain_end": 3565,
+      "original_start": 3594,
+      "original_end": 3595,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3565,
+      "plain_end": 3778,
+      "original_start": 3597,
+      "original_end": 3810,
+      "kind": "literal"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "llm_documents": 1440,
+  "human_documents": 14,
+  "configurations": 18,
+  "perspectives": 16,
+  "repetitions": 5,
+  "normalization": {
+    "places": {
+      "exclude": 4737,
+      "retain": 16767,
+      "hold": 261,
+      "literal": 903
+    },
+    "entities": {
+      "retain": 7282,
+      "exclude": 1395,
+      "hold": 240,
+      "literal": 1376
+    }
+  },
+  "policy": "Previously reviewed sets preserved. New unambiguous aliases and context rules applied. Unmatched explicit names are grouped by spelling. Unresolved referents are withheld in an audit queue."
+}

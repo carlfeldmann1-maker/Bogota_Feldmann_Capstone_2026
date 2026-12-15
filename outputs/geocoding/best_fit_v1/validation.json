@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-15T16:51:09.142825+00:00",
+  "original_mentions_preserved": 11954,
+  "prior_mapped_mentions_preserved": 10390,
+  "reconsidered_detection_mentions": 103,
+  "target_mentions_reviewed": 928,
+  "mapped_mentions": 11129,
+  "checks": [
+    "input fingerprints",
+    "all prior accepted text/metadata preserved",
+    "all prior mapped and excluded rows preserved",
+    "all 103 uncertain detections accounted for",
+    "exact text hashes/spans and no overlap",
+    "inside-city coordinates",
+    "coordinate consistency by spatial identity",
+    "explicit best-fit confidence and proxy labels",
+    "per-document and per-group frequency conservation",
+    "all 574 documents and 122 map groups retained",
+    "known misleading namesakes rejected",
+    "street number and Sur-qualifier parsing"
+  ],
+  "limitation": "These checks establish data integrity, not geographic accuracy of inferred primary branches or approximate anchors."
+}

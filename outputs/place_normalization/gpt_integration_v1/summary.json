@@ -1,0 +1,40 @@
+{
+  "processed_at": "2026-11-10T12:27:35.895755+01:00",
+  "gpt_mentions": 14999,
+  "gpt_decisions": {
+    "exclude_target": 3001,
+    "approve": 11232,
+    "reject": 304,
+    "uncertain": 180,
+    "covered_by_existing": 282
+  },
+  "preserved_approved_occurrences": 11555,
+  "preserved_canonical_identities": 1030,
+  "new_approved_gpt_occurrences": 353,
+  "combined_accepted_occurrences": 11908,
+  "combined_canonical_identities": 1089,
+  "new_canonical_identities": 59,
+  "unresolved_name_forms": 100,
+  "unresolved_gpt_occurrences": 180,
+  "all_existing_approved_preserved": true,
+  "old_geocoding_outputs_modified": false,
+  "input_fingerprints": {
+    "outputs\\gpt_required_place_extraction\\run_14ab26a26baf4cbf\\mentions.csv": "6dec0ee314acaafeebf393806a4587ff56ed8c42640ea6a378fc079f04b09b65",
+    "outputs\\gpt_required_place_extraction\\run_14ab26a26baf4cbf\\documents.csv": "7221040f5dc1fc77444c5cba70112f9c585747886b345f0dcabc32194ed26fb6",
+    "outputs\\place_normalization\\review_v1\\reviewed_mentions.csv": "84faaeaddc7cfaa75e415c3248937fdd05fa756e5abad4340f816add812f9b4b",
+    "outputs\\place_normalization\\review_v1\\canonical_places.csv": "8d6678e8f41ef01c4400fb708dd46aa1bce141a2a4493af34d7d3c3c14ca5cbf",
+    "outputs\\place_normalization\\review_v1\\original_review_files\\place_register.csv": "fec25573d881f2ad86e59f588c3fd3cddd84881ab97c30873e3e5c1cc5c984c5",
+    "project_notes\\place_review_plan.json": "1b00ceb8541b1dadeacdbc4e41c2071879f5bf9a9934beef5f1a79b8c56a5675",
+    "project_notes\\gpt_place_normalization_plan.json": "88031bdda9aa6d0f35c9f8194a4baa7ad7c59808035c2410d92f64475397f428",
+    "outputs\\place_normalization\\gpt_integration_v1\\manual_gpt_decisions.csv": "8803ea89c308d56736ec3981d38eff72f509ad2a199b0f823389ae38bf137d36",
+    "project_notes\\normalize_required_places.py": "8824eacbb9f3c033b2ca6f2976dc612ae62a24fec6e2bd4f4fb3ce4d72354f51",
+    "project_notes\\normalize_gpt_places.py": "013a49f2613592043597fdb8e1feac4564ae3c1f877e958748d691e9a13d9a84",
+    "project_notes\\lourdes_salitre_context_review.json": "7766c4f0d2b9a94430c5e2349ea52e89fc044d425fe30247f234a3b3705a76f3"
+  },
+  "limitations": [
+    "This is contextual assistant/rule-based normalization, not independent factual or coordinate validation.",
+    "Previously accepted mentions are preserved even when GPT omitted them; this is an integrated evidence inventory, not pure GPT recall.",
+    "New normalized places still require geographic eligibility and coordinate work; old geocoding is not silently assigned to new occurrences.",
+    "Ambiguous chains, historical extents and institution versus area references remain explicit where unsupported."
+  ]
+}

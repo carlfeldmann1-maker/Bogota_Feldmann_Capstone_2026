@@ -1,0 +1,15 @@
+{
+  "doc_id": "L_600901e9670c30e5b189",
+  "original_text_path": "outputs\\analysis_preparation\\corpus\\L_600901e9670c30e5b189_095404ad4440.txt",
+  "original_sha256": "095404ad4440bf874af7af1d6f045673af958018b5eaecb94acf23e9d8b634ff",
+  "plain_text_sha256": "095404ad4440bf874af7af1d6f045673af958018b5eaecb94acf23e9d8b634ff",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 2332,
+      "original_start": 0,
+      "original_end": 2332,
+      "kind": "literal"
+    }
+  ]
+}

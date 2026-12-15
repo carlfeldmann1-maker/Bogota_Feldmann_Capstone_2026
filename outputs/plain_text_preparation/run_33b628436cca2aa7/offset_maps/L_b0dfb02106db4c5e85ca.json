@@ -1,0 +1,197 @@
+{
+  "doc_id": "L_b0dfb02106db4c5e85ca",
+  "original_text_path": "outputs\\analysis_preparation\\corpus\\L_b0dfb02106db4c5e85ca_546c7921e57a.txt",
+  "original_sha256": "546c7921e57a05179913f11aafc8e98e61f077b81128a8973f07b04ac63181c3",
+  "plain_text_sha256": "94661f0150a38f9056862fd8c1349d807bc151ac125b49823b1c40c795cb5422",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 35,
+      "original_start": 0,
+      "original_end": 35,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 35,
+      "plain_end": 40,
+      "original_start": 36,
+      "original_end": 41,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 40,
+      "plain_end": 47,
+      "original_start": 47,
+      "original_end": 54,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 47,
+      "plain_end": 518,
+      "original_start": 56,
+      "original_end": 527,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 518,
+      "plain_end": 519,
+      "original_start": 528,
+      "original_end": 529,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 519,
+      "plain_end": 520,
+      "original_start": 530,
+      "original_end": 535,
+      "kind": "replacement"
+    },
+    {
+      "plain_start": 520,
+      "plain_end": 521,
+      "original_start": 541,
+      "original_end": 542,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 521,
+      "plain_end": 526,
+      "original_start": 544,
+      "original_end": 549,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 526,
+      "plain_end": 528,
+      "original_start": 550,
+      "original_end": 552,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 528,
+      "plain_end": 529,
+      "original_start": 553,
+      "original_end": 558,
+      "kind": "replacement"
+    },
+    {
+      "plain_start": 529,
+      "plain_end": 530,
+      "original_start": 564,
+      "original_end": 565,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 530,
+      "plain_end": 1506,
+      "original_start": 567,
+      "original_end": 1543,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1506,
+      "plain_end": 1512,
+      "original_start": 1544,
+      "original_end": 1550,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1512,
+      "plain_end": 1516,
+      "original_start": 1556,
+      "original_end": 1560,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1516,
+      "plain_end": 1532,
+      "original_start": 1562,
+      "original_end": 1578,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1532,
+      "plain_end": 1533,
+      "original_start": 1579,
+      "original_end": 1581,
+      "kind": "replacement"
+    },
+    {
+      "plain_start": 1533,
+      "plain_end": 1537,
+      "original_start": 1581,
+      "original_end": 1585,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1537,
+      "plain_end": 1541,
+      "original_start": 1591,
+      "original_end": 1595,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1541,
+      "plain_end": 2927,
+      "original_start": 1597,
+      "original_end": 2983,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 2927,
+      "plain_end": 2930,
+      "original_start": 2984,
+      "original_end": 2987,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 2930,
+      "plain_end": 2941,
+      "original_start": 2993,
+      "original_end": 3004,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 2941,
+      "plain_end": 3532,
+      "original_start": 3006,
+      "original_end": 3597,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3532,
+      "plain_end": 3537,
+      "original_start": 3598,
+      "original_end": 3603,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3537,
+      "plain_end": 3581,
+      "original_start": 3604,
+      "original_end": 3648,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3581,
+      "plain_end": 3586,
+      "original_start": 3649,
+      "original_end": 3654,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3586,
+      "plain_end": 3593,
+      "original_start": 3660,
+      "original_end": 3667,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 3593,
+      "plain_end": 3785,
+      "original_start": 3669,
+      "original_end": 3861,
+      "kind": "literal"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "places": {
+    "target_documents": 880,
+    "complete_documents": 880,
+    "new_requests_needed": 0,
+    "saved_responses_needing_review": 0
+  },
+  "entities": {
+    "target_documents": 901,
+    "complete_documents": 901,
+    "new_requests_needed": 0,
+    "saved_responses_needing_review": 0
+  }
+}

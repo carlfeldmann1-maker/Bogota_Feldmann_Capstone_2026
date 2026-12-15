@@ -1,0 +1,57 @@
+{
+  "doc_id": "L_c437e16a3ea4434625d7",
+  "original_text_path": "outputs\\analysis_preparation\\corpus\\L_c437e16a3ea4434625d7_651182950ac6.txt",
+  "original_sha256": "651182950ac653b25176d0daf5fdcbf829e235b887a107abcf3ca754ce6f2f9f",
+  "plain_text_sha256": "d67cfdd4b372914d0191f5ab9427090dc7346671114eed52d2695e8fe47735a0",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 149,
+      "original_start": 0,
+      "original_end": 149,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 149,
+      "plain_end": 154,
+      "original_start": 150,
+      "original_end": 155,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 154,
+      "plain_end": 161,
+      "original_start": 161,
+      "original_end": 168,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 161,
+      "plain_end": 2639,
+      "original_start": 170,
+      "original_end": 2648,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 2639,
+      "plain_end": 2642,
+      "original_start": 2649,
+      "original_end": 2652,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 2642,
+      "plain_end": 2649,
+      "original_start": 2658,
+      "original_end": 2665,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 2649,
+      "plain_end": 3309,
+      "original_start": 2667,
+      "original_end": 3327,
+      "kind": "literal"
+    }
+  ]
+}

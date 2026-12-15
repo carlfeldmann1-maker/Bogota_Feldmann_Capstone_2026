@@ -1,0 +1,11 @@
+{
+  "risk_cases_reviewed": 30,
+  "formula_or_quantity_cases": 21,
+  "already_normalized_places": 9,
+  "additional_paid_reruns_identified": 0,
+  "pending_first_extractions": 21,
+  "api_requests_made": 0,
+  "scope": "Offline audit of observed formatting and saved mentions; not an independent recall/completeness evaluation.",
+  "review_script_sha256": "8f8871e24e8898ebd4351a4b3bb4b22c3c448dcdb8685f15614d4143a099f349",
+  "spatial_register_sha256": "0c118654337de7c965d3c9e1f118933d1d841cadce7eb7a75ad3c38c5664f093"
+}

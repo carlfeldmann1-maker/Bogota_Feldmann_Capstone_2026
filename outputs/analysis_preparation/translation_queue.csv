@@ -1,0 +1,3 @@
+﻿doc_id,source_language,original_sha256,original_text_path,english_text_path,translator_or_model,translation_date,review_status,notes
+H001,Spanish,d6ea888c95d78f247e8e0a34a38f1e38a847aca8fbfd00f5072756872511be72,,,ChatGPT/Codex assistant (direct translation; no university API call),2026-11-07,assistant_checked,
+H002,Spanish,5b4a4455d9b5ed105876251606d18b13630c72f94b83f7b4d5db8d78eedd854f,,,ChatGPT/Codex assistant (direct translation; no university API call),2026-11-07,assistant_checked,

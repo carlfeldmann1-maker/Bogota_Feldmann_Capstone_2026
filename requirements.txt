@@ -1,0 +1,11 @@
+beautifulsoup4
+filelock
+ipykernel
+lxml
+matplotlib
+numpy
+openpyxl
+pyproj
+requests
+shapely>=2
+tzdata

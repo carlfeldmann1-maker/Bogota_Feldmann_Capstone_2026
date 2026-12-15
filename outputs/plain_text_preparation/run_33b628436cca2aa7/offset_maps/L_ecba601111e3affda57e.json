@@ -1,0 +1,15 @@
+{
+  "doc_id": "L_ecba601111e3affda57e",
+  "original_text_path": "outputs\\analysis_preparation\\analysis_texts\\L_ecba601111e3affda57e_5f827edc2750.txt",
+  "original_sha256": "5f827edc2750e784a1718244776d05a907804e537cad0abac2e694d41fbc8681",
+  "plain_text_sha256": "5f827edc2750e784a1718244776d05a907804e537cad0abac2e694d41fbc8681",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 2391,
+      "original_start": 0,
+      "original_end": 2391,
+      "kind": "literal"
+    }
+  ]
+}

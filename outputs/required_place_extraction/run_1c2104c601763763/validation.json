@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "documents": 574,
+  "mentions": 21182,
+  "register_names": 2742,
+  "required_llm_groups": 112,
+  "checks": "source hashes, full window coverage, exact offsets, unique occurrences, frequency reconciliation, group membership, pilot reference crosswalk, notebook syntax"
+}

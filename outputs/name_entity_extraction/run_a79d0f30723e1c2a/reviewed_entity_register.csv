@@ -1,0 +1,1222 @@
+﻿entity_id,canonical_name,categories,aliases,mentions,documents,human_mentions,llm_mentions,flagged_mentions
+NE_55a3deb314e34f6e,TransMilenio,transport_service,*TransMilenio*; TransMilenio; TransMilenio BRT system; Transmilenio; Transmillenio,579,384,57,522,0
+NE_d3b7b143b0064059,arepa,food_drink,*arepas*; Arepas; arepa; arepas,170,169,2,168,0
+NE_384a7f5c59960c5a,Ciclovía,cultural_event_practice,*Ciclovía*; Ciclovia; Ciclovía; ciclovía,168,147,15,153,0
+NE_84a2892bf1ceff1e,Museo del Oro,institution_organization,Gold Museum; Museo del Oro; Museum of Gold,111,91,22,89,106
+NE_b081e2051bbafd26,tinto,food_drink,*tinto*; tinto,110,107,1,109,0
+NE_aaf3aa110255875f,Muslims,cultural_group,Muslim; Muslim community; Muslims,96,30,0,96,0
+NE_8dd3550464a9fd47,Museo Botero,institution_organization,Botero Museum; Botero museum; Museo Botero,93,85,13,80,92
+NE_b35070b77e3a9f65,SITP,transport_service,Integrated Public Transport System; SITP,89,85,8,81,0
+NE_781165b28807a5b2,almojábana,food_drink,*almojábana*; *almojábanas*; almojábana; almojábanas,65,65,1,64,0
+NE_4987904d867521fb,empanada,food_drink,*empanadas*; Empanadas; empanada; empanadas,62,62,2,60,0
+NE_13a5e8d66449776f,Hindus,cultural_group,Hindu; Hindus,58,30,0,58,0
+NE_530f71e4aca8e8b0,Christians,cultural_group,Christian; Christians,52,33,0,52,0
+NE_045e7a2e0ca23af2,Catholics,cultural_group,Catholic; Catholics,49,45,2,47,0
+NE_adc3bf544ef5a0aa,oblea,food_drink,*obelas*; *oblea*; *obleas*; obelas; oblea; obleas,47,47,0,47,0
+NE_fcc6f8e4c6ab633e,pandebono,food_drink,*pan de bono*; *pandebono*; *pandebonos*; pan de bono; pan de bonos; pandebono; pandebonos,45,45,0,45,0
+NE_b2459e2d57ad33c1,Biblioteca Luis Ángel Arango,institution_organization,Biblioteca Luis A Arango; Biblioteca Luis Angel Arango; Biblioteca Luis Ángel Arango; Bibliotheca Luis Angel Arango; Luis Angel Arango library; Luis Ángel Arango Library,43,38,8,35,40
+NE_3a152914d86f549a,ajiaco,food_drink,*ajiaco*; Ajiaco; ajiaco,36,35,7,29,0
+NE_d80d9c1326d5dc66,Bogotanos,cultural_group,*Bogotanos*; *bogotanos*; Bogotanos; bogotanos,32,31,4,28,32
+NE_a8b504fff44744e6,Universidad de los Andes,institution_organization,Universidad de los Andes,32,32,2,30,31
+NE_d83e541198122ddb,Catedral Primada,institution_organization,Catedral Primada,29,28,3,26,29
+NE_a14138a24227e964,halal,cultural_event_practice,Halal; halal; halal food,28,16,0,28,0
+NE_708a1104cb3eb360,Universidad Nacional de Colombia,institution_organization,National University; National University of Colombia; Universidad Nacional,27,22,7,20,23
+NE_63073b36498232d6,Muisca,cultural_group,Muisca; Muisca people,26,3,26,0,0
+NE_beba38d2582ccaf6,tamal,food_drink,Tamal; Tamales; tamal; tamales,25,25,4,21,0
+NE_a99285b3c6f06276,Fernando Botero,person,Fernando Botero,24,23,4,20,0
+NE_df730bd5f65925a7,corrientazo,food_drink,*corrientazo*; corrientazo; corrientazos,22,20,3,19,0
+NE_a0a4f725f71e6a2f,puja,cultural_event_practice,puja; pūjā,21,21,0,21,0
+NE_74c860f63661b29c,Uber,transport_service,Uber,18,4,17,1,0
+NE_a3d32ca2d86db6e8,Museo Nacional de Colombia,institution_organization,Museo Nacional; Museo Nacional de Colombia; National Museum; National Museum of Colombia,16,10,12,4,16
+NE_0db40b2dc0fb53e0,Maloka,institution_organization,*Maloka*; Maloka,16,12,6,10,14
+NE_eb8b2849d48e45ae,Universidad del Rosario,institution_organization,Universidad del Rosario,16,16,2,14,16
+NE_003772cf43a9fa31,buñuelo,food_drink,*buñuelos*; bunuelos; buñuelo; buñuelos,16,16,1,15,0
+NE_11f4eb428409e55a,Islam,cultural_event_practice;cultural_group,Islam,16,14,0,16,16
+NE_16ab63dfc2dfc12e,ruana,named_product_work,*ruana*; ruana,16,16,0,16,0
+NE_2f8c394aaa2a9e20,pico y placa,cultural_event_practice,Pico y Placa; Pico y placa; pico y placa,15,15,1,14,0
+NE_3c954155cf9a7934,Universidad Externado,institution_organization,Universidad Externado,15,15,2,13,15
+NE_ffa4c9fd929807a9,chocolate completo,food_drink,*chocolate completo*; chocolate completo,15,15,0,15,0
+NE_fb2b0f4af3c8f92f,patacón,food_drink,patacones,14,14,0,14,0
+NE_34ddf679b4b0ed44,Mateo,person,Mateo,14,9,0,14,0
+NE_f23f9e864f2c6a98,LGBTQ+,cultural_group,LGBTQ; LGBTQ+,13,13,1,12,0
+NE_6214a670b3e39337,Avianca,institution_organization,Avianca; Avianca (Aerovías Nacionales de Colombia),12,5,12,0,1
+NE_e72c231c65558016,Éxito,institution_organization,Éxito,12,12,1,11,2
+NE_ad3880a97a50977b,ajiaco santafereño,food_drink,*ajiaco santafereño*; Ajiaco Santafereño; ajiaco santafereño,12,12,1,11,0
+NE_772a0fa2a150e5c0,Carulla,institution_organization,Carulla,12,12,1,11,2
+NE_c9bc0190ab8ea562,salpicón,food_drink,*salpicón*; salpicón,12,12,0,12,0
+NE_6d698355deff263a,Jumu‘ah,cultural_event_practice,Jumu'ah; Jumu‘ah; Jumu’ah; jumu‘ah; jumu’ah,12,12,0,12,0
+NE_1604034c5b08259a,Ramadan,cultural_event_practice,Ramadan,12,7,0,12,0
+NE_d76d29a633190eda,chicha,food_drink,*chicha*; chicha,11,11,1,10,0
+NE_9db14cb1d5d6095e,arequipe,food_drink,*arequipe*; arequipe,11,11,1,10,0
+NE_b921f9724a3291a1,aguapanela,food_drink,*agua de panela*; Agua de Panela; agua de panela; aguapanela,11,11,2,9,0
+NE_02fbbc67e12e46e0,Café Cultor,institution_organization,Café Cultor,11,11,0,11,11
+NE_ece9261edb1ff0b5,canelazo,food_drink,*canelazo*; Canelazo; canelazo,10,10,1,9,0
+NE_83d512876997e675,Waze,named_product_work,Waze,10,10,0,10,0
+NE_f2b5ed7f94e6762a,Islamic,cultural_group,Islamic,10,7,0,10,10
+NE_b197ac33fa0825bf,almuerzo ejecutivo,food_drink,*almuerzo ejecutivo*; almuerzo ejecutivo,10,10,0,10,0
+NE_a00118306a6821ce,TransMiCable,transport_service,TransMiCable,9,8,3,6,0
+NE_8b53639f152c8fc6,D1,institution_organization,D1,9,9,1,8,1
+NE_bb8ccc177d346776,evangelical,cultural_group,evangelical,9,9,0,9,0
+NE_294debec16e534ff,Simón Bolívar,person,Simon Bolivar; Simón Bolívar,8,5,7,1,0
+NE_4cd29ae144c42e75,Colombians,cultural_group,Colombians,8,8,1,7,8
+NE_c7abd4dc26cd750f,dal,food_drink,dal,8,8,0,8,0
+NE_fe9cdd78a603e40a,sabzi,food_drink,sabzi,8,8,0,8,0
+NE_98cf33acb4ae5adc,aromática,food_drink,aromática,8,8,0,8,0
+NE_1a0ccd7b658d4920,Friday prayer,cultural_event_practice,Friday prayer,8,7,0,8,0
+NE_283f6ac8db8eee04,El Dorado,named_product_work,El Dorado,7,3,7,0,7
+NE_7c67d417ebd9c588,Chibcha,cultural_group,Chibcha,7,2,7,0,0
+NE_f5075f10588d9f73,Rogelio Salmona,person,Rogelio Salmona,7,5,5,2,0
+NE_fdddc858da467489,El Tiempo,institution_organization;named_product_work,*El Tiempo*; El Tiempo,7,5,5,2,7
+NE_33cf0d41866ab710,TuLlave,named_product_work,TuLlave; Tullave; tullave,7,4,5,2,0
+NE_f0e367c19a56234f,Pontificia Universidad Javeriana,institution_organization,Pontificia Universidad Javeriana,7,7,2,5,7
+NE_9c6857f877da0ecf,rolos,cultural_group,*rolo*; Rolo; Rolos; rolo; rolos,7,7,2,5,0
+NE_3fdd1dc2457d1c5f,mazorca,food_drink,mazorca,7,7,0,7,0
+NE_5723360ef11043a8,God,person,God,7,7,0,7,0
+NE_461fcb2a40fa9e21,hot chocolate with cheese,food_drink,hot chocolate with cheese,7,7,0,7,7
+NE_ca3142d55e008e17,yoga,cultural_event_practice,yoga,7,5,0,7,0
+NE_ef4713b41cd24187,Diwali,cultural_event_practice,Diwali,7,7,0,7,0
+NE_65ca62bb9c02acc6,Javeriana,institution_organization,Javeriana,7,7,0,7,6
+NE_295037fbeb574b7a,lulo,food_drink,*lulo*; lulo,7,7,0,7,0
+NE_eb164ebe0a82fe57,fajr,cultural_event_practice,Fajr; fajr,7,6,0,7,0
+NE_c49342756be25ea2,Biblioteca Virgilio Barco,institution_organization,Biblioteca Virgilio Barco,6,6,1,5,6
+NE_c4c8ef8f9ef538bc,aguardiente,food_drink,*aguardiente*; aguardiente,6,5,3,3,0
+NE_b0bfc163036b51a0,Millonarios,institution_organization,Millonarios,6,5,4,2,0
+NE_4497b6d642dd361c,salsa,cultural_event_practice,Salsa music; salsa,6,5,2,4,0
+NE_90e934bd2de1cf04,Andrés Carne de Res,institution_organization,Andres Carne de Res; Andrés Carne de Res,6,5,3,3,6
+NE_9f6f4d9ade14fca7,Platypus,institution_organization,Platypus,6,1,6,0,4
+NE_9b93e56bac7dafe9,panela,food_drink,panela,6,6,0,6,0
+NE_0a2c0d98b1e3856f,Navaratri,cultural_event_practice,Navaratri,6,6,0,6,0
+NE_0d30d528058204ff,Janmashtami,cultural_event_practice,Janmashtami,6,6,0,6,0
+NE_b69ae040b10cae9d,Holi,cultural_event_practice,Holi,6,6,0,6,0
+NE_416f1266f51c7cc8,maracuyá,food_drink,*maracuyá*; maracuyá,6,6,0,6,0
+NE_60c0e9c6c2561ace,Ganesha,person,Ganesha,6,6,0,6,0
+NE_f0fbec7cfed58327,Bogotano,cultural_group,Bogotano,6,6,0,6,6
+NE_3c896132d4f64e29,Septimazo,cultural_event_practice,"""septimazo,""; *Septimazo*; Septimazo",6,6,0,6,0
+NE_330d2afc9c5a8e99,La Puerta Falsa,institution_organization,La Puerta Falsa,6,6,0,6,6
+NE_349f5c75e76c8425,Gonzalo Jiménez de Quesada,person,Gonzalo Jiménez de Quesada,5,2,5,0,0
+NE_336bc25ac879f519,Enrique Peñalosa,person,Enrique Peñalosa,5,3,5,0,0
+NE_ba4753a1d1003858,Ibero-American Theater Festival,cultural_event_practice,Ibero-American Theater Festival; Iberoamerican Theater Festival,5,3,5,0,0
+NE_ec10ba2bb2aeb82b,Bank of the Republic,institution_organization,Bank of the Republic,5,3,5,0,0
+NE_1b2b32e994c7d43f,Santa Fe,institution_organization,Santa Fe; Santa Fé,5,4,5,0,0
+NE_0b8798e28162b5c1,Bogotravel tours,institution_organization,Bogotravel Tours; Bogotravel tours,5,2,5,0,1
+NE_b0b28369e9cfa35b,Louis Vuitton,institution_organization,Louis Vuitton,5,2,5,0,0
+NE_fb22c4f53b51da69,Crepes & Waffles,institution_organization,Crepes & Waffles; Crepes and Waffles,5,4,4,1,0
+NE_fa4f9ccdf609c07b,Carolina Herrera,institution_organization,Carolina Herrera,5,1,5,0,0
+NE_9dc3e4a7571e2f02,Bible study,cultural_event_practice,Bible study,5,5,0,5,0
+NE_7c037dbd62f1dedf,chapatis,food_drink,chapatis,5,5,0,5,0
+NE_57906b2660e4e2e2,Jumbo,institution_organization,Jumbo,5,5,0,5,0
+NE_37c20ac9fc2a31f9,café con leche,food_drink,*café con leche*; café con leche,5,5,0,5,0
+NE_091d09f2a1383733,Iglesia de San Francisco,institution_organization,Iglesia de San Francisco,5,5,0,5,5
+NE_83225833447c4117,iftar,cultural_event_practice,iftar; iftars,5,4,0,5,0
+NE_b06514d8bc65875c,Krishna,person,Krishna,5,5,0,5,0
+NE_2019e79a05ecec7d,Lakshmi,person,Lakshmi,5,5,0,5,0
+NE_eba6fd0e1aec9c8b,Shiva,person,Shiva,5,5,0,5,0
+NE_9159e2e0182dc5c8,Theatron,institution_organization,Theatron,5,5,0,5,5
+NE_ba2d0830e65eadb3,Valentina,person,Valentina,5,2,0,5,0
+NE_15da8d99f609b895,Varietale,institution_organization,Varietale,5,5,0,5,4
+NE_7b2ddeeb3aab027d,Spanish crown,institution_organization,Spanish Crown; Spanish crown,4,1,4,0,0
+NE_9ac26e3ecbf453a6,Jiménez de Quesada,person,Jiménez de Quesada,4,1,4,0,0
+NE_be2854aea959f8db,Antanas Mockus,person,Antanas Mockus,4,1,4,0,0
+NE_aa934d1796248273,El Espectador,institution_organization;named_product_work,El Espectador,4,4,3,1,4
+NE_1d3d1dc5891ca369,Rock al Parque,cultural_event_practice,Rock al Parque,4,3,4,0,0
+NE_8d2a6a7c54c75353,Latam,institution_organization,LATAM; Latam,4,2,4,0,0
+NE_c490f4304e7adea4,Satena,institution_organization;transport_service,Satena,4,2,4,0,4
+NE_9077e153b00506c8,EasyFly,institution_organization;transport_service,EasyFly,4,2,4,0,4
+NE_0df89317e0253590,Boris,person,Boris,4,1,4,0,0
+NE_a0a5f3818130f76f,Paloquemao Market,institution_organization,Paloquemao Market; Paloquemao market,4,4,1,3,4
+NE_8120d8afa96b97ee,Capitolio,institution_organization,Capitolio,4,4,0,4,4
+NE_6992701d38ca3aaa,mango biche,food_drink,mango biche,4,4,0,4,0
+NE_a642bd2167a1cde1,menú del día,food_drink,menú del día,4,4,0,4,0
+NE_efd33602387616e1,Ara,institution_organization,Ara,4,4,0,4,0
+NE_9bbfd9ee2035af2b,Bible,named_product_work,Bible,4,4,0,4,0
+NE_0c395cb2781b4773,Bhagavad Gita,named_product_work,Bhagavad Gita,4,4,0,4,0
+NE_77bdcc3e6698077e,chocolate santafereño,food_drink,chocolate santafereño,4,4,0,4,0
+NE_baec12bf04860bba,Los Andes,institution_organization,Los Andes,4,4,0,4,3
+NE_56b7fddf0972b89b,calentado,food_drink,calentado,4,4,0,4,0
+NE_bcff265305d5741d,guanábana,food_drink,*guanábana*; guanábana,4,4,0,4,0
+NE_0874268a570b91ee,jummah,cultural_event_practice,Jummah; jummah,4,4,0,4,0
+NE_ef32eca5d417475a,Virgilio Barco Library,institution_organization,Virgilio Barco Library; Virgilio Barco library,4,4,0,4,4
+NE_b0a1499eaed4edb2,falafel,food_drink,falafel,4,4,0,4,0
+NE_da9660c38bcd7f40,diya,named_product_work,diya,4,4,0,4,0
+NE_0f650398311405ce,kirtan,cultural_event_practice,kirtan; kirtans,4,4,0,4,0
+NE_49faaade493be8b6,Santiago,person,Santiago,4,4,0,4,0
+NE_3f2f7a59a64e6796,onces,cultural_event_practice,*las onces*; las onces; onces,4,4,0,4,0
+NE_5fff0b199d32daf1,Colombian converts,cultural_group,Colombian converts,4,4,0,4,0
+NE_785b68c3a34fd359,Devoción,institution_organization,Devoción,4,4,0,4,4
+NE_86846e84f9bfb205,Sofia,person,Sofia,4,2,0,4,0
+NE_34c2d4a82466f753,Wilborada 1047,institution_organization,Wilborada 1047,4,4,0,4,3
+NE_8daf400d4494edc0,Pastelería Florida,institution_organization,*Pastelería Florida*; Pastelería Florida,4,4,0,4,3
+NE_1d545ffb4259c8f9,BibloRed,institution_organization,BibloRed; Biblored,3,1,3,0,0
+NE_0571781a59598e91,National Library,institution_organization,National Library,3,2,3,0,3
+NE_5bc9ed625991c13a,Our Lady of Hope,institution_organization;named_product_work,Our Lady of Hope,3,1,3,0,3
+NE_6e6a542388929bde,Charles V,person,Charles V,3,1,3,0,0
+NE_30dc8356955ad55f,Nariño,person,Nariño,3,1,3,0,0
+NE_d253a7a98f8401d7,Bogotá Metro,transport_service,Bogota Metro; Bogotá Metro,3,1,3,0,0
+NE_a526402cb28e4779,American Airlines,institution_organization,American; American Airlines,3,3,3,0,0
+NE_8f2c868df7896234,Air France,institution_organization,Air France,3,3,3,0,0
+NE_16b4ceef84eec6d6,Lufthansa,institution_organization,Lufthansa,3,3,3,0,0
+NE_dff1bb75e6fe2484,Iberia,institution_organization,Iberia,3,3,3,0,0
+NE_121592d5e6cab529,Air Canada,institution_organization,Air Canada,3,3,3,0,0
+NE_d9442e64b8ff1ff0,UNESCO,institution_organization,UNESCO,3,3,3,0,0
+NE_37d52d1ce4027dee,Centro Colombo Americano,institution_organization,Centro Colombo Americano,3,3,3,0,2
+NE_9bfe6d5b8d14a480,La Equidad,institution_organization,La Equidad,3,2,3,0,0
+NE_7a3ff55b783b2d10,Cabify,transport_service,Cabify,3,3,2,1,0
+NE_227d712732a30555,Google Maps,named_product_work,Google Maps; Google maps,3,2,3,0,0
+NE_f176ffdd6535b955,Moovit,named_product_work,Moovit,3,3,3,0,0
+NE_6dd4a33a44b9b1fa,Copa,institution_organization,Copa,3,1,3,0,0
+NE_98846a88f6830999,Bogota Bike Tours,institution_organization,Bogota Bike Tours; Bogotá Bike Tours,3,1,3,0,2
+NE_e7f65d15870092ba,Bogota Salsa Tour,institution_organization,Bogota Salsa Tour,3,1,3,0,2
+NE_2393035caeac6e84,Graffiti Tour,cultural_event_practice,Graffiti Tour; Graffiti tour,3,2,3,0,0
+NE_7df7e76a14366ddb,Tous,institution_organization,Tous,3,1,3,0,0
+NE_27df9ed9a477af0f,BMW,institution_organization,BMW,3,1,3,0,0
+NE_b51026e4444f98ec,Audi,institution_organization,Audi,3,1,3,0,0
+NE_0c3eb51fa3a95dd5,Dona Elvira,institution_organization,Dona Elvira,3,1,3,0,0
+NE_e77a1dbddc3083b0,ceviche,food_drink,Ceviche; ceviche,3,1,3,0,0
+NE_5f435b82e7e9e75e,Criterion,institution_organization,Criterion; Criterión,3,2,2,1,1
+NE_e7b69c7f6d8d805e,Masa,institution_organization,MASA; Masa,3,3,1,2,2
+NE_118bf454fcd07dc6,Externado,institution_organization,Externado,3,3,1,2,3
+NE_3f9276baaab869c7,Tejo,cultural_event_practice,Tejo; tejo,3,2,2,1,0
+NE_229508e69e27ef52,Banco de la República,institution_organization,Banco de la República,3,3,0,3,1
+NE_89f537213991a57c,Jumu‘ah prayer,cultural_event_practice,Jumu'ah prayer; Jumu‘ah prayer,3,3,0,3,0
+NE_8362426c274715d2,ummah,cultural_group,ummah,3,3,0,3,0
+NE_0658da13fdda84f9,Alcaldía,institution_organization,Alcaldía,3,3,0,3,3
+NE_09f2381c1a9f3465,Gabriel García Márquez Cultural Center,institution_organization,Gabriel García Márquez Cultural Center,3,3,0,3,3
+NE_5a2b446f2532b9f7,pan de yuca,food_drink,pan de yuca,3,3,0,3,0
+NE_036ef38949346dbe,Amor Perfecto,institution_organization,Amor Perfecto,3,3,0,3,2
+NE_64e33764ac850159,changua,food_drink,changua,3,3,0,3,0
+NE_faf4cec4bc508b56,mora,food_drink,mora,3,3,0,3,0
+NE_ecb797f524c11382,feijoa,food_drink,feijoa,3,3,0,3,0
+NE_a7340e44c747eac6,Eid,cultural_event_practice,Eid,3,2,0,3,0
+NE_886b904b012dd099,Nacional,institution_organization,Nacional,3,3,0,3,1
+NE_70ab13bffdb0992d,ají,food_drink,ají,3,3,0,3,0
+NE_c4d693bb3fcc34a9,Universidad Javeriana,institution_organization,Universidad Javeriana,3,3,0,3,3
+NE_f860069e85a94a2d,shawarma,food_drink,shawarma,3,3,0,3,0
+NE_064948dd266d519c,Hare Krishna,cultural_group,Hare Krishna,3,3,0,3,0
+NE_95ada2d3a42cad67,arepas de choclo,food_drink,*arepas de choclo*; arepas de choclo,3,3,0,3,0
+NE_c899c49329c00b18,arepa de choclo,food_drink,arepa de choclo,3,3,0,3,0
+NE_87620b3f07d75405,Supreme Court of Justice,institution_organization,Supreme Court of Justice,2,1,2,0,0
+NE_f095be8290f50748,Muisca Confederation,cultural_group;institution_organization,Muisca Confederation,2,1,2,0,2
+NE_b7b2a8d890b998ee,Muysccubun,cultural_group,Muysccubun,2,1,2,0,2
+NE_ff5e42fba19dff87,Spanish conquest,cultural_event_practice,Spanish conquest,2,1,2,0,0
+NE_f80c8967ad1e2869,Quesada,person,Quesada,2,1,2,0,0
+NE_8e7205a41e59043c,Tisquesusa,person,Tisquesusa,2,1,2,0,0
+NE_e0e67a5962cc6632,Sagipa,person,Sagipa,2,1,2,0,0
+NE_d93f90a10048b717,Spanish monarchy,institution_organization,Spanish monarchy,2,1,2,0,0
+NE_7a301f218688b921,Thousand Days' War,cultural_event_practice,Thousand Days' War,2,1,2,0,0
+NE_f2559ad9d50c3f16,Peñalosa,person,Peñalosa,2,1,2,0,0
+NE_609870c699dacfb8,Gustavo Petro,person,Gustavo Petro,2,2,2,0,0
+NE_5932b1a8b1d0dd9f,Bolivar,person,Bolivar,2,1,2,0,0
+NE_3db20e1df89a35ea,Congress,institution_organization,Congress,2,2,2,0,0
+NE_5f08ded5de964f5b,Salitre Magico,institution_organization,Salitre Magico; Salitre Mágico,2,1,2,0,2
+NE_50ffbb59449435b7,Mundo Aventura,institution_organization,Mundo Aventura,2,1,2,0,2
+NE_bdae5d555cce9e9b,Claro,institution_organization,Claro,2,2,2,0,0
+NE_4f4a9410ffcdf895,Delta,institution_organization,Delta,2,2,2,0,0
+NE_ca52e7d1c18961a8,United,institution_organization,United,2,2,2,0,0
+NE_15cb41f1adc95ad4,KLM,institution_organization,KLM,2,2,2,0,0
+NE_e2e047ba18dfe5ff,Bogotá Savannah Railway,transport_service,Bogotá Savannah Railway,2,1,2,0,0
+NE_73e40fdd7ed4f61f,COVID-19,named_product_work,COVID-19,2,2,2,0,2
+NE_e6e49baff8e69df0,Bogotá Museum of Modern Art,institution_organization,Bogotá Museum of Modern Art,2,1,2,0,2
+NE_8ba0b12ff79a933f,Fondo de Cultura Economica,institution_organization,Fondo de Cultura Economica; Fondo de Cultura Económica,2,2,2,0,0
+NE_5f23136977894aa7,Museum of Colonial Art,institution_organization,Museum of Colonial Art,2,2,2,0,2
+NE_951356009a57f9bc,ArtBo,cultural_event_practice,ARTBO; ArtBo,2,2,2,0,0
+NE_4cb178e85c27ddb4,guascas,food_drink,guascas,2,2,1,1,0
+NE_1aa5db89b290342d,Museo del Chicó,institution_organization,Museo del Chicó,2,2,2,0,2
+NE_dbbba7b903837994,Union of Ibero-American Capital Cities,institution_organization,Union of Ibero-American Capital Cities,2,1,2,0,0
+NE_13e3422acd2cd3f3,Teatro Colon,institution_organization,Teatro Colon,2,2,2,0,1
+NE_51329d0dcf4a11c4,Corferias,institution_organization,Corferias,2,2,1,1,2
+NE_fb27d45b599e6667,Wingo,institution_organization,Wingo,2,2,2,0,0
+NE_84699381823c3e07,Copetran,institution_organization,Copetran,2,2,2,0,0
+NE_3826abf4ed292bca,Expreso Bolivariano,institution_organization,Expreso Bolivariano,2,2,2,0,0
+NE_517286b51887aea1,Coomotor,institution_organization,Coomotor,2,2,2,0,0
+NE_a867edafa1277f46,Didi,transport_service,Didi,2,2,1,1,0
+NE_498de8622cdde7a9,Ilona,person,Ilona,2,2,2,0,0
+NE_07c45d1de9f490e4,Policarpa Salavarrieta,person,Policarpa Salavarrieta,2,2,2,0,0
+NE_69b845a65afbdf90,La Pola,person,La Pola,2,2,2,0,0
+NE_7bf4597fd711da83,Grito de Libertad,cultural_event_practice,Grito de Libertad,2,2,2,0,0
+NE_b2fe2a560e4a2813,Iglesia del Carmen,institution_organization,Iglesia del Carmen,2,2,2,0,2
+NE_f95525b59cf1c9ce,Colonial Art Museum,institution_organization,Colonial Art Museum,2,2,2,0,2
+NE_638b24467fc5abdf,Colombian-American,cultural_group,Colombian-American,2,2,2,0,2
+NE_6d78d9c557025060,Colombian-French,cultural_group,Colombian-French,2,2,2,0,2
+NE_52187b06bb641553,Colombian-Spanish,cultural_group,Colombian-Spanish,2,2,2,0,2
+NE_c2b1c30448ea266a,La Salle University,institution_organization,La Salle University,2,2,2,0,2
+NE_f4191bc58ed23bd3,Botero,person,Botero,2,2,2,0,0
+NE_5e7de704a70b1858,Centro Cultural Garcia Marquez,institution_organization,Centro Cultural Garcia Marquez,2,2,2,0,2
+NE_d97f60b9796f5135,Presidential Guard,institution_organization,Presidential Guard,2,2,2,0,0
+NE_0143d96064bcf07e,Millionarios,institution_organization,Millionarios,2,2,2,0,0
+NE_92e5659462980e5b,Colombiana,food_drink,colombiana,2,2,2,0,0
+NE_b98225e41d346af6,Universidad Santo Tomas,institution_organization,Universidad Santo Tomas,2,2,2,0,2
+NE_8d3e527fecf36cbb,Universidad de la Sabana,institution_organization,Universidad de la Sabana,2,2,2,0,2
+NE_bf71a6e06b7fd76f,Universidad de la Salle,institution_organization,Universidad de la Salle,2,2,2,0,2
+NE_62d03fbbed531bea,British Council,institution_organization,British Council,2,2,2,0,1
+NE_4059620b9bc8ece3,The Italian Institute,institution_organization,The Italian Institute,2,2,2,0,1
+NE_eb65b6448f23a0a2,The French Alliance,institution_organization,The French Alliance,2,2,2,0,1
+NE_e53f9adaca3de93e,Whee Institute,institution_organization,Whee Institute,2,2,2,0,2
+NE_85457403b413b89a,Spanish World Institute,institution_organization,Spanish World Institute; Spanish world institute,2,2,2,0,1
+NE_f955f62dab66faee,Lacoste,institution_organization,Lacoste,2,2,2,0,0
+NE_5313dcd2d76e53df,Versace,institution_organization,Versace,2,2,2,0,0
+NE_fb1d2d7b10245525,Gucci,institution_organization,Gucci,2,2,2,0,0
+NE_87b5af729f4cee3e,Loewe,institution_organization,Loewe,2,2,2,0,0
+NE_7ecbb8cb3146ec30,bandeja paisa,food_drink,bandeja paisa,2,2,1,1,0
+NE_68bddbbba7fe7223,Million Dollar Ride,cultural_event_practice,Million Dollar Ride,2,1,2,0,0
+NE_6b4e7e983f2921a0,Paseo Millonario,cultural_event_practice,Paseo Millonario,2,2,2,0,0
+NE_ec0718fadd55d7d2,El Dorado Airport,institution_organization,El Dorado Airport,2,2,2,0,2
+NE_4d5a1e9b03600327,Colombia Reports,institution_organization,Colombia Reports,2,2,2,0,0
+NE_a0d9db70eeb50dee,The City Paper,institution_organization,The City Paper,2,2,2,0,0
+NE_c755e0085705e3ee,Palace of Justice,institution_organization,Palace of Justice,2,2,1,1,2
+NE_f20a4dc6b9be5602,Four Seasons Casa Medina,institution_organization,Four Seasons Casa Medina,2,2,2,0,2
+NE_50d67447e04ba97b,VivaAir,institution_organization,VivaAir,2,1,2,0,0
+NE_48ee046028069a9c,iOS,named_product_work,iOS,2,2,2,0,0
+NE_f60ed56a9c827589,Android,named_product_work,Android,2,2,2,0,0
+NE_9fd82ee8f57201e8,La Casa del Florero,institution_organization,La Casa del Florero,2,1,2,0,2
+NE_30d64817d2c95c9b,Banco de la Republica Art Collection,institution_organization,Banco de la Republica Art Collection; Banco de la República Art Collection,2,1,2,0,2
+NE_bc77a3e898d766dd,Alejandro Obregón,person,Alejandro Obregón,2,1,2,0,0
+NE_82f96812c7bd05a7,Enrique Grau,person,Enrique Grau,2,1,2,0,0
+NE_38e00629803963b5,Pablo Escobar,person,Pablo Escobar,2,2,2,0,0
+NE_60743892762fe38d,MamBo,institution_organization,MAMBO; MamBo,2,2,2,0,1
+NE_076a89c23179cedf,Fernando,person,Fernando,2,1,2,0,0
+NE_497431cb4ffefe1c,Heroes Tour,cultural_event_practice,Heroes Tour,2,1,2,0,0
+NE_827c0fb1ae67b3ae,Cartier,institution_organization,Cartier,2,1,2,0,0
+NE_88fd69f5c3775fb0,Mercedez Benz,institution_organization,Mercedez Benz,2,1,2,0,0
+NE_16fa57cce6c0e261,Bagatelle,institution_organization,Bagatelle,2,1,2,0,0
+NE_5d2123f29cf43083,Clowns Deli,institution_organization,Clowns Deli,2,1,2,0,0
+NE_e3e9af6a5e261a21,Gostinos 69,institution_organization,Gostinos 69,2,1,2,0,0
+NE_d9c31e1981e2b1c8,La Hamburgueseria,institution_organization,La Hamburgueseria,2,1,2,0,0
+NE_e95e4cf209d173ed,Nazca,institution_organization,Nazca,2,1,2,0,1
+NE_fa01ab25b6535c23,Bogota Beer Company,institution_organization,Bogota Beer Company; Bogotá Beer Company,2,2,1,1,2
+NE_47acf82a48cfa5c3,Lola,institution_organization,Lola,2,1,2,0,1
+NE_89ce137b2e22fad3,La Villa,institution_organization,La Villa,2,1,2,0,1
+NE_0cd8d5e2dd2ae87a,Explora Hostels,institution_organization,Explora Hostels,2,1,2,0,2
+NE_28561c6b68fca875,German,person,German,2,1,2,0,0
+NE_a3db2c0b079ab824,Hotel Park Way,institution_organization,Hotel Park Way,2,1,2,0,2
+NE_9a7c3958961065e4,Hotel Centro Internacional,institution_organization,Hotel Centro Internacional,2,1,2,0,2
+NE_60393168017abbd1,JW Marriott,institution_organization,JW Marriott,2,2,1,1,1
+NE_1639eaf2feefca9d,Sofitel Victoria Regia,institution_organization,Sofitel Victoria Regia; The Sofitel Victoria Regia,2,2,2,0,1
+NE_a1fa461279bb3c01,Easy Taxi,institution_organization;named_product_work,Easy Taxi,2,2,2,0,2
+NE_0ff539155d633d72,Festivales al Parque,cultural_event_practice,Festivales al Parque,2,1,2,0,0
+NE_234330834c41105a,Reuters,institution_organization,Reuters,2,1,2,0,0
+NE_a8dc9012bb9501f0,papa criolla,food_drink,papa criolla,2,2,1,1,0
+NE_0c75d2e3557e3279,Juan Valdez,institution_organization,Juan Valdez,2,2,1,1,0
+NE_a46c797d53e1c0bc,arepa de huevo,food_drink,arepa de huevo,2,2,0,2,0
+NE_c9af4dfff8aa975f,Justo & Bueno,institution_organization,Justo & Bueno,2,2,0,2,0
+NE_023aace43b78cf22,Olímpica,institution_organization,Olímpica,2,2,0,2,0
+NE_19c0030bcbf41263,World Trade Center,institution_organization,World Trade Center,2,2,0,2,2
+NE_773b868befe63dee,Santuario de Monserrate,institution_organization,Santuario de Monserrate,2,2,0,2,2
+NE_c8b2c8a3ed9bb260,Indians,cultural_group,Indians,2,2,0,2,0
+NE_c1f2652945784f7c,ghee,food_drink,ghee,2,2,0,2,0
+NE_bf6bc931ea3e32f7,Cinemateca de Bogotá,institution_organization,Cinemateca de Bogotá,2,2,0,2,2
+NE_55a63dc34bf81dfb,Corabastos,institution_organization,Corabastos,2,2,0,2,2
+NE_fbec97e237d3a956,Arabic,cultural_group,Arabic,2,2,0,2,2
+NE_c77f4717f193a55b,Arabs,cultural_group,Arabs,2,2,0,2,0
+NE_976fbf4c608fd471,almuerzo corriente,food_drink,almuerzo corriente,2,2,0,2,0
+NE_709ba8ad8107bcc4,hummus,food_drink,hummus,2,2,0,2,0
+NE_33eee0710eef852b,dhuhr,cultural_event_practice,dhuhr,2,2,0,2,0
+NE_f2f6eba0f1d673c6,asr,cultural_event_practice,asr,2,2,0,2,0
+NE_cd99760aa9d34304,mantra,cultural_event_practice,mantra,2,2,0,2,0
+NE_d282cb44ab651535,bhajans,cultural_event_practice,bhajans,2,2,0,2,0
+NE_7a161acc458aee20,granadilla,food_drink,granadilla,2,2,0,2,0
+NE_e40c11342119841a,garam masala,food_drink,garam masala,2,2,0,2,0
+NE_42ee150e0f7c4751,LEGO,named_product_work,LEGO,2,2,0,2,0
+NE_8535e86c8118bbbb,Leo,institution_organization,Leo,2,2,0,2,2
+NE_d2b2dfc7db9b1aab,Harry Sasson,institution_organization,Harry Sasson,2,2,0,2,2
+NE_514b64a002ef4553,Señor Caído,cultural_event_practice;person,Señor Caído,2,2,0,2,2
+NE_45f56f3bc05a1e2f,Holy Week,cultural_event_practice,Holy Week,2,2,0,2,0
+NE_169f768d24bff710,Centro Cultural Islámico,institution_organization,Centro Cultural Islámico,2,2,0,2,2
+NE_a97998d676a9613b,Mezquita Abou Bakr Alsiddiq,institution_organization,Mezquita Abou Bakr Alsiddiq,2,2,0,2,2
+NE_fde48cd950e58d90,ISKCON,institution_organization,ISKCON,2,2,0,2,0
+NE_8ed5fd64102cda5a,Librería Wilborada 1047,institution_organization,Librería Wilborada 1047,2,2,0,2,2
+NE_060207acbce3eefa,Miguel Urrutia Art Museum,institution_organization,Miguel Urrutia Art Museum,2,2,0,2,2
+NE_9a1daa5d06887875,Huila beans,food_drink,Huila beans,2,2,0,2,0
+NE_e18305341d3cfb65,Usaquén Flea Market,institution_organization,Usaquén Flea Market,2,2,0,2,2
+NE_80f563ecc98a3145,Camila,person,Camila,2,1,0,2,0
+NE_c4cb8541dcc53093,doble crema,food_drink,doble crema,2,2,0,2,0
+NE_7cadab457ad8d811,Lucas,person,Lucas,2,1,0,2,0
+NE_ebe9817e56a43a32,Colo Coffee,institution_organization,Colo Coffee,2,2,0,2,1
+NE_ccb29310058e36a4,Café Devoción,institution_organization,Café Devoción,2,2,0,2,2
+NE_5962825bd8c12f6a,jugo de lulo,food_drink,jugo de lulo,2,2,0,2,0
+NE_2b4ae5c89f1a44cc,Spanish Royal Audiencia of the New Kingdom of Granada,institution_organization,Spanish Royal Audiencia of the New Kingdom of Granada,1,1,1,0,0
+NE_f17ecca8dacd4b96,Office of the President,institution_organization,Office of the President,1,1,1,0,0
+NE_56f6b7d146c1cc69,Congress of Colombia,institution_organization,Congress of Colombia,1,1,1,0,1
+NE_14b24424bca21191,Constitutional Court,institution_organization,Constitutional Court,1,1,1,0,0
+NE_b3b5433c11b8de9d,Council of State,institution_organization,Council of State,1,1,1,0,0
+NE_9e9bba48f1d6ca67,Superior Council of Judicature,institution_organization,Superior Council of Judicature,1,1,1,0,0
+NE_87e93406a19d1116,BLAA,institution_organization,BLAA,1,1,1,0,1
+NE_bb0fa441aac12d9c,Global Cities Index 2014,named_product_work,Global Cities Index 2014,1,1,1,0,0
+NE_7974fb3d689d0355,GaWC,institution_organization,GaWC,1,1,1,0,0
+NE_0d015bafffbb48c3,Sué,named_product_work,Sué,1,1,1,0,0
+NE_3d4237d9383a7b6e,Chía,named_product_work,Chía,1,1,1,0,0
+NE_e1ffb73123f3fee2,Chibchacum,named_product_work,Chibchacum,1,1,1,0,0
+NE_84d996837c3539bb,Cuchavira,named_product_work,Cuchavira,1,1,1,0,0
+NE_2ef5a97b00c58c9a,Nencatacoa,named_product_work,Nencatacoa,1,1,1,0,0
+NE_0d392e9579701419,Bochica,named_product_work,Bochica,1,1,1,0,0
+NE_a68571ce53fa3696,Manuel Izquierdo,person,Manuel Izquierdo,1,1,1,0,0
+NE_7abb84af6c5a03ab,Duquesne,person,Duquesne,1,1,1,0,0
+NE_29c015ca7d09e074,Spanish conquistadores,cultural_group,Spanish conquistadores,1,1,1,0,0
+NE_22a869c1e0935e4b,Guane,cultural_group,Guane,1,1,1,0,0
+NE_17371c9f5b1f6e0a,Lache,cultural_group,Lache,1,1,1,0,0
+NE_a8f48c55b1e993c6,U'wa,cultural_group,U'wa,1,1,1,0,0
+NE_926ea6eac7f15f47,Muzo,cultural_group,Muzo,1,1,1,0,0
+NE_1684b6aaabace2cc,Emerald People,cultural_group,Emerald People,1,1,1,0,0
+NE_3b025470d3a9a772,Salt People,cultural_group,Salt People,1,1,1,0,0
+NE_fe634070f62d7f8f,Arawakan,cultural_group,Arawakan,1,1,1,0,0
+NE_d1893ea9cbbea793,Guayupe,cultural_group,Guayupe,1,1,1,0,0
+NE_04370095849bf9a0,Tegua,cultural_group,Tegua,1,1,1,0,0
+NE_5def6622ae4bf95f,Achagua,cultural_group,Achagua,1,1,1,0,0
+NE_2c4242b5d0e615ee,zipas,cultural_group,zipas,1,1,1,0,0
+NE_a1ccb3417210b59b,zaques,cultural_group,zaques,1,1,1,0,0
+NE_56ac5a11dcc0b096,caciques,cultural_group,caciques,1,1,1,0,0
+NE_7abe31770991acb4,iraca,cultural_group,iraca,1,1,1,0,0
+NE_60f9af95ee5c718e,Diego de Urbino,person,Diego de Urbino,1,1,1,0,0
+NE_7cdf5cd660c31bb3,guecha warriors,cultural_group,guecha warriors,1,1,1,0,0
+NE_2fea851732e20fff,Hernán Pérez,person,Hernán Pérez,1,1,1,0,0
+NE_f5092212639357e7,Twelve Apostles,cultural_group,Twelve Apostles,1,1,1,0,0
+NE_0cb2789d83ae861c,Dominican,institution_organization,Dominican,1,1,1,0,0
+NE_8c61a1bc24c6e62b,Domingo de las Casas,person,Domingo de las Casas,1,1,1,0,0
+NE_b32c8ba0b79ff140,Nuestra Señora de la Esperanza,institution_organization,Nuestra Señora de la Esperanza,1,1,1,0,1
+NE_472a26389b741786,Sebastián de Belalcázar,person,Sebastián de Belalcázar,1,1,1,0,0
+NE_1d72a2deff4f2dbe,Nikolaus Federmann,person,Nikolaus Federmann,1,1,1,0,0
+NE_e19abfdff98ed223,De Belalcázar,person,De Belalcázar,1,1,1,0,0
+NE_401458acce110552,Federmann,person,Federmann,1,1,1,0,0
+NE_7e578f985e35a253,Hernán Pérez de Quesada,person,Hernán Pérez de Quesada,1,1,1,0,0
+NE_cc105214db491f49,Pedro de Arévalo,person,Pedro de Arévalo,1,1,1,0,0
+NE_9c741e3189f092d7,Jerónimo de Inzar,person,Jerónimo de Inzar,1,1,1,0,0
+NE_60f9faaff47881d0,Phillip II,person,Phillip II,1,1,1,0,0
+NE_881311d222f45d26,Audiencia of Santafé,institution_organization,Audiencia of Santafé,1,1,1,0,0
+NE_c5a6908b02142929,Royal Audiencia,institution_organization,Royal Audiencia,1,1,1,0,0
+NE_baa816f957bbf50c,Royal Audience,institution_organization,Royal Audience,1,1,1,0,0
+NE_9e818197002af9ec,Europeans,cultural_group,Europeans,1,1,1,0,0
+NE_35633747989ce8a3,mestizos,cultural_group,mestizos,1,1,1,0,0
+NE_8cb911417e5edc09,indigenous people,cultural_group,indigenous people,1,1,1,0,0
+NE_5055fa006e168c36,slaves,cultural_group,slaves,1,1,1,0,0
+NE_e66a3fa0080c6783,Insurrection of the Comuneros,cultural_event_practice,Insurrection of the Comuneros,1,1,1,0,0
+NE_d6bd2ad46448f7e1,José Antonio Galán,person,José Antonio Galán,1,1,1,0,0
+NE_6c41c9a561c014ee,Antonio Nariño,person,Antonio Nariño,1,1,1,0,0
+NE_d055ec9f0d158a32,Declaration of the Rights of Men and of the Citizen,named_product_work,Declaration of the Rights of Men and of the Citizen,1,1,1,0,0
+NE_3d090eff19db5588,Spanish government,institution_organization,Spanish government,1,1,1,0,0
+NE_40e99c421e4f2412,House of Bourbon,institution_organization,House of Bourbon,1,1,1,0,0
+NE_b7059a7ac907cd59,Napoleon,person,Napoleon,1,1,1,0,0
+NE_7ee8118150e0ce02,Joseph,person,Joseph,1,1,1,0,0
+NE_67ac8c341ce99636,Supreme Central Junta,institution_organization,Supreme Central Junta,1,1,1,0,0
+NE_829d7c8af68ddeba,Junta de Santa Fe,institution_organization,Junta de Santa Fe,1,1,1,0,0
+NE_999f14690a5cff78,Colombian Declaration of Independence,cultural_event_practice,Colombian Declaration of Independence,1,1,1,0,0
+NE_67c5ecab8b81dc71,Supreme Junta of the New Kingdom of Granada,institution_organization,Supreme Junta of the New Kingdom of Granada,1,1,1,0,0
+NE_6db0465e844cfdb4,Antonio José Amar y Borbón,person,Antonio José Amar y Borbón,1,1,1,0,0
+NE_69940bd1f3d21181,la Patria Boba,cultural_event_practice,la Patria Boba,1,1,1,0,0
+NE_9e930640ded23926,United Provinces of New Granada,institution_organization,United Provinces of New Granada,1,1,1,0,1
+NE_ab4a405f9d946960,Ferdinand VII,person,Ferdinand VII,1,1,1,0,0
+NE_e5ac413823f927d5,Pablo Morillo,person,Pablo Morillo,1,1,1,0,0
+NE_09490d2fb3b65749,Public Library,institution_organization,Public Library,1,1,1,0,1
+NE_882e12336c9f84c0,Central University,institution_organization,Central University,1,1,1,0,1
+NE_d9b6c08130193be2,Rafael Núñez,person,Rafael Núñez,1,1,1,0,0
+NE_fe4d33149af2cc16,Rafael Reyes,person,Rafael Reyes,1,1,1,0,0
+NE_30b700c52c62d531,Industrial Exposition of the Century,cultural_event_practice,Industrial Exposition of the Century,1,1,1,0,0
+NE_ceb79fd6eee875af,Banana Massacre,cultural_event_practice,Banana Massacre,1,1,1,0,0
+NE_8f7d7cb247d2f397,Enrique Olaya Herrera,person,Enrique Olaya Herrera,1,1,1,0,0
+NE_5b1c606b7d8d9113,Liberal Republic,cultural_event_practice,Liberal Republic,1,1,1,0,0
+NE_0d377ce652950511,Jorge Eliécer Gaitán,person,Jorge Eliécer Gaitán,1,1,1,0,0
+NE_7394462461f2ce3d,El Bogotazo,cultural_event_practice,El Bogotazo,1,1,1,0,0
+NE_7bf148f0ee9c7445,La Violencia,cultural_event_practice,La Violencia,1,1,1,0,0
+NE_3cced99a95ae45a2,Plan of Territorial Ordering (POT),named_product_work,Plan of Territorial Ordering (POT),1,1,1,0,0
+NE_9e9719a9a1db0312,Andrés Pastrana,person,Andrés Pastrana,1,1,1,0,0
+NE_ba6cb30387d64cec,Jaime Castro,person,Jaime Castro,1,1,1,0,0
+NE_0b2fd338b30d40ba,For the Bogotá we Want,named_product_work,For the Bogotá we Want,1,1,1,0,0
+NE_7258dd692eb926d9,Alejandro Ordoñez,person,Alejandro Ordoñez,1,1,1,0,0
+NE_b025ee29e0f07a36,Petro,person,Petro,1,1,1,0,0
+NE_737470652d882a20,BibloRed - Bogotá's Public Libraries Network,institution_organization,BibloRed - Bogotá's Public Libraries Network,1,1,1,0,0
+NE_24eb2d076db94cf0,Bogota Digital Library,institution_organization,Bogota Digital Library,1,1,1,0,1
+NE_0cc29cea5f5832ff,Suely Vargas,person,Suely Vargas,1,1,1,0,0
+NE_79132b477cabdf22,Daniel Bermúdez,person,Daniel Bermúdez,1,1,1,0,0
+NE_9602605c19ea912e,Javier Ordóñez,person,Javier Ordóñez,1,1,1,0,0
+NE_496fed8a438bd675,National Police,institution_organization,National Police,1,1,1,0,0
+NE_0f6511caab19f4b8,"Institute of Hydrology, Meteorology and Environmental Studies (IDEAM)",institution_organization,"Institute of Hydrology, Meteorology and Environmental Studies (IDEAM)",1,1,1,0,0
+NE_4cf5c34de0153a05,Tomas Cipriano de Mosquera,person,Tomas Cipriano de Mosquera,1,1,1,0,0
+NE_8db16489830775f6,Rrom,cultural_group,Rrom,1,1,1,0,0
+NE_e84dde508a606a3e,Gypsy,cultural_group,Gypsy,1,1,1,0,0
+NE_6ba49ea1cd68ed34,Raizal,cultural_group,Raizal,1,1,1,0,0
+NE_3be2dcf1d75339c7,Palenqueros,cultural_group,Palenqueros,1,1,1,0,0
+NE_c006c7e3ab14d686,Black,cultural_group,Black,1,1,1,0,0
+NE_46505206c396cda4,Mulatto,cultural_group,Mulatto,1,1,1,0,0
+NE_3ea909678baecf6c,Afro-descendant,cultural_group,Afro-descendant,1,1,1,0,0
+NE_41de7bebbd86e55d,Afro-Colombian,cultural_group,Afro-Colombian,1,1,1,0,0
+NE_f2c464d141c384f5,Consultancy for Human Rights,institution_organization,Consultancy for Human Rights,1,1,1,0,0
+NE_430820dd57e9cac3,Codhes,institution_organization,Codhes,1,1,1,0,0
+NE_d4cb851099e39ebd,Comunidad Segura,cultural_event_practice,Comunidad Segura,1,1,1,0,0
+NE_33198800d6836223,Bogotá Metropolitan Police,institution_organization,Bogotá Metropolitan Police,1,1,1,0,1
+NE_62c5b24179a7e5be,FARC,institution_organization,FARC,1,1,1,0,0
+NE_84697f4963924d2a,Caracol Radio,institution_organization,Caracol Radio,1,1,1,0,0
+NE_07a207aa8a095766,Fernando Londoño,person,Fernando Londoño,1,1,1,0,0
+NE_0fd8ab401fc5f7b6,Mobile Anti-Riot Squad,institution_organization,Mobile Anti-Riot Squad,1,1,1,0,0
+NE_81e31e2555868ca1,ELN,institution_organization,ELN,1,1,1,0,0
+NE_200a73dda32181a2,General Santander Police Cadet School,institution_organization,General Santander Police Cadet School,1,1,1,0,1
+NE_ce6fe6bd20ec67d7,Republic of Colombia,institution_organization,Republic of Colombia,1,1,1,0,1
+NE_7a47d46e30a5efe7,President,institution_organization,President,1,1,1,0,0
+NE_9aed35863a44942b,Office of the Mayor,institution_organization,Office of the Mayor,1,1,1,0,0
+NE_1890cc73f9db6987,Mayor of Bogotá,institution_organization,Mayor of Bogotá,1,1,1,0,0
+NE_29796a30c4767607,City Council,institution_organization,City Council,1,1,1,0,0
+NE_7802c1050f8fefde,Carlos Fernando Galán,person,Carlos Fernando Galán,1,1,1,0,0
+NE_de25fd7775441b3b,World Summit of Nobel Peace Laureates,cultural_event_practice,World Summit of Nobel Peace Laureates,1,1,1,0,0
+NE_63d69f347b07f57d,One Young World,institution_organization,One Young World,1,1,1,0,0
+NE_00c9bd0ed6caf642,Summit 2017,cultural_event_practice,Summit 2017,1,1,1,0,0
+NE_59dc3218bf23a216,José Celestino Mutis,person,José Celestino Mutis,1,1,1,0,0
+NE_82aa02897c4cff05,Canal Capital,institution_organization,Canal Capital,1,1,1,0,0
+NE_e63774deda105780,Citytv,institution_organization,Citytv,1,1,1,0,0
+NE_1173d15b4a0412c9,Canal 13,institution_organization,Canal 13,1,1,1,0,0
+NE_9a3cf91f6d53ba80,Caracol TV,institution_organization,Caracol TV,1,1,1,0,0
+NE_09bdcca838a11a92,RCN TV,institution_organization,RCN TV,1,1,1,0,0
+NE_95e62255ff611e76,Canal Uno,institution_organization,Canal Uno,1,1,1,0,0
+NE_dd58aaba67636efd,Canal Institucional,institution_organization,Canal Institucional,1,1,1,0,0
+NE_8f6867d7d8020c84,Señal Colombia,institution_organization,Señal Colombia,1,1,1,0,0
+NE_27e9fc03fbcc7737,Telefónica,institution_organization,Telefónica,1,1,1,0,0
+NE_732c05dc2dfe5978,DirecTV,institution_organization,DirecTV,1,1,1,0,0
+NE_61feed76736aae90,France 24,institution_organization,France 24,1,1,1,0,0
+NE_07311b26942e0d3d,RDS,named_product_work,RDS,1,1,1,0,0
+NE_5274b920a69027a3,El Nuevo Siglo,institution_organization,El Nuevo Siglo,1,1,1,0,0
+NE_7c7426f26747bb86,La República,institution_organization,La República,1,1,1,0,0
+NE_e81540719e0c0df1,Portafolio,institution_organization,Portafolio,1,1,1,0,0
+NE_16355446b6230720,El Espacio,institution_organization,El Espacio,1,1,1,0,0
+NE_e02fb98d09097ade,Q'Hubo,institution_organization,Q'Hubo,1,1,1,0,0
+NE_c8dee78f8c7b466c,Extra,institution_organization,Extra,1,1,1,0,0
+NE_dab48036536ad15d,ADN,institution_organization,ADN,1,1,1,0,0
+NE_f489550108abb122,Publimetro,institution_organization,Publimetro,1,1,1,0,0
+NE_2ee5e1614bb75add,The Bogotá Post,institution_organization,The Bogotá Post,1,1,1,0,0
+NE_042b250a5a366d91,Bicycle Master Plan,named_product_work,Bicycle Master Plan,1,1,1,0,0
+NE_80d9f5abae5e81ce,Euro VI,named_product_work,Euro VI,1,1,1,0,0
+NE_d1074d9063adfc9a,Ejecutivo,transport_service,Ejecutivo,1,1,1,0,0
+NE_6e70722b05085f98,Gustavo Rojas Pinilla,person,Gustavo Rojas Pinilla,1,1,1,0,0
+NE_a8afad5c476ec635,Copa Airlines Colombia,institution_organization,Copa Airlines Colombia,1,1,1,0,0
+NE_b53e57e50d5b65ae,LATAM Colombia,institution_organization,LATAM Colombia,1,1,1,0,0
+NE_e121f18e84b81f84,Turkish Airlines,institution_organization,Turkish Airlines,1,1,1,0,0
+NE_1274ef076915e58f,Edelweiss,institution_organization,Edelweiss,1,1,1,0,0
+NE_ba2436bd25a09dd5,Emirates,institution_organization,Emirates,1,1,1,0,0
+NE_19e3a0df54b95fe1,CATAM,institution_organization,CATAM,1,1,1,0,1
+NE_cf74b6a52590508b,RegioTram,transport_service,RegioTram,1,1,1,0,0
+NE_ca10d984d83b714e,NAC (National Accreditation Council),institution_organization,NAC (National Accreditation Council),1,1,1,0,0
+NE_544377a198a81b82,"University of the Andes, Colombia",institution_organization,"University of the Andes, Colombia",1,1,1,0,1
+NE_53d287475d8a9bed,District University of Bogotá,institution_organization,District University of Bogotá,1,1,1,0,1
+NE_29327eee6afb016c,"La Salle University, Colombia",institution_organization,"La Salle University, Colombia",1,1,1,0,1
+NE_834fcdb4254b5ecd,University of La Sabana,institution_organization,University of La Sabana,1,1,1,0,1
+NE_2292e03303bb94e8,Pontifical Xavierian University,institution_organization,Pontifical Xavierian University,1,1,1,0,1
+NE_149ef3dd2c3fa4ff,Our Lady of the Rosary University,institution_organization,Our Lady of the Rosary University,1,1,1,0,1
+NE_246f23630f83d0df,Universidad Externado de Colombia,institution_organization,Universidad Externado de Colombia,1,1,1,0,1
+NE_c2a3543df67136fc,Nueva Granada Military University,institution_organization,Nueva Granada Military University,1,1,1,0,1
+NE_9dd4be2f3545f79b,"Central University, Colombia",institution_organization,"Central University, Colombia",1,1,1,0,1
+NE_7d87e061ddf64a8e,El Bosque University,institution_organization,El Bosque University,1,1,1,0,1
+NE_1582ed7dc10ce81e,University of America,institution_organization,University of America,1,1,1,0,1
+NE_83d549290c45fdb0,Sergio Arboleda University,institution_organization,Sergio Arboleda University,1,1,1,0,1
+NE_e36654f9eed9b1e4,Jorge Tadeo Lozano University,institution_organization,Jorge Tadeo Lozano University,1,1,1,0,1
+NE_3518122abe9a5897,Pilot University of Colombia,institution_organization,Pilot University of Colombia,1,1,1,0,1
+NE_582048b711f2773e,Catholic University of Colombia,institution_organization,Catholic University of Colombia,1,1,1,0,1
+NE_546370a31ddb6e31,Saint Thomas Aquinas University,institution_organization,Saint Thomas Aquinas University,1,1,1,0,1
+NE_bf328e16c9365a5b,Universidad Pedagógica Nacional,institution_organization,Universidad Pedagógica Nacional,1,1,1,0,1
+NE_0cb748e7a7cd2360,Chapinero's English Royal School (Colegio Inglaterra Real de Chapinero),institution_organization,Chapinero's English Royal School (Colegio Inglaterra Real de Chapinero),1,1,1,0,0
+NE_ff3c549867c7dd2c,Bogotá's Public Libraries Network,institution_organization,Bogotá's Public Libraries Network,1,1,1,0,0
+NE_a9075428b57026b1,Colombian National Museum,institution_organization,Colombian National Museum,1,1,1,0,1
+NE_d45ee4fd88639d9d,Bogotá Philharmonic,institution_organization,Bogotá Philharmonic,1,1,1,0,0
+NE_03e98253eb0b95e9,UNESCO Creative Cities Network,institution_organization,UNESCO Creative Cities Network,1,1,1,0,0
+NE_c3ba2b58c1276115,National Symphony Association,institution_organization,National Symphony Association,1,1,1,0,0
+NE_fdfd0b221d46015d,National Symphony Orchestra of Colombia,institution_organization,National Symphony Orchestra of Colombia,1,1,1,0,1
+NE_e302d267c80bff05,Rock at the Park,cultural_event_practice,Rock at the Park,1,1,1,0,0
+NE_37d8b166f3f601aa,Salsa at the Park,cultural_event_practice,Salsa at the Park,1,1,1,0,0
+NE_7c7bf5beace0aa69,Hip Hop at the Park,cultural_event_practice,Hip Hop at the Park,1,1,1,0,0
+NE_79dd21864e56b281,Ballet at the Park,cultural_event_practice,Ballet at the Park,1,1,1,0,0
+NE_825bed42ed7e73e7,Opera at the Park,cultural_event_practice,Opera at the Park,1,1,1,0,0
+NE_8db44a329ffd1412,Jazz at the Park,cultural_event_practice,Jazz at the Park,1,1,1,0,0
+NE_42c11d550ad8e9c9,Kids' Choice Awards Colombia,cultural_event_practice,Kids' Choice Awards Colombia,1,1,1,0,0
+NE_2d8687bc61d5cee0,Nickelodeon,institution_organization,Nickelodeon,1,1,1,0,0
+NE_2d934b0d13238aa2,Maluma,person,Maluma,1,1,1,0,0
+NE_ec9cf88fea0f4c95,Austin Mahone,person,Austin Mahone,1,1,1,0,0
+NE_6b941785d3ceefbb,Carlos Peña,person,Carlos Peña,1,1,1,0,0
+NE_7b1200096a193822,Don Tetto,person,Don Tetto,1,1,1,0,0
+NE_21e1ead357a037b2,Riva,person,Riva,1,1,1,0,0
+NE_36880353f4e5603a,UCCI (Union of Ibero-American Capital Cities),institution_organization,UCCI (Union of Ibero-American Capital Cities),1,1,1,0,0
+NE_ec4257aa556b7941,José Asunción Silva,person,José Asunción Silva,1,1,1,0,0
+NE_460a1c36b9456ed5,De sobremesa,named_product_work,De sobremesa,1,1,1,0,0
+NE_61397ace89405e35,Rafael Pombo,person,Rafael Pombo,1,1,1,0,0
+NE_5697c32b3568fe4c,Republican Architecture,cultural_event_practice,Republican Architecture,1,1,1,0,0
+NE_7fef793c427d53b2,Leopold Rother,person,Leopold Rother,1,1,1,0,0
+NE_1c310e7b6f62efc6,World Book Capital,cultural_event_practice,World Book Capital,1,1,1,0,0
+NE_7acce08c7744b137,Biblioteca El Tintal,institution_organization,Biblioteca El Tintal,1,1,1,0,1
+NE_b3e5699503b7b016,Biblioteca El Tunal,institution_organization,Biblioteca El Tunal,1,1,1,0,1
+NE_14caefdd43605191,Biblioteca Julio Mario Santodomingo,institution_organization,Biblioteca Julio Mario Santodomingo,1,1,1,0,1
+NE_fa720eb8ae88e5ee,Library Network of the Family Compensation Fund Colsubsidio,institution_organization,Library Network of the Family Compensation Fund Colsubsidio,1,1,1,0,0
+NE_acc3cb18e199e7a5,Alliance Française,institution_organization,Alliance Française,1,1,1,0,1
+NE_eea4a95af6716f1e,Cultural Center Gabriel García Marquez,institution_organization,Cultural Center Gabriel García Marquez,1,1,1,0,1
+NE_57e48a2b81e04a1e,Spanish Cultural Center,institution_organization,Spanish Cultural Center,1,1,1,0,1
+NE_5f78f1dd456a4d4b,National Library of Colombia,institution_organization,National Library of Colombia,1,1,1,0,1
+NE_8c3c8b4366a24625,Ministry of Culture,institution_organization,Ministry of Culture,1,1,1,0,0
+NE_e00b3a367f0bbec3,Library Alfonso Palacio Rudas,institution_organization,Library Alfonso Palacio Rudas,1,1,1,0,1
+NE_000fdb58f82cc39a,Library of Congress in Colombia,institution_organization,Library of Congress in Colombia,1,1,1,0,0
+NE_f2016aefd8db0731,Instituto Caro y Cuervo,institution_organization,Instituto Caro y Cuervo,1,1,1,0,1
+NE_7a8e4c0f58f5b787,Library of the Academy of History,institution_organization,Library of the Academy of History,1,1,1,0,0
+NE_a21e8a53349bac9a,Library of the Academy of Language,institution_organization,Library of the Academy of Language,1,1,1,0,0
+NE_55806c2a411a9c04,Library of the Colombian Institute of Anthropology and History ICANH,institution_organization,Library of the Colombian Institute of Anthropology and History ICANH,1,1,1,0,0
+NE_cd047360c2fe2735,General National Archive,institution_organization,General National Archive,1,1,1,0,1
+NE_d4f8b0bd640dbd40,Musical Archive of the Cathedral of Bogotá,institution_organization,Musical Archive of the Cathedral of Bogotá,1,1,1,0,0
+NE_82831eee60689bf1,Archdiocesan Archive,institution_organization,Archdiocesan Archive,1,1,1,0,0
+NE_54a005c6003eb3f5,Archive of the Conciliar Seminary of Bogotá,institution_organization,Archive of the Conciliar Seminary of Bogotá,1,1,1,0,0
+NE_554ee306b6cec4da,Archive History National University of Colombia,institution_organization,Archive History National University of Colombia,1,1,1,0,0
+NE_b498046aea1031b1,Archive of the Mint,institution_organization,Archive of the Mint,1,1,1,0,0
+NE_12837f5a6b640519,Fundación Gilberto Alzate Avendaño,institution_organization,Fundación Gilberto Alzate Avendaño,1,1,1,0,1
+NE_724db6ee3c1c399c,Archeological Museum – Casa del Marqués de San Jorge,institution_organization,Archeological Museum – Casa del Marqués de San Jorge,1,1,1,0,1
+NE_e692e1a5ff7eba30,Instituto de Ciencias Naturales (UN),institution_organization,Instituto de Ciencias Naturales (UN),1,1,1,0,1
+NE_827b5c1296fc0eff,Geological Museum,institution_organization,Geological Museum,1,1,1,0,1
+NE_af7a2459d03902d2,Jorge Eliecer Gaitan Museum,institution_organization,Jorge Eliecer Gaitan Museum,1,1,1,0,1
+NE_4313e3e2d2eba811,Museum of Independence,institution_organization,Museum of Independence,1,1,1,0,1
+NE_e8be1c0d3a4b5ee7,Museo de la Independencia,institution_organization,Museo de la Independencia,1,1,1,0,1
+NE_f4877157a8d86d18,Casa Museo Francisco José de Caldas,institution_organization,Casa Museo Francisco José de Caldas,1,1,1,0,1
+NE_90140a095c2b5d94,Children's Museum of Bogotá,institution_organization,Children's Museum of Bogotá,1,1,1,0,1
+NE_b0b2ab5c57a84a50,Art Deco,institution_organization,Art Deco,1,1,1,0,0
+NE_a55030fb14c1ae51,Colon Theater,institution_organization,Colon Theater,1,1,1,0,1
+NE_df907519590d3253,Teatro Mayor Julio Mario Santo Domingo,institution_organization,Teatro Mayor Julio Mario Santo Domingo,1,1,1,0,1
+NE_209c1b907ae6189b,National Theater,institution_organization,National Theater,1,1,1,0,1
+NE_ba7d6bdb2dc6eaad,TPB Hall,institution_organization,TPB Hall,1,1,1,0,1
+NE_ee3006872838ffb0,Theater of La Candelaria,institution_organization,Theater of La Candelaria,1,1,1,0,1
+NE_d8113dde3f32bccd,Camarin del Carmen,institution_organization,Camarin del Carmen,1,1,1,0,1
+NE_e6bd3f157ddb7442,Colsubsidio,institution_organization,Colsubsidio,1,1,1,0,0
+NE_fbdd818dde50b367,Teatro Jorge Eliécer Gaitán,institution_organization,Teatro Jorge Eliécer Gaitán,1,1,1,0,1
+NE_53e6e2456b9ab413,León de Greiff Auditorium,institution_organization,León de Greiff Auditorium,1,1,1,0,1
+NE_debd5fca5f3acc8b,Bogotá Philharmonic Orchestra,institution_organization,Bogotá Philharmonic Orchestra,1,1,1,0,0
+NE_3d8e32a4989e5d21,"Open Air Theater ""La Media Torta""",institution_organization,"Open Air Theater ""La Media Torta""",1,1,1,0,1
+NE_81405348798ce7ae,Alternative Theater Festival,cultural_event_practice,Alternative Theater Festival,1,1,1,0,0
+NE_ad9d26883c78debb,Bogotá Film Festival,cultural_event_practice,Bogotá Film Festival,1,1,1,0,0
+NE_0b546a11e65da5ee,Ibero-American cultural Capital of Iberoamerica,cultural_event_practice,Ibero-American cultural Capital of Iberoamerica,1,1,1,0,0
+NE_dd3c6d45a416b60d,Roman Catholic,cultural_group,Roman Catholic,1,1,1,0,0
+NE_6b03678ca5649b58,Roman Catholic Archdiocese of Bogotá,institution_organization,Roman Catholic Archdiocese of Bogotá,1,1,1,0,0
+NE_1f3ff3778ef4bb81,Abou Bakr Al-Siddiq Mosque,institution_organization,Abou Bakr Al-Siddiq Mosque,1,1,1,0,1
+NE_f5b24057e7c18ba9,Estambul mosque,institution_organization,Estambul mosque,1,1,1,0,1
+NE_07f8ed6fa99eb82d,Centro de Estudios Al-Qurtubi,institution_organization,Centro de Estudios Al-Qurtubi,1,1,1,0,1
+NE_5e2e5135f65a0fcb,Ashkenazi Jewish,cultural_group,Ashkenazi Jewish,1,1,1,0,0
+NE_8446d2217bf04cb9,San Pablo Anglican Cathedral,institution_organization,San Pablo Anglican Cathedral,1,1,1,0,1
+NE_c1026d362fc6cc47,Episcopal Church in Colombia,institution_organization,Episcopal Church in Colombia,1,1,1,0,0
+NE_48c5995a2d12f9e5,Bogotá Colombia Temple of the Church of Jesus Christ of Latter-day Saints,institution_organization,Bogotá Colombia Temple of the Church of Jesus Christ of Latter-day Saints,1,1,1,0,1
+NE_dbf17af42eea7799,Bogotá Baptist Chapel,institution_organization,Bogotá Baptist Chapel,1,1,1,0,1
+NE_95462d0f5d12b34c,Union Church,institution_organization,Union Church,1,1,1,0,1
+NE_6c54bdab928e3395,St. Matthaus Evangelical Lutheran Church,institution_organization,St. Matthaus Evangelical Lutheran Church,1,1,1,0,1
+NE_893b6b5e3bf89757,German-Colombian community,cultural_group,German-Colombian community,1,1,1,0,0
+NE_5523013b4ae5079b,Colombian tamal,food_drink,Colombian tamal,1,1,1,0,0
+NE_e191367e94492e2a,postre de natas,food_drink,postre de natas,1,1,1,0,0
+NE_e06c7b878d53411a,cuajada con melao,food_drink,cuajada con melao,1,1,1,0,0
+NE_e4d61dff08e56ee6,carajillo,food_drink,carajillo,1,1,1,0,0
+NE_cacee8a6af0729b3,Council of Bogotá,institution_organization,Council of Bogotá,1,1,1,0,0
+NE_dd93172d32305be9,Jaime Duque Park,institution_organization,Jaime Duque Park,1,1,1,0,1
+NE_da74b5602f31cf6e,Tourist train,transport_service,Tourist train,1,1,1,0,0
+NE_4da5697d1506c487,District Institute for Recreation and Sport,institution_organization,District Institute for Recreation and Sport,1,1,1,0,0
+NE_1e723d590b7ff128,2001 Copa América,cultural_event_practice,2001 Copa América,1,1,1,0,0
+NE_42611220c41c84c1,Colombia national football,institution_organization,Colombia national football,1,1,1,0,0
+NE_80e4549e2e3a24c2,Mexico national football,institution_organization,Mexico national football,1,1,1,0,0
+NE_332ee3f06ad0fa5f,1995 UCI Track Cycling World Championships,cultural_event_practice,1995 UCI Track Cycling World Championships,1,1,1,0,0
+NE_cdb4e8abac67731b,Bolivarian Games,cultural_event_practice,Bolivarian Games,1,1,1,0,0
+NE_b575a0ec1b841c88,National Games,cultural_event_practice,National Games,1,1,1,0,0
+NE_f5deb36df3215957,Bolivarian Pan American Games,cultural_event_practice,Bolivarian Pan American Games,1,1,1,0,0
+NE_20ae07084f9fb41a,Tour of Colombia,cultural_event_practice,Tour of Colombia,1,1,1,0,0
+NE_34641f5c4eb36454,2011 FIFA U-20 World Cup,cultural_event_practice,2011 FIFA U-20 World Cup,1,1,1,0,0
+NE_27dbc5c4a53eb0e9,2016 FIFA Futsal World Cup,cultural_event_practice,2016 FIFA Futsal World Cup,1,1,1,0,0
+NE_a6a2dd3b4f39dc6a,Virgin Mary,person,Virgin Mary,1,1,1,0,0
+NE_0211297f06362a19,Charles I of Spain,person,Charles I of Spain,1,1,1,0,0
+NE_241991c9e4eeec79,Habsburgs,cultural_group,Habsburgs,1,1,1,0,0
+NE_3afeaaea7c487ea3,Pedro Medina Avendaño,person,Pedro Medina Avendaño,1,1,1,0,0
+NE_415df5af9446a175,Roberto Pineda Duque,person,Roberto Pineda Duque,1,1,1,0,0
+NE_5eead3d167a0a0bc,Aníbal Fernandez de Soto,person,Aníbal Fernandez de Soto,1,1,1,0,0
+NE_62dc70eff5f52a83,Bogotá City Council,institution_organization,Bogotá City Council,1,1,1,0,0
+NE_cbde5544e917893c,Saint Elizabeth of Hungary,person,Saint Elizabeth of Hungary,1,1,1,0,0
+NE_52506d377bb29cff,Archdiocese of Bogotá,institution_organization,Archdiocese of Bogotá,1,1,1,0,1
+NE_4055dbe709fd6652,Carnival of Bogotá,cultural_event_practice,Carnival of Bogotá,1,1,1,0,0
+NE_a706facbbb9ec7bd,"Bhadra-Heintz, John I. B.",person,"Bhadra-Heintz, John I. B.",1,1,1,0,0
+NE_e50d291a716d8645,A Tyranny Against Itself: Intimate Partner Violence on the Margins of Bogota,named_product_work,A Tyranny Against Itself: Intimate Partner Violence on the Margins of Bogota,1,1,1,0,0
+NE_656f46b2279b3bfd,University of Pennsylvania Press,institution_organization,University of Pennsylvania Press,1,1,1,0,0
+NE_b78877a212757eab,New York Times,institution_organization,New York Times,1,1,1,0,1
+NE_30ca7a09b66ee264,Virgilio Barco,institution_organization,Virgilio Barco,1,1,1,0,1
+NE_ff38b460c85578fc,Gabriel Garcia Marquez,person,Gabriel Garcia Marquez,1,1,1,0,0
+NE_f7070d57bbe5496e,Agora,institution_organization,Agora,1,1,1,0,1
+NE_5355f0a18f2037fd,Claudia López Hernández,person,Claudia López Hernández,1,1,1,0,0
+NE_a7e1121b7e03bcb8,Google Translate,named_product_work,Google Translate,1,1,1,0,0
+NE_1740004a463d96df,Expreso Brasilia,institution_organization,Expreso Brasilia,1,1,1,0,0
+NE_d3d6ba229c2337ac,Tigo,institution_organization,Tigo,1,1,1,0,0
+NE_351e239b49558dd9,Movistar,institution_organization,Movistar,1,1,1,0,0
+NE_7ec09efc3b5c908c,Berlinas del Fonce,institution_organization,Berlinas del Fonce,1,1,1,0,0
+NE_112218d250bd5fcd,Rapido Ochoa,institution_organization,Rapido Ochoa,1,1,1,0,0
+NE_a34eebe6c2e8c4f0,Empresa Arauca,institution_organization,Empresa Arauca,1,1,1,0,0
+NE_37bd1c4bc4849a27,Expreso Palmira,institution_organization,Expreso Palmira,1,1,1,0,0
+NE_94834682dc1056c3,Fronteras - Continental Bus,institution_organization,Fronteras - Continental Bus,1,1,1,0,0
+NE_369312fff7f84a58,Turistren,transport_service,Turistren,1,1,1,0,0
+NE_289234189286e71c,InDrive,transport_service,InDrive,1,1,1,0,0
+NE_53d0187ee327c6c5,paseo millionario,cultural_event_practice,paseo millionario,1,1,1,0,0
+NE_2996812c98a81def,Millionaire Ride,cultural_event_practice,Millionaire Ride,1,1,1,0,0
+NE_fc49b9aceb09e69c,Shuttle Service,transport_service,Shuttle Service,1,1,1,0,0
+NE_ba8598f9ea9bf5b9,Transmilenio y SITP,named_product_work,Transmilenio y SITP,1,1,1,0,0
+NE_6d66b4fece4acbb7,Teleférico de Monserrate,transport_service,Teleférico de Monserrate,1,1,1,0,0
+NE_af964e9821985df5,colectivo,transport_service,colectivo,1,1,1,0,0
+NE_47a33882ecd44a8c,Colectivos,transport_service,Colectivos,1,1,1,0,0
+NE_49f3c1706b3a3a1b,Modern Art Museum,institution_organization,Modern Art Museum,1,1,1,0,1
+NE_337cf1b7c2cd9928,Maloka Science Center,institution_organization,Maloka Science Center,1,1,1,0,1
+NE_e473192a87dcae77,Easter Week,cultural_event_practice,Easter Week,1,1,1,0,0
+NE_984ea5d74cbc6a0a,Catedral de Sal,institution_organization,Catedral de Sal,1,1,1,0,1
+NE_780c9cbc40af0c32,Robert Trent Jones Sr.,person,Robert Trent Jones Sr.,1,1,1,0,0
+NE_8fd2a6fc0d969679,PGA Tour Americas,institution_organization,PGA Tour Americas,1,1,1,0,0
+NE_0378081de1d517f6,Goethe Institut,institution_organization,Goethe Institut,1,1,1,0,0
+NE_bf9766dd0403c073,Brazil-Colombia Cultural Institute (IBRACO),institution_organization,Brazil-Colombia Cultural Institute (IBRACO),1,1,1,0,0
+NE_ffcdc8c4eec963c9,Relato,institution_organization,Relato,1,1,1,0,0
+NE_9ed1515819dec61f,Pizza,food_drink,Pizza,1,1,1,0,0
+NE_d4bf87284811c408,Wok,institution_organization,Wok,1,1,1,0,0
+NE_c38a4dc66a239938,broaster,food_drink,broaster,1,1,1,0,0
+NE_af13598010b8236a,Tramonti,institution_organization,Tramonti,1,1,1,0,0
+NE_f1e28b064721fe35,First Aid International,institution_organization,First Aid International,1,1,1,0,0
+NE_a87f0b921bfb3784,Dr. Peter Jasinski,person,Dr. Peter Jasinski,1,1,1,0,0
+NE_169147906528567f,Australian Embassy in Bogota,institution_organization,Australian Embassy in Bogota,1,1,1,0,0
+NE_3f82abd12c938a75,French Embassy,institution_organization,French Embassy,1,1,1,0,0
+NE_667e55d79f7d12a0,Embassy,institution_organization,Embassy,1,1,1,0,0
+NE_16c792b4372deb2d,Andrés Carne de Res restaurant,institution_organization,Andrés Carne de Res restaurant,1,1,1,0,1
+NE_c44799cd988d08ce,Muisca Indian,cultural_group,Muisca Indian,1,1,1,0,0
+NE_c0f891a709e5cf57,Julio Mario Santo Domingo,person,Julio Mario Santo Domingo,1,1,1,0,0
+NE_bf1d3f0906c58004,National Capitol of Colombia,institution_organization,National Capitol of Colombia,1,1,1,0,1
+NE_9104ab70a8b1ea0b,Primate Cathedral of Bogota,institution_organization,Primate Cathedral of Bogota,1,1,1,0,1
+NE_9343d8d9ea95e72e,World Cities Study Group and Network (GaWC),institution_organization,World Cities Study Group and Network (GaWC),1,1,1,0,0
+NE_1394454ccef817bc,ajiacos,food_drink,ajiacos,1,1,1,0,0
+NE_ff9eb16b22f77f07,Maloka Interactive sciences museums,institution_organization,Maloka Interactive sciences museums,1,1,1,0,1
+NE_70cdb968f96a6298,Gonzalo Jiménez de Quesada y Rivera,person,Gonzalo Jiménez de Quesada y Rivera,1,1,1,0,0
+NE_b3427ee8a6dc17cc,Paralelo 108,institution_organization,Paralelo 108,1,1,1,0,1
+NE_5c9ade62c9fd1b2f,Santa Barbara Buisiness park,institution_organization,Santa Barbara Buisiness park,1,1,1,0,1
+NE_7d9596d0395c460d,NH Royal,institution_organization,NH Royal,1,1,1,0,0
+NE_573258bda33940bf,W hotel Bogota,institution_organization,W hotel Bogota,1,1,1,0,1
+NE_aaa627b04161e15e,Hacienda Santa Barbara shopping mall,institution_organization,Hacienda Santa Barbara shopping mall,1,1,1,0,1
+NE_067cd687b38c0a6a,Sabana Train,transport_service,Sabana Train,1,1,1,0,0
+NE_f86460642fe9f6e4,JW Marriot,institution_organization,JW Marriot,1,1,1,0,1
+NE_0baf9cf0a7b4eafb,Bogota Eats Festival,cultural_event_practice,Bogota Eats Festival,1,1,1,0,0
+NE_20ac4f56311d5d44,Colombian dishes,food_drink,Colombian dishes,1,1,1,0,0
+NE_ad23404b1931393c,Four Seasons Hotel Casa Medina,institution_organization,Four Seasons Hotel Casa Medina,1,1,1,0,1
+NE_ae0966cf2f9df0fa,Basilica of our lady of Lourdes,institution_organization,Basilica of our lady of Lourdes,1,1,1,0,1
+NE_b56b78662e2766ea,LGBT,cultural_group,LGBT,1,1,1,0,0
+NE_4d67802d1aeda132,Theatron de Pelicula,institution_organization,Theatron de Pelicula,1,1,1,0,1
+NE_98134f29779ee1b1,Julio Mario Santo Domingo theater,institution_organization,Julio Mario Santo Domingo theater,1,1,1,0,1
+NE_82eaf348d48ce5d4,Marriott,institution_organization,Marriott,1,1,1,0,0
+NE_8e3f5e915594cdb4,Hilton,institution_organization,Hilton,1,1,1,0,0
+NE_c47970877648e695,Metro Cable,transport_service,Metro Cable,1,1,1,0,0
+NE_34a533dfd7273a9b,Disney,institution_organization,Disney,1,1,1,0,0
+NE_451efc8079a4dddb,Aeromexico,institution_organization,Aeromexico,1,1,1,0,0
+NE_6bc6977d773f5a08,Interjet,institution_organization,Interjet,1,1,1,0,0
+NE_21087d12579ef3d7,jetBlue,institution_organization,jetBlue,1,1,1,0,0
+NE_a68999add325ba99,Spirit,institution_organization,Spirit,1,1,1,0,0
+NE_df9e29fe53470412,Aerolíneas Argentinas,institution_organization,Aerolíneas Argentinas,1,1,1,0,0
+NE_67c933e367de7ae8,Avior,institution_organization,Avior,1,1,1,0,0
+NE_77cf9a363c0fb1f0,TAME,institution_organization,TAME,1,1,1,0,0
+NE_32697267cf8c22de,Cubana de Aviacion,institution_organization,Cubana de Aviacion,1,1,1,0,0
+NE_7fbef29d463c2a14,Air Europa,institution_organization,Air Europa,1,1,1,0,0
+NE_60282ac916350561,Turkish,institution_organization,Turkish,1,1,1,0,0
+NE_e1ad56cba55c2f1b,VivaColombia,institution_organization,VivaColombia,1,1,1,0,0
+NE_094a367b026246fb,LAN,institution_organization,LAN,1,1,1,0,0
+NE_b107eb6e39be31e3,Aires Colombia,institution_organization,Aires Colombia,1,1,1,0,0
+NE_25a89501122fbd33,Ryanair,institution_organization,Ryanair,1,1,1,0,0
+NE_d905697d353c817c,Star Alliance,institution_organization,Star Alliance,1,1,1,0,0
+NE_1c94bb574e40820c,OneWorld,institution_organization,OneWorld,1,1,1,0,0
+NE_07863e7a6a2154ba,MasterCard,institution_organization,MasterCard,1,1,1,0,0
+NE_268ef950ed2a699c,AmericanExpress,institution_organization,AmericanExpress,1,1,1,0,0
+NE_ac18ec39434661e5,Red Cross,institution_organization,Red Cross,1,1,1,0,0
+NE_92cf8f30fcfb321c,SITP Urbano Buses,transport_service,SITP Urbano Buses,1,1,1,0,0
+NE_ed3f2bd211e38904,Moveo,institution_organization,Moveo,1,1,1,0,0
+NE_dcf19e9328b98f78,Tedecol,institution_organization,Tedecol,1,1,1,0,0
+NE_d690b1f916f44615,Bolivariano,institution_organization,Bolivariano,1,1,1,0,0
+NE_28042be35fb6abfb,Pinbus,institution_organization,Pinbus,1,1,1,0,0
+NE_7bde998f8307ec97,Redbus,institution_organization,Redbus,1,1,1,0,0
+NE_b8d19b6206b72bf4,DEA,institution_organization,DEA,1,1,1,0,0
+NE_6c01acada2b35890,Tappsi,named_product_work,Tappsi,1,1,1,0,0
+NE_28ac492598cb161a,EasyTaxi,named_product_work,EasyTaxi,1,1,1,0,0
+NE_e61d241ed697151b,Trasmilenio,transport_service,Trasmilenio,1,1,1,0,0
+NE_acbd5e104bddcae8,SITP Urbano,transport_service,SITP Urbano,1,1,1,0,0
+NE_020bce7455d56e06,The Original Bogota Graffiti Tour,institution_organization,The Original Bogota Graffiti Tour,1,1,1,0,0
+NE_9b5a29a4e20308f5,Colombian Pesos,named_product_work,Colombian Pesos,1,1,1,0,0
+NE_6ed8eebad6c37c51,Jose Vargas Vila,person,Jose Vargas Vila,1,1,1,0,0
+NE_976cd86391a7f150,La Catedral,institution_organization,La Catedral,1,1,1,0,1
+NE_cdfa82f54a7146ca,Catholic Churches,institution_organization,Catholic Churches,1,1,1,0,0
+NE_d68c92187dd2800e,Casa de Moneda,institution_organization,Casa de Moneda,1,1,1,0,1
+NE_8777936a02113abb,El Museo del Oro,institution_organization,El Museo del Oro,1,1,1,0,1
+NE_e3576a79272fda4c,Cultural Heritage Museum,institution_organization,Cultural Heritage Museum,1,1,1,0,1
+NE_a5f9c7471029cba1,DIBS by Culture Shock Colombia,institution_organization,DIBS by Culture Shock Colombia,1,1,1,0,1
+NE_14940d136f8abcb0,Prudencia,institution_organization,Prudencia,1,1,1,0,1
+NE_26353db0c9125cc9,Simon Velez,person,Simon Velez,1,1,1,0,0
+NE_d75289d9837f0f09,Emerald Museum,institution_organization,Emerald Museum,1,1,1,0,1
+NE_e33a84c2b0a71ea2,Gregorio Vázquez de Arce y Ceballos,person,Gregorio Vázquez de Arce y Ceballos,1,1,1,0,0
+NE_620b43139066d01f,Rufino Tamayo,person,Rufino Tamayo,1,1,1,0,0
+NE_200d01b79fac519e,David Alfaro Siqueiros,person,David Alfaro Siqueiros,1,1,1,0,0
+NE_3c67b89fd75324ee,Eduardo Santos,person,Eduardo Santos,1,1,1,0,0
+NE_9c22a34702e8bb53,Colonial Museum,institution_organization,Colonial Museum,1,1,1,0,1
+NE_d05d95e221230327,Virgin of the Light,named_product_work,Virgin of the Light,1,1,1,0,0
+NE_81dcfb337b9d6dc0,Gregorio Vásquez de Arce y Ceballos,person,Gregorio Vásquez de Arce y Ceballos,1,1,1,0,0
+NE_e5d891c3f67d2a55,Museum Francisco José de Caldas,institution_organization,Museum Francisco José de Caldas,1,1,1,0,1
+NE_e11aa20b877233a2,Museum of Regional Costumes,institution_organization,Museum of Regional Costumes,1,1,1,0,1
+NE_25f0253016e54f36,Museum of Religious Art,institution_organization,Museum of Religious Art,1,1,1,0,1
+NE_36951abc6ac257de,National Police Historical Museum,institution_organization,National Police Historical Museum,1,1,1,0,1
+NE_e70b18a5c6e8950d,Military Museum,institution_organization,Military Museum,1,1,1,0,1
+NE_2ba38ab2b0bf4100,Korean War,cultural_event_practice,Korean War,1,1,1,0,0
+NE_38b8cced8749a004,Transferico,transport_service,Transferico,1,1,1,0,0
+NE_c889f0a07da58f0b,Museum of Modern Art of Bogota,institution_organization,Museum of Modern Art of Bogota,1,1,1,0,1
+NE_64500c6e24d5c1cd,Édgar Negret,person,Édgar Negret,1,1,1,0,0
+NE_e4f3c990871e73c0,Planetario Distrital,institution_organization,Planetario Distrital,1,1,1,0,1
+NE_3bf5a18458a1b61e,Plaza de Toros de Santamaria,institution_organization,Plaza de Toros de Santamaria,1,1,1,0,1
+NE_70a9c84e8888bf3d,PPlaza de Toros de Santamaría,institution_organization,PPlaza de Toros de Santamaría,1,1,1,0,1
+NE_da1d2e0b56705bc3,Photography Museum,institution_organization,Photography Museum,1,1,1,0,1
+NE_c3d5171e6d25a3a0,Hacienda Santa Bárbara,institution_organization,Hacienda Santa Bárbara,1,1,1,0,1
+NE_240b196c240d6c7c,Pepe Sierra,person,Pepe Sierra,1,1,1,0,0
+NE_7b9c934a18a76229,Parque & Museo El Chico,institution_organization,Parque & Museo El Chico,1,1,1,0,1
+NE_b7c659874c61b150,Chicó Museum,institution_organization,Chicó Museum,1,1,1,0,1
+NE_e5cd6a9cc2b6cbbc,Jardín Botánico José Celestino Mutis,institution_organization,Jardín Botánico José Celestino Mutis,1,1,1,0,1
+NE_97d18f28f8febfce,Santa Clara Church,institution_organization,Santa Clara Church,1,1,1,0,1
+NE_c67dabbf919e8001,Liberators,cultural_group,Liberators,1,1,1,0,0
+NE_8ce81a20075cbb26,Louvre,institution_organization,Louvre,1,1,1,0,1
+NE_3ca255d76a63a716,Prado,institution_organization,Prado,1,1,1,0,1
+NE_afefea1d7739d6a5,Wok Asian,institution_organization,Wok Asian,1,1,1,0,0
+NE_4cd2a855cf83193a,International Gold Museum of Colombia,institution_organization,International Gold Museum of Colombia,1,1,1,0,1
+NE_857256fa564a1b61,National Military Museum,institution_organization,National Military Museum,1,1,1,0,1
+NE_ca5ecfb99afddb72,Bogota Museum of Modern Art (MAMBO),institution_organization,Bogota Museum of Modern Art (MAMBO),1,1,1,0,1
+NE_0bcfa16eb33d0b68,Maloka Interactice Sciences Museum,institution_organization,Maloka Interactice Sciences Museum,1,1,1,0,1
+NE_4b1d97f475cb6d62,National Museum of Natural History,institution_organization,National Museum of Natural History,1,1,1,0,1
+NE_57c9fd5d80d0b097,Kid Museum,institution_organization,Kid Museum,1,1,1,0,1
+NE_cd20485abafca560,National Independence Museum,institution_organization,National Independence Museum,1,1,1,0,1
+NE_a3065372bfb22071,Colonial Museum of Bogota,institution_organization,Colonial Museum of Bogota,1,1,1,0,1
+NE_89e3faa248ff7177,Quinta de Bolivar Museum,institution_organization,Quinta de Bolivar Museum,1,1,1,0,1
+NE_8b8f3554de3e051e,Planetarium of Bogota,institution_organization,Planetarium of Bogota,1,1,1,0,1
+NE_ecf19ac563de9f99,Dibs,institution_organization,Dibs,1,1,1,0,1
+NE_9cd48910c3ad5ccd,Second Hand Market,institution_organization,Second Hand Market,1,1,1,0,1
+NE_d3656a9d35a86484,Mountain Bike Tours,cultural_event_practice,Mountain Bike Tours,1,1,1,0,0
+NE_6e216033195cd930,Colombian Conflict,cultural_event_practice,Colombian Conflict,1,1,1,0,0
+NE_015e6333d7e3e53a,Universidad de America,institution_organization,Universidad de America,1,1,1,0,1
+NE_f94e9acf07309493,Universidad Piloto de Colombia,institution_organization,Universidad Piloto de Colombia,1,1,1,0,1
+NE_93214c7ddfdf2144,Meboc Institute,institution_organization,Meboc Institute,1,1,1,0,1
+NE_b139cfad9e116e6d,Brazil-Colombia Cultural Institute,institution_organization,Brazil-Colombia Cultural Institute,1,1,1,0,1
+NE_f8bbd59681d4fa41,IBRACO,institution_organization,IBRACO,1,1,1,0,0
+NE_3404226e57425588,Study Spanish Colombia,named_product_work,Study Spanish Colombia,1,1,1,0,0
+NE_eaab90342da5147d,Lenguache ¡Habla Español!,institution_organization,Lenguache ¡Habla Español!,1,1,1,0,1
+NE_c56db799e95b7d77,Nueva lengua,institution_organization,Nueva lengua,1,1,1,0,1
+NE_80cabdc88b9e59b9,Galeria AMEB,institution_organization,Galeria AMEB,1,1,1,0,1
+NE_827db40bfe2fe472,Alicia Bonilla,person,Alicia Bonilla,1,1,1,0,0
+NE_8184059c5682aca4,Ernesto Velasco,person,Ernesto Velasco,1,1,1,0,0
+NE_582b7ba55d2a59c4,Salsa Classes Bogotá,institution_organization,Salsa Classes Bogotá,1,1,1,0,1
+NE_5f5c81b54ecc247c,Neotropical,institution_organization,Neotropical,1,1,1,0,0
+NE_b57e9659b5eae711,Lerner,institution_organization,Lerner,1,1,1,0,0
+NE_9e52fc80e0876857,Art Books,institution_organization,Art Books,1,1,1,0,0
+NE_56a3476fb1210a04,Museum of Modern Art (MAMBO),institution_organization,Museum of Modern Art (MAMBO),1,1,1,0,1
+NE_2813a10668364a53,Planetery of Bogotá,institution_organization,Planetery of Bogotá,1,1,1,0,1
+NE_d54d1242778d2e7c,Strauss & Bowden,institution_organization,Strauss & Bowden,1,1,1,0,0
+NE_8353ee9d5b9c2094,Schumacher,institution_organization,Schumacher,1,1,1,0,0
+NE_d7f99815e8fc614c,Lievano,institution_organization,Lievano,1,1,1,0,0
+NE_30699063f13e1fba,Bulgari,institution_organization,Bulgari,1,1,1,0,0
+NE_647308d903007051,Rolex,institution_organization,Rolex,1,1,1,0,0
+NE_bec77747bd11b2b8,Salvatore Ferragamo,institution_organization,Salvatore Ferragamo,1,1,1,0,0
+NE_801321025a0d9165,Prada,institution_organization,Prada,1,1,1,0,0
+NE_8cfde6efdfc4ed5a,Hermes,institution_organization,Hermes,1,1,1,0,0
+NE_8eacdfd26662076c,Dior,institution_organization,Dior,1,1,1,0,0
+NE_bb4b86d68476b338,Massimo Dutti,institution_organization,Massimo Dutti,1,1,1,0,0
+NE_1de141784cb7f67d,Emporio Armani,institution_organization,Emporio Armani,1,1,1,0,0
+NE_f0ec3fb2d664c8b8,Mario Hernandez,institution_organization,Mario Hernandez,1,1,1,0,0
+NE_b8510932dad3ddf0,Ferrari,institution_organization,Ferrari,1,1,1,0,0
+NE_9c15e816069946fb,Porsche,institution_organization,Porsche,1,1,1,0,0
+NE_cfd90577e2ee4e4b,Messarati,institution_organization,Messarati,1,1,1,0,0
+NE_8258eb4d6b8aceb8,Mercedes Benz,institution_organization,Mercedes Benz,1,1,1,0,0
+NE_936d786223f69669,Range Rover,institution_organization,Range Rover,1,1,1,0,0
+NE_297be70eb47b1a3e,Thundra Outdoors,institution_organization,Thundra Outdoors,1,1,1,0,0
+NE_69e0b835285c443a,MonoDedo,institution_organization,MonoDedo,1,1,1,0,0
+NE_ead28b035534fb6d,Home Center,institution_organization,Home Center,1,1,1,0,0
+NE_bedc3a6b5b66cee0,14 Ochomiles,institution_organization,14 Ochomiles,1,1,1,0,0
+NE_af3ba8d37f9d272a,El Mundo De La Camiseta,institution_organization,El Mundo De La Camiseta,1,1,1,0,0
+NE_c6f06c3cdb15f493,La Superliga,institution_organization,La Superliga,1,1,1,0,0
+NE_38fe1a648f2f13da,Hamburguesas El Corral,institution_organization,Hamburguesas El Corral,1,1,1,0,0
+NE_1332155192870bff,Pollo Frisby,institution_organization,Pollo Frisby,1,1,1,0,0
+NE_598219702cc5f931,Jeno's Pizza,institution_organization,Jeno's Pizza,1,1,1,0,0
+NE_426462b62d59bbaa,Alhazar Comida Creativa,institution_organization,Alhazar Comida Creativa,1,1,1,0,0
+NE_ced54a71b497f079,Café Hibiscus,institution_organization,Café Hibiscus,1,1,1,0,0
+NE_e929834af0667d70,Henry Comida Rapida,institution_organization,Henry Comida Rapida,1,1,1,0,0
+NE_cb3551517d9fe17f,Los Andes University,institution_organization,Los Andes University,1,1,1,0,0
+NE_e9605a74009672a3,godzilla,food_drink,godzilla,1,1,1,0,0
+NE_15a5665a0675e9cb,Asociación Construimos Futuro,institution_organization,Asociación Construimos Futuro,1,1,1,0,0
+NE_5ecd1a046712c4f6,Sobrebarriga a la criolla,food_drink,Sobrebarriga a la criolla,1,1,1,0,0
+NE_82aff4c409a95f73,huesos de marrano,food_drink,huesos de marrano,1,1,1,0,0
+NE_a0be879f428b1d07,sancocho de gallina,food_drink,sancocho de gallina,1,1,1,0,0
+NE_e9f8e75dd3220025,cordero sudado,food_drink,cordero sudado,1,1,1,0,0
+NE_208848e8b6d91a9a,PitaWok,institution_organization,PitaWok,1,1,1,0,0
+NE_b1e5a6e49e3e3ccb,La Monapizza,institution_organization,La Monapizza,1,1,1,0,0
+NE_aa1cf369769f4db7,Tapas Macarena,institution_organization,Tapas Macarena,1,1,1,0,0
+NE_23184af9bb8002b7,La Taperia,institution_organization,La Taperia,1,1,1,0,0
+NE_1a14725e02bbde55,Flamenco,cultural_event_practice,Flamenco,1,1,1,0,0
+NE_206a651d6f34ecf5,Cadaqués,institution_organization,Cadaqués,1,1,1,0,0
+NE_98b0a5b740f1099d,Paella,food_drink,Paella,1,1,1,0,0
+NE_7d90ee7d04f2d678,Thezera,institution_organization,Thezera,1,1,1,0,0
+NE_79618050ff245e70,Peppered New York Strip,food_drink,Peppered New York Strip,1,1,1,0,0
+NE_fd3d48bdd5ef9f8a,Rosemary Chicken,food_drink,Rosemary Chicken,1,1,1,0,0
+NE_8483aff8db61a478,Tuna Tartar,food_drink,Tuna Tartar,1,1,1,0,0
+NE_4d06f88bb8d3ed39,Lamp Chops,food_drink,Lamp Chops,1,1,1,0,0
+NE_e2e95e7901d0d0e1,Coconut Breaded Grouper,food_drink,Coconut Breaded Grouper,1,1,1,0,0
+NE_c301f75ab52fa076,Jazz,cultural_event_practice,Jazz,1,1,1,0,0
+NE_93a96d88a84bacb1,Abasto,institution_organization,Abasto,1,1,1,0,0
+NE_60af64ad477ec556,Astrid y Gaston,institution_organization,Astrid y Gaston,1,1,1,0,0
+NE_04d8daabcd5fd8be,pan de chocolate,food_drink,pan de chocolate,1,1,1,0,0
+NE_31d2dff999512d80,Five Star Diamond Award,named_product_work,Five Star Diamond Award,1,1,1,0,0
+NE_52ee633e12df4f8a,Harry Sasson Restaurante,institution_organization,Harry Sasson Restaurante,1,1,1,0,0
+NE_566cbfb6f8ecfdc5,La Table de Michel,institution_organization,La Table de Michel,1,1,1,0,0
+NE_574229a28b04fb84,La Table de Miguel,institution_organization,La Table de Miguel,1,1,1,0,0
+NE_6fc8068988686827,"SUNA, Camino Natural",institution_organization,"SUNA, Camino Natural",1,1,1,0,0
+NE_d63a5bc750127795,Suna,institution_organization,Suna,1,1,1,0,0
+NE_4aae6c1b47cb5e5a,Balzac,institution_organization,Balzac,1,1,1,0,0
+NE_e5c67afeee8b7370,Cafe Tostion,institution_organization,Cafe Tostion,1,1,1,0,0
+NE_cbbbe57fb4e31893,Casa Mexicana,institution_organization,Casa Mexicana,1,1,1,0,0
+NE_32970771ae5bd5c1,Club Colombia,institution_organization,Club Colombia,1,1,1,0,0
+NE_998042cf7d29408a,Panne Cook,food_drink,Panne Cook,1,1,1,0,0
+NE_56bf08ee5bdd4dd4,Hard Rock Cafe Bogota,institution_organization,Hard Rock Cafe Bogota,1,1,1,0,1
+NE_11d0ed0122bfe548,Restaurant Andres Carne de Res,institution_organization,Restaurant Andres Carne de Res,1,1,1,0,1
+NE_ed9481ec1439b40d,Andres D.C. (De Corazon),institution_organization,Andres D.C. (De Corazon),1,1,1,0,1
+NE_e66388543df8f758,Jirafa,food_drink,Jirafa,1,1,1,0,0
+NE_d72a9156f7ddee45,Campín Calamari,food_drink,Campín Calamari,1,1,1,0,0
+NE_4a0a838ec74b159b,Cedritos Chips,food_drink,Cedritos Chips,1,1,1,0,0
+NE_3d38c3a63da3e8c7,Centrico,institution_organization,Centrico,1,1,1,0,0
+NE_ba29c14776184c07,Cha-Cha club,institution_organization,Cha-Cha club,1,1,1,0,0
+NE_9cff55b6e1b3e65b,El Bandido,institution_organization,El Bandido,1,1,1,0,0
+NE_65d6f4e18cf88719,Gato Gris,institution_organization,Gato Gris,1,1,1,0,0
+NE_e45dcdccac6d39f6,Gato Negro,institution_organization,Gato Negro,1,1,1,0,0
+NE_bb40961511981f5e,Gnoveva,institution_organization,Gnoveva,1,1,1,0,0
+NE_5f7cea3658dc468e,Kubiko Bar,institution_organization,Kubiko Bar,1,1,1,0,0
+NE_aad4e64f4e5b7a3b,Kukaramakara,institution_organization,Kukaramakara,1,1,1,0,0
+NE_ed4bcde84b44ee07,Pravda,institution_organization,Pravda,1,1,1,0,1
+NE_b64d6c68d5dec928,Martinis,food_drink,Martinis,1,1,1,0,0
+NE_e3ca21c4ca3d2ef8,Lychee Martini,food_drink,Lychee Martini,1,1,1,0,0
+NE_7c2d6dcce5a1e51f,Salto del Angel,institution_organization,Salto del Angel,1,1,1,0,1
+NE_234c638ba4711f26,Gavanna,institution_organization,Gavanna,1,1,1,0,0
+NE_f4c44266a2dfad98,Velvet,institution_organization,Velvet,1,1,1,0,0
+NE_25b4427027fc60cc,Amatista,institution_organization,Amatista,1,1,1,0,0
+NE_0c7370e08b85bb42,Barbarosa,institution_organization,Barbarosa,1,1,1,0,0
+NE_1ccb7152b2e73761,Salome Pagana,institution_organization,Salome Pagana,1,1,1,0,0
+NE_3784b6419c484732,Nabu,institution_organization,Nabu,1,1,1,0,0
+NE_00b04a75758c27ad,Gringo Tuesdays,cultural_event_practice,Gringo Tuesdays,1,1,1,0,0
+NE_354bef9bc3ac2aab,Anandamayi Hostel,institution_organization,Anandamayi Hostel,1,1,1,0,1
+NE_f201fbd10cdeadd8,Anandamayi,institution_organization,Anandamayi,1,1,1,0,0
+NE_04c9a60435c9b493,Sai Baba,person,Sai Baba,1,1,1,0,0
+NE_10c932ece8048a73,Fatima,institution_organization,Fatima,1,1,1,0,1
+NE_8fe98c2583423755,Bogota B&B hostel,institution_organization,Bogota B&B hostel,1,1,1,0,1
+NE_9fe6c8d1d6a9847c,Casa Locombia,institution_organization,Casa Locombia,1,1,1,0,1
+NE_a3da975b89fe969b,Chapinorte Hostel Bogota,institution_organization,Chapinorte Hostel Bogota,1,1,1,0,1
+NE_2f034078fc50ddcf,Hostal Sue,institution_organization,Hostal Sue,1,1,1,0,1
+NE_fcd2c2111317fc4a,The Cranky Croc,institution_organization,The Cranky Croc,1,1,1,0,1
+NE_6177321eac992341,Andy,person,Andy,1,1,1,0,0
+NE_c0b92c5f7c07182c,Destino Nómada Hostel,institution_organization,Destino Nómada Hostel,1,1,1,0,1
+NE_d8f4a58d2cbc2104,La Salle,institution_organization,La Salle,1,1,1,0,1
+NE_81b6b7878f2752a8,Hostal Cacique Sugamuxi,institution_organization,Hostal Cacique Sugamuxi,1,1,1,0,1
+NE_6df34af456454fc7,Hostal CASU,institution_organization,Hostal CASU,1,1,1,0,1
+NE_e86f61585130931a,Hostal Colonial La Quinta,institution_organization,Hostal Colonial La Quinta,1,1,1,0,1
+NE_4eeb340378ba4fad,Hostal Fatima,institution_organization,Hostal Fatima,1,1,1,0,1
+NE_c7fc908b14a118a5,Hostal Martinik,institution_organization,Hostal Martinik,1,1,1,0,1
+NE_950208bb2ade99a2,Hostal Sayta,institution_organization,Hostal Sayta,1,1,1,0,1
+NE_51307e0431d266bd,Sayta Hostal,institution_organization,Sayta Hostal,1,1,1,0,1
+NE_002b2a8d092e086c,Masaya - Boutique Hostel,institution_organization,Masaya - Boutique Hostel,1,1,1,0,1
+NE_6ac5fa912d8753bd,Musicology Hostel,institution_organization,Musicology Hostel,1,1,1,0,1
+NE_f7c46f7f53cc0b99,North House Hostel Zona Rosa,institution_organization,North House Hostel Zona Rosa,1,1,1,0,1
+NE_e76fca97550251d7,Platypus Hostel,institution_organization,Platypus Hostel,1,1,1,0,1
+NE_3bf39bf3fe465c06,Herman,person,Herman,1,1,1,0,0
+NE_b1414d777f3ecc89,Casa Bellavista,institution_organization,Casa Bellavista,1,1,1,0,1
+NE_4a13e4ef5121ffcd,Hotel Aragon,institution_organization,Hotel Aragon,1,1,1,0,1
+NE_116a56dd894285fb,Hotel Dorantes,institution_organization,Hotel Dorantes,1,1,1,0,1
+NE_c4a539c5c51682a3,Hotel Internacional,institution_organization,Hotel Internacional,1,1,1,0,1
+NE_768206a3d9c1ada1,Hoteles B3,institution_organization,Hoteles B3,1,1,1,0,1
+NE_24e080fc4cb5743e,Hotel Charlie's Place,institution_organization,Hotel Charlie's Place,1,1,1,0,1
+NE_bda71bf0189f128e,Hotel Confort Bogota,institution_organization,Hotel Confort Bogota,1,1,1,0,1
+NE_325394a6617f2e9f,Furnished Flat in Bogota,institution_organization,Furnished Flat in Bogota,1,1,1,0,1
+NE_0be2e7ae149f059e,Abadia Colonial,institution_organization,Abadia Colonial,1,1,1,0,1
+NE_4c3280c17f9d982c,Italian,food_drink,Italian,1,1,1,0,0
+NE_0c4267e5e796562a,Arlington Place,institution_organization,Arlington Place,1,1,1,0,1
+NE_a01e5794d3c621fd,A Bogotá on Holidays,institution_organization,A Bogotá on Holidays,1,1,1,0,1
+NE_d0da34b5af9db35a,Hotel Bogotá Virrey,institution_organization,Hotel Bogotá Virrey,1,1,1,0,1
+NE_4f3e752640b16147,Hotel Casa Deco,institution_organization,Hotel Casa Deco,1,1,1,0,1
+NE_be8ca85074628bb2,Hotel Casona del Patio,institution_organization,Hotel Casona del Patio,1,1,1,0,1
+NE_7192cf3fea51b431,Hotel Chorro de Quevedo,institution_organization,Hotel Chorro de Quevedo,1,1,1,0,1
+NE_21f81d28fa4bda23,Hotel Confort 80,institution_organization,Hotel Confort 80,1,1,1,0,1
+NE_03865b9a5ab90f4e,Hotel Egina Bogota,institution_organization,Hotel Egina Bogota,1,1,1,0,1
+NE_6ef52f0f1f8fb5c5,Hotel Emaus Bogota,institution_organization,Hotel Emaus Bogota,1,1,1,0,1
+NE_0a0dff7453c9b0bc,Jardin de Emaus restaurant,institution_organization,Jardin de Emaus restaurant,1,1,1,0,1
+NE_2da26eb3299a0c14,Hotel Excelsior,institution_organization,Hotel Excelsior,1,1,1,0,1
+NE_5418dd8327e500d6,Lloyd's Apartasuites,institution_organization,Lloyd's Apartasuites,1,1,1,0,1
+NE_18da76598281af0c,Hotel Lourdes,institution_organization,Hotel Lourdes,1,1,1,0,1
+NE_72b7fa5e5fc44820,Hotel Le Manoir Bogota,institution_organization,Hotel Le Manoir Bogota,1,1,1,0,1
+NE_bedff978729ebf01,Prisma Suites Chicó,institution_organization,Prisma Suites Chicó,1,1,1,0,1
+NE_e556a9520e180fb7,Hotel San Sebastian,institution_organization,Hotel San Sebastian,1,1,1,0,1
+NE_3faa4c771a617a83,Hotel Santafe Real,institution_organization,Hotel Santafe Real,1,1,1,0,1
+NE_1a3ced47338c7a1c,Tivoli Suites,institution_organization,Tivoli Suites,1,1,1,0,1
+NE_b873c62528c3d569,Hotel Virrey Park,institution_organization,Hotel Virrey Park,1,1,1,0,1
+NE_ee30481ed14ada8b,Oasis Collections,institution_organization,Oasis Collections,1,1,1,0,0
+NE_debc07c990d31b52,Top Villa Provider,named_product_work,Top Villa Provider,1,1,1,0,0
+NE_9782521a1db63740,Condé Nast Traveler,institution_organization,Condé Nast Traveler,1,1,1,0,0
+NE_821360356d8b2294,B.O.G. Hotel,institution_organization,B.O.G. Hotel,1,1,1,0,1
+NE_6c5b37d406004c22,Bog Hotel,institution_organization,Bog Hotel,1,1,1,0,1
+NE_0191eee0bb574f32,Hotel Retiro 84,institution_organization,Hotel Retiro 84,1,1,1,0,1
+NE_5f409643ce091a61,Breton Hill Hotel Boutique,institution_organization,Breton Hill Hotel Boutique,1,1,1,0,1
+NE_06e808aba7f2cf5a,Casa Real 93,institution_organization,Casa Real 93,1,1,1,0,1
+NE_e014b10d36d05979,Bogota Marriott Hotel,institution_organization,Bogota Marriott Hotel,1,1,1,0,1
+NE_7931915db0ec3ea9,Cabrera Imperial,institution_organization,Cabrera Imperial,1,1,1,0,1
+NE_d94193c96fd8bd0e,Lugano Imperial Suites,institution_organization,Lugano Imperial Suites,1,1,1,0,1
+NE_3bdff2fc3794ba4c,Richmond Suites Hotel,institution_organization,Richmond Suites Hotel,1,1,1,0,1
+NE_58518fbe9b6faf70,Charleston Hotel,institution_organization,Charleston Hotel,1,1,1,0,1
+NE_6d4e1e71a1eab891,Hotel Casa Medina,institution_organization,Hotel Casa Medina,1,1,1,0,1
+NE_7235c14f4b714793,Habitel Hotel,institution_organization,Habitel Hotel,1,1,1,0,1
+NE_7f3fc6b937187302,Embassy Suites,institution_organization,Embassy Suites,1,1,1,0,1
+NE_05d56bf4161a4364,La Fontana Hotel,institution_organization,La Fontana Hotel,1,1,1,0,1
+NE_60e344ddf156fb56,Bogotá Royal,institution_organization,Bogotá Royal,1,1,1,0,1
+NE_3155533f2f8aa973,Andino Royal,institution_organization,Andino Royal,1,1,1,0,1
+NE_d0cb57ac789dfadd,Hacienda Royal,institution_organization,Hacienda Royal,1,1,1,0,1
+NE_f06c9efd074dda54,Casa Dann Carlton,institution_organization,Casa Dann Carlton,1,1,1,0,1
+NE_c2fa2be604eed307,Meliá Santa Fe,institution_organization,Meliá Santa Fe,1,1,1,0,1
+NE_1d7306abffb3bf3c,Radisson,institution_organization,Radisson,1,1,1,0,1
+NE_9377a481298fde19,La Boheme Royal,institution_organization,La Boheme Royal,1,1,1,0,1
+NE_c8c781c96ca628d1,Pavilion,institution_organization,Pavilion,1,1,1,0,1
+NE_4180871851905d3e,Bogotá Plaza,institution_organization,Bogotá Plaza,1,1,1,0,1
+NE_f9d53e8bec329a33,Cosmos 100 Hotel y Centro de Convenciones,institution_organization,Cosmos 100 Hotel y Centro de Convenciones,1,1,1,0,1
+NE_78f26f545f1df029,Hotel Capital,institution_organization,Hotel Capital,1,1,1,0,1
+NE_15394cc45153425b,Tequendama Crowne Plaza Hotel,institution_organization,Tequendama Crowne Plaza Hotel,1,1,1,0,1
+NE_ec80eba460f5b190,World Bank,institution_organization,World Bank,1,1,1,0,0
+NE_ba64114d73fcc402,US department of state,institution_organization,US department of state,1,1,1,0,0
+NE_b61ea3e170ede274,Tapsi,named_product_work,Tapsi,1,1,1,0,0
+NE_803c76f2e1d61821,City TV,institution_organization,City TV,1,1,1,0,0
+NE_33599557a3298f23,Radio Santa Fé,institution_organization,Radio Santa Fé,1,1,1,0,1
+NE_35e94cf9af789b44,Bogota Brilliance,institution_organization,Bogota Brilliance,1,1,1,0,1
+NE_1b77d153fb7c9fae,Chiva,transport_service,Chiva,1,1,1,0,0
+NE_b1e3794d9b5db91e,Muisca Indian Kings,cultural_group,Muisca Indian Kings,1,1,1,0,0
+NE_35ef18ff666e41c8,Battle of Boyacá,cultural_event_practice,Battle of Boyacá,1,1,1,0,0
+NE_c16f98525e0c64b4,bogotazo,cultural_event_practice,bogotazo,1,1,1,0,0
+NE_559359f07850f1bc,Liberal,institution_organization,Liberal,1,1,1,0,0
+NE_c152d5bbb379c3f9,Conservative,institution_organization,Conservative,1,1,1,0,0
+NE_222c720814e04274,Supreme Court,institution_organization,Supreme Court,1,1,1,0,0
+NE_4f49394ea3f49a60,Xavier Pontifical University,institution_organization,Xavier Pontifical University,1,1,1,0,1
+NE_63b990dc57d2d52d,University of Santo Tomás,institution_organization,University of Santo Tomás,1,1,1,0,1
+NE_f6ee55127b8aae0b,Botanical Institute,institution_organization,Botanical Institute,1,1,1,0,1
+NE_6f7533c885de8967,National Conservatory of Music,institution_organization,National Conservatory of Music,1,1,1,0,1
+NE_3eda707b491e7ef5,National Astronomical Observatory,institution_organization,National Astronomical Observatory,1,1,1,0,1
+NE_eaf1cf7288f33682,Columbus Theater,institution_organization,Columbus Theater,1,1,1,0,1
+NE_79a025d9c4f49dae,Claude Monet,person,Claude Monet,1,1,1,0,0
+NE_347592cdcc86efb8,Pablo Picasso,person,Pablo Picasso,1,1,1,0,0
+NE_64b8762aceb0d96a,Henri Matisse,person,Henri Matisse,1,1,1,0,0
+NE_799001e1299d85ea,Gustav Klimt,person,Gustav Klimt,1,1,1,0,0
+NE_53a24eed068f6663,Independiente Santa Fe,institution_organization,Independiente Santa Fe,1,1,1,0,0
+NE_4c9afebab2e1c41f,Club Deportivo La Equidad,institution_organization,Club Deportivo La Equidad,1,1,1,0,0
+NE_5b385b894d3ba692,Our Lady of Monserrate,person,Our Lady of Monserrate,1,1,1,0,0
+NE_30e16c55a6eb7ccc,Museo de Arte Moderno de Bogotá (MAMBO),institution_organization,Museo de Arte Moderno de Bogotá (MAMBO),1,1,1,0,1
+NE_2dc1c0140360c53b,Maloka Science and Technology Museum,institution_organization,Maloka Science and Technology Museum,1,1,1,0,1
+NE_2294c3a39038592e,cocido,food_drink,cocido,1,1,1,0,0
+NE_970f17d5f7e065ca,The Book Fair,cultural_event_practice,The Book Fair,1,1,1,0,0
+NE_63f069c578f9cce2,Theater Festival,cultural_event_practice,Theater Festival,1,1,1,0,0
+NE_144135af322fb0ca,Mercados de Las Pulgas,cultural_event_practice,Mercados de Las Pulgas,1,1,1,0,0
+NE_53d0c4e8e5a91531,British Airways,institution_organization,British Airways,1,1,1,0,0
+NE_01bc19289e8705c3,Integrated Public Transport System (SITP),transport_service,Integrated Public Transport System (SITP),1,1,1,0,0
+NE_5c3097e6a528e0f9,TuLlave Plus card,named_product_work,TuLlave Plus card,1,1,1,0,0
+NE_6657d724b31958a9,Taxis Libres,institution_organization,Taxis Libres,1,1,1,0,0
+NE_df71b0fe7a32bf25,rolas,cultural_group,rolas,1,1,1,0,0
+NE_13ed070478ef62c3,Netflix,institution_organization,Netflix,1,1,1,0,0
+NE_9a683e382b39e92a,Street Food: Latin America,named_product_work,Street Food: Latin America,1,1,1,0,0
+NE_687d3294968bf926,Azahar,institution_organization,Azahar,1,1,1,0,0
+NE_1bd7b690b0aa174a,tejos,cultural_event_practice,tejos,1,1,1,0,0
+NE_87c9bd16e299cc65,mechas,cultural_event_practice,mechas,1,1,1,0,0
+NE_72dad056f776582b,Tejo La Embajada,institution_organization,Tejo La Embajada,1,1,1,0,1
+NE_c117055ae5ba07b1,Satanás,named_product_work,Satanás,1,1,1,0,0
+NE_2819eab7c2effaef,Mario Mendoza,person,Mario Mendoza,1,1,1,0,0
+NE_250ff8c1dce4d97f,Pozzetto Massacre,cultural_event_practice,Pozzetto Massacre,1,1,1,0,0
+NE_14b6d93f81fc0a26,Wendy’s Trusted Travel Experts,institution_organization,Wendy’s Trusted Travel Experts,1,1,1,0,0
+NE_44524a9771d48642,Boris Seckovic,person,Boris Seckovic,1,1,1,0,0
+NE_c1f023c88cff468d,Amakuna,institution_organization,Amakuna,1,1,1,0,0
+NE_4b9e3051db3af103,Museum of Modern Art,institution_organization,Museum of Modern Art,1,1,1,0,1
+NE_3591e0ec5f00bf0b,El Mediterráneo,institution_organization,El Mediterráneo,1,1,1,0,1
+NE_b699b8ad395a2e3d,Bogotá Botanical Garden,institution_organization,Bogotá Botanical Garden,1,1,1,0,1
+NE_53a9d9f7d02a2154,The Click Clack Hotel,institution_organization,The Click Clack Hotel,1,1,1,0,1
+NE_ed308348e0c4abfd,Mini-Mal,institution_organization,Mini-Mal,1,1,1,0,1
+NE_2dd0926fc0ec5469,Nueve,institution_organization,Nueve,1,1,1,0,1
+NE_2f7f9ac2d6491958,El Chato,institution_organization,El Chato,1,1,1,0,1
+NE_a8b0ce0ab5874a71,Best Restaurant in Latin America,named_product_work,Best Restaurant in Latin America,1,1,1,0,0
+NE_b30f6d438e376d2e,Alvaro Clavijo,person,Alvaro Clavijo,1,1,1,0,0
+NE_7680c5931997ca10,Salvo Patria,institution_organization,Salvo Patria,1,1,1,0,1
+NE_669ab50af4c1c3b6,Latin America’s 50 Best,institution_organization,Latin America’s 50 Best,1,1,1,0,0
+NE_0757e186a8a37ea3,Lechona,food_drink,Lechona,1,1,1,0,0
+NE_2d114e6a5790fde2,Mercado La Perseverancia,institution_organization,Mercado La Perseverancia,1,1,1,0,1
+NE_e5a211cf26c2437c,Restaurant Leo,institution_organization,Restaurant Leo,1,1,1,0,0
+NE_9cfc29438a3dc847,Leonor Espinosa,person,Leonor Espinosa,1,1,1,0,0
+NE_5d702eb07928ed7b,Laura,person,Laura,1,1,1,0,0
+NE_230c4ac68304be1a,Jose Roca,person,Jose Roca,1,1,1,0,0
+NE_9eb7ee7f551d2f0a,Halloween,cultural_event_practice,Halloween,1,1,1,0,0
+NE_e718b2dd3e0ac1f9,Christmas,cultural_event_practice,Christmas,1,1,1,0,0
+NE_e3c83f3a774e28dc,New Years,cultural_event_practice,New Years,1,1,1,0,0
+NE_774ae30ab3ec8074,Colombian High court,institution_organization,Colombian High court,1,1,1,0,1
+NE_fb65fcf511d82607,Quinta Simon Bolivar,institution_organization,Quinta Simon Bolivar,1,1,1,0,1
+NE_c2203b72b8db8c43,Liberator,person,Liberator,1,1,1,0,0
+NE_6d5b23f0a58cad84,specialty coffee,food_drink,specialty coffee,1,1,0,1,0
+NE_b9eb1f2e2e0b9aa0,Indigenous cultures,cultural_group,Indigenous cultures,1,1,0,1,0
+NE_89209bcd890aed9c,huevos pericos,food_drink,huevos pericos,1,1,0,1,0
+NE_dee1b3a6092f9dbc,mazamorra,food_drink,mazamorra,1,1,0,1,0
+NE_f43518e8e93bc4bc,aguacate,food_drink,aguacate,1,1,0,1,0
+NE_a537ed6b7641ca12,interdenominational,cultural_group,interdenominational,1,1,0,1,0
+NE_4e128467350e35ca,Iglesia de La Tercera,institution_organization,Iglesia de La Tercera,1,1,0,1,1
+NE_507028509be2e5cf,Iglesia de Nuestra Señora del Carmen,institution_organization,Iglesia de Nuestra Señora del Carmen,1,1,0,1,1
+NE_14e473a7e7c7a29e,Catholic Bogotanos,cultural_group,Catholic Bogotanos,1,1,0,1,0
+NE_fb7808485f751a7a,Arab,cultural_group,Arab,1,1,0,1,0
+NE_fe7e138730c50150,Indian spirituality,cultural_event_practice,Indian spirituality,1,1,0,1,0
+NE_fd3e57b64514acab,bhakti,cultural_event_practice,bhakti,1,1,0,1,0
+NE_7fef24395d189ea8,Vedanta,cultural_event_practice,Vedanta,1,1,0,1,0
+NE_5e8b7dca6576b3fd,Ayurveda,cultural_event_practice,Ayurveda,1,1,0,1,0
+NE_a9f74d1ec36ebdeb,tea,food_drink,tea,1,1,0,1,0
+NE_28c8bc40adfe5cf7,japa,cultural_event_practice,japa,1,1,0,1,0
+NE_d452ac78798a18da,dals,food_drink,dals,1,1,0,1,0
+NE_02a658292e1af0e3,sabzis,food_drink,sabzis,1,1,0,1,0
+NE_7eccf12992f5ff5e,khichdi,food_drink,khichdi,1,1,0,1,0
+NE_7ea990e14adc8b3f,masala chai,food_drink,masala chai,1,1,0,1,0
+NE_8fc22d9b8809f6af,mantras,cultural_event_practice,mantras,1,1,0,1,0
+NE_91e0b797d434f665,Distrital,institution_organization,Distrital,1,1,0,1,1
+NE_1c5f085f9aec7eb0,La Javeriana,institution_organization,La Javeriana,1,1,0,1,1
+NE_391ea06cd98f9d2a,tintico,food_drink,tintico,1,1,0,1,0
+NE_061e5fd1c722e5e3,mogolla,food_drink,mogolla,1,1,0,1,0
+NE_8e6c038897642ac6,Four Seasons,institution_organization,Four Seasons,1,1,0,1,0
+NE_5cd5f6dfe3ace6fb,W Bogotá,institution_organization,W Bogotá,1,1,0,1,0
+NE_cf48814355e1e865,Andino,institution_organization,Andino,1,1,0,1,1
+NE_1ed91ce76d395a24,El Retiro,institution_organization,El Retiro,1,1,0,1,1
+NE_ef1f404d73019649,Catedral Primada de Colombia,institution_organization,Catedral Primada de Colombia,1,1,0,1,1
+NE_1a2290470e0aa754,San Francisco,institution_organization,San Francisco,1,1,0,1,1
+NE_811c8375068bdcaa,La Tercera,institution_organization,La Tercera,1,1,0,1,1
+NE_39b29680ac2e6105,La Veracruz,institution_organization,La Veracruz,1,1,0,1,1
+NE_f40035466d512729,Christian congregation,institution_organization,Christian congregation,1,1,0,1,0
+NE_45ebfb5be3103ba4,Bible studies,cultural_event_practice,Bible studies,1,1,0,1,0
+NE_970816814d823d87,Christian community,cultural_group,Christian community,1,1,0,1,0
+NE_1e516e531afb83a3,arroz con coco,food_drink,arroz con coco,1,1,0,1,0
+NE_becb2170335da098,five daily prayers,cultural_event_practice,five daily prayers,1,1,0,1,0
+NE_9c5b629fd457c97f,congregational prayer,cultural_event_practice,congregational prayer,1,1,0,1,0
+NE_17a9c257ed2f2705,Africans,cultural_group,Africans,1,1,0,1,0
+NE_d907f49119ec85bf,South Asians,cultural_group,South Asians,1,1,0,1,0
+NE_050a86f4f325dbfe,halal meat,food_drink,halal meat,1,1,0,1,0
+NE_04f5ac1918d68879,non-halal meat,food_drink,non-halal meat,1,1,0,1,0
+NE_de07109240fee835,Hinduism,cultural_group,Hinduism,1,1,0,1,0
+NE_411b019340d246e4,satsangs,cultural_event_practice,satsangs,1,1,0,1,0
+NE_15cd5abaf8597648,Indigenous Colombian,cultural_group,Indigenous Colombian,1,1,0,1,0
+NE_d9d9d8be7977f499,Jardín Botánico,institution_organization,Jardín Botánico,1,1,0,1,1
+NE_dcd934a969ca0b21,Sunday flea market,cultural_event_practice,Sunday flea market,1,1,0,1,0
+NE_6c0ab3ed289bcb2c,Botanical Garden,institution_organization,Botanical Garden,1,1,0,1,1
+NE_bd23d73c019e9d2f,school bus,transport_service,school bus,1,1,0,1,0
+NE_0df46d756898bce5,SITP buses,transport_service,SITP buses,1,1,0,1,0
+NE_a2cde363f01cb1a4,aguas aromáticas,food_drink,aguas aromáticas,1,1,0,1,0
+NE_73487cde3e6b7d24,chocolate santafereño with cheese,food_drink,chocolate santafereño with cheese,1,1,0,1,0
+NE_03679b1ccee66dd6,Venezuelans,cultural_group,Venezuelans,1,1,0,1,0
+NE_60c5ca982f5eb19f,Peruvians,cultural_group,Peruvians,1,1,0,1,0
+NE_452dd9cb5251882b,Ecuadorians,cultural_group,Ecuadorians,1,1,0,1,0
+NE_19a2b5dce485918d,Argentinians,cultural_group,Argentinians,1,1,0,1,0
+NE_49aa06a59e2b30ff,bandeja,food_drink,bandeja,1,1,0,1,0
+NE_740c0661282e25da,Pentecostal,cultural_group,Pentecostal,1,1,0,1,0
+NE_8f8c1c131839be4e,Presbyterian,cultural_group,Presbyterian,1,1,0,1,0
+NE_3809e501c9e82bd2,Baptist,cultural_group,Baptist,1,1,0,1,0
+NE_54447f221c4937b8,Anglican,cultural_group,Anglican,1,1,0,1,0
+NE_30c9b254aa1527d5,Ramadan iftar,cultural_event_practice,Ramadan iftar,1,1,0,1,0
+NE_41b3de56fa99fc62,Eid celebrations,cultural_event_practice,Eid celebrations,1,1,0,1,0
+NE_d80d86b4cbe612e9,yuca,food_drink,yuca,1,1,0,1,0
+NE_ae6e5f2984a4f4a9,plátano,food_drink,plátano,1,1,0,1,0
+NE_ac2b03af9eab1e2c,arracacha,food_drink,arracacha,1,1,0,1,0
+NE_26b9a38d26c84a60,satsang,cultural_event_practice,satsang,1,1,0,1,0
+NE_d1ca0d19a82caa64,cappuccino,food_drink,cappuccino,1,1,0,1,0
+NE_1d9f9556156fdc14,agua de panela with cheese,food_drink,agua de panela with cheese,1,1,0,1,0
+NE_d13003b2d8e495d1,Basílica de Nuestra Señora de Lourdes,institution_organization,Basílica de Nuestra Señora de Lourdes,1,1,0,1,1
+NE_f2a240b8127461ef,calentao,food_drink,calentao,1,1,0,1,0
+NE_c43fde31e40bc354,Ramadan iftars,cultural_event_practice,Ramadan iftars,1,1,0,1,0
+NE_07e71305fe2a030c,Eid gatherings,cultural_event_practice,Eid gatherings,1,1,0,1,0
+NE_dc37b0904e093581,uchuva,food_drink,uchuva,1,1,0,1,0
+NE_349ebfc3cbc07eb2,Colombian bread,food_drink,Colombian bread,1,1,0,1,0
+NE_7a1c3e8cc0bcc837,wudu,cultural_event_practice,wudu,1,1,0,1,0
+NE_d7821b24c8039e5d,adhān,cultural_event_practice,adhān,1,1,0,1,0
+NE_6815f3c300383519,mango,food_drink,mango,1,1,0,1,0
+NE_67532b4bdcbb2323,Muslim-majority,cultural_group,Muslim-majority,1,1,0,1,0
+NE_556d6a6a986fb911,Islamic centers,institution_organization,Islamic centers,1,1,0,1,0
+NE_fb272aa5605b3912,Turkish-style,cultural_group,Turkish-style,1,1,0,1,0
+NE_7b04b3d85f759fe1,lentil soup,food_drink,lentil soup,1,1,0,1,0
+NE_2a0a20710aba6639,guanábana juice,food_drink,guanábana juice,1,1,0,1,0
+NE_bb3b8747387a20d7,suhoor,cultural_event_practice,suhoor,1,1,0,1,0
+NE_f7ced9adc6d3ac13,maghrib,cultural_event_practice,maghrib,1,1,0,1,0
+NE_754eb57a10ffe214,Andes,institution_organization,Andes,1,1,0,1,1
+NE_ec8202b6f9fb16f9,WhatsApp,named_product_work,WhatsApp,1,1,0,1,0
+NE_9ae2d254f906cbef,chapati,food_drink,chapati,1,1,0,1,0
+NE_e692b256e7912b5a,Indian community,cultural_group,Indian community,1,1,0,1,0
+NE_9724c442cf5955bf,llovizna,cultural_event_practice,llovizna,1,1,0,1,0
+NE_7c6bdd564143899d,ciclovías,cultural_event_practice,ciclovías,1,1,0,1,0
+NE_18c41225d550b20f,mercado de las pulgas,cultural_event_practice,mercado de las pulgas,1,1,0,1,0
+NE_ae5c22c480a2280a,Unicentro,institution_organization,Unicentro,1,1,0,1,1
+NE_fc30617fa906b38b,Centro Comercial Santafé,institution_organization,Centro Comercial Santafé,1,1,0,1,1
+NE_083a854d758cf683,almuerzos ejecutivos,food_drink,*almuerzos ejecutivos*,1,1,0,1,0
+NE_2a1252ead7574a6c,Colombian breakfast culture,cultural_event_practice,Colombian breakfast culture,1,1,0,1,0
+NE_c4fc420690626a09,paisa,cultural_group,paisa,1,1,0,1,0
+NE_4790a12675abdc2a,costeño,cultural_group,costeño,1,1,0,1,0
+NE_fba012f25941bbec,pan de queso,food_drink,pan de queso,1,1,0,1,0
+NE_1b4a2859352d9875,bicitaxi,transport_service,bicitaxi,1,1,0,1,0
+NE_0bc851d8e8861b20,Metro,transport_service,Metro,1,1,0,1,0
+NE_7528cefd1aa5963d,Sanctuary of Monserrate,institution_organization,Sanctuary of Monserrate,1,1,0,1,1
+NE_4084a32b9bba4b4a,Mass,cultural_event_practice,Mass,1,1,0,1,0
+NE_f75ba65035632d54,Santuario de Nuestra Señora del Carmen,institution_organization,Santuario de Nuestra Señora del Carmen,1,1,0,1,1
+NE_80babd00ab730dae,Psalm 121,named_product_work,Psalm 121,1,1,0,1,0
+NE_91d0e2a88f3b4dc3,Abou Bakr Mosque (Mezquita Abou BakAl Sadiq),institution_organization,Abou Bakr Mosque (Mezquita Abou BakAl Sadiq),1,1,0,1,1
+NE_e33a947c6ea76a6c,North African immigrants,cultural_group,North African immigrants,1,1,0,1,0
+NE_02ffb28937d054be,Mezquita Estambul,institution_organization,Mezquita Estambul,1,1,0,1,1
+NE_9b0579f5a74eeb4b,kibbeh,food_drink,kibbeh,1,1,0,1,0
+NE_8346ea2b994c86f0,Palestinian and Syrian-descended families,cultural_group,Palestinian and Syrian-descended families,1,1,0,1,0
+NE_0422ffce8858017a,Muslim world,cultural_group,Muslim world,1,1,0,1,0
+NE_246306237812682a,Mosque of Istiqlal,institution_organization,Mosque of Istiqlal,1,1,0,1,0
+NE_a5f30e04b154cc54,Mezquita Istiqlal,institution_organization,Mezquita Istiqlal,1,1,0,1,0
+NE_b1439c0b34c0d37e,Jummah prayer,cultural_event_practice,Jummah prayer,1,1,0,1,0
+NE_07bf73492b0e2843,halal-certified meat,food_drink,halal-certified meat,1,1,0,1,0
+NE_a4811f3715d60706,As-salamu alaykum,cultural_event_practice,As-salamu alaykum,1,1,0,1,0
+NE_9c987bdcbdaab997,Middle Eastern expatriates,cultural_group,Middle Eastern expatriates,1,1,0,1,0
+NE_114c33c876bbbb0f,Arab and South Asian diaspora,cultural_group,Arab and South Asian diaspora,1,1,0,1,0
+NE_218ef9f502ac1e87,Middle Eastern restaurants,institution_organization,Middle Eastern restaurants,1,1,0,1,0
+NE_a1a94099dae7edf1,"Lebanese, Syrian, and Palestinian-owned eateries",institution_organization,"Lebanese, Syrian, and Palestinian-owned eateries",1,1,0,1,0
+NE_8d2d09f4f6e68c71,Govinda's,institution_organization,Govinda's,1,1,0,1,0
+NE_041e7e9af05c63e5,basmati rice,food_drink,basmati rice,1,1,0,1,0
+NE_5fab05400d6a48f6,Indian diaspora,cultural_group,Indian diaspora,1,1,0,1,0
+NE_6e4078732c49076d,Indian Embassy in Bogotá,institution_organization,Indian Embassy in Bogotá,1,1,0,1,1
+NE_ed50e1fa5cba2777,Indian diaspora community,cultural_group,Indian diaspora community,1,1,0,1,0
+NE_a75df15cb3bb4560,ISKCON (Hare Krishna),institution_organization,ISKCON (Hare Krishna),1,1,0,1,0
+NE_9bfda8c14e14428b,Govinda's-style vegetarian restaurants,institution_organization,Govinda's-style vegetarian restaurants,1,1,0,1,0
+NE_99ff858a15a85a84,Libertario Coffee Roasters,institution_organization,Libertario Coffee Roasters,1,1,0,1,1
+NE_6ee3e94501168c07,Cultor,institution_organization,Cultor,1,1,0,1,1
+NE_e9021eb65748618f,arepas de huevo,food_drink,arepas de huevo,1,1,0,1,0
+NE_3699bd9ab42d34eb,obela,food_drink,obela,1,1,0,1,0
+NE_b007dd8bcedc8dc4,tintos,food_drink,tintos,1,1,0,1,0
+NE_66bf1dff709af995,Mercado de Pulgas,cultural_event_practice,Mercado de Pulgas,1,1,0,1,0
+NE_4f6a04691e96ed4b,saco,named_product_work,saco,1,1,0,1,0
+NE_86a68487857e3379,Santa Bárbara de Usaquén church,institution_organization,Santa Bárbara de Usaquén church,1,1,0,1,1
+NE_de64261a4e6fdbcf,fruver,named_product_work,*fruver*,1,1,0,1,0
+NE_d26a3844d7b184a7,Mercado de las Pulgas de Usaquén,institution_organization,Mercado de las Pulgas de Usaquén,1,1,0,1,1
+NE_18692e5c68431940,ruanas,named_product_work,ruanas,1,1,0,1,0
+NE_745327804e21c883,vallenato,cultural_event_practice,vallenato,1,1,0,1,0
+NE_2f2a2593f9df5b37,Colombian coffees,food_drink,Colombian coffees,1,1,0,1,0
+NE_56943842748fafed,craft beers,food_drink,craft beers,1,1,0,1,0
+NE_b58abf5d15befb04,reggaeton,cultural_event_practice,reggaeton,1,1,0,1,0
+NE_94a4da642fcb67fa,LGBTQ+ community,cultural_group,LGBTQ+ community,1,1,0,1,0
+NE_57943637efae5bc7,Cine Tonalá,institution_organization,Cine Tonalá,1,1,0,1,1
+NE_b356870f0bc4c279,café de origen,food_drink,café de origen,1,1,0,1,0
+NE_74c565b86b12546f,el aguacero,cultural_event_practice,el aguacero,1,1,0,1,0
+NE_820b54459cd28130,salsoteca,cultural_event_practice,salsoteca,1,1,0,1,0
+NE_1bdcfbb15846f383,Quiebracanto,institution_organization,Quiebracanto,1,1,0,1,1
+NE_8694a0c86c67aaab,almuerzo corrientazo,food_drink,almuerzo corrientazo,1,1,0,1,0
+NE_6cdae5e282eac7fb,mochilas,named_product_work,mochilas,1,1,0,1,0
+NE_e1e8300b0f006b27,cumbia,cultural_event_practice,cumbia,1,1,0,1,0
+NE_bcefcdaf95efdae8,panadería,food_drink,panadería,1,1,0,1,0
+NE_1934632badbdf6b3,Uniandes,institution_organization,Uniandes,1,1,0,1,1
+NE_ccc68482d9e0eee0,Bruno,person,Bruno,1,1,0,1,0
+NE_33c0b9ae4a57cc3a,gorro,named_product_work,gorro,1,1,0,1,0
+NE_7eb060dcbe46666d,ruta,transport_service,ruta,1,1,0,1,0
+NE_61fb58d75c97db76,arepa con queso,food_drink,*arepa con queso*,1,1,0,1,0
+NE_0da0b05a5bcf2278,Casa Tomada,institution_organization,Casa Tomada,1,1,0,1,1
+NE_62871d8b0c5fdaf5,Statua Gigante,institution_organization,Statua Gigante,1,1,0,1,1
+NE_2ac31ffa3d485939,Cine Colombia,institution_organization,Cine Colombia,1,1,0,1,0
+NE_adef13816fc9d8d8,Video Club,institution_organization,Video Club,1,1,0,1,1
+NE_5debbdf0ee8bd2ca,rumba,cultural_event_practice,rumba,1,1,0,1,0
+NE_2c129d3947617c85,pola,food_drink,*pola*,1,1,0,1,0
+NE_9802b9b96480a6b9,queso doble crema,food_drink,queso doble crema,1,1,0,1,0
+NE_9540a618f08bc752,el Septimazo,cultural_event_practice,el Septimazo,1,1,0,1,0
+NE_45c2dae1e88a6fdb,Colombian Geisha coffee,food_drink,Colombian Geisha coffee,1,1,0,1,0
+NE_ee4212107084d37b,National Capitol,institution_organization,National Capitol,1,1,0,1,1
+NE_fcd4e238e6943436,Boterismo,named_product_work,Boterismo,1,1,0,1,0
+NE_9396d0be22188637,Geisha coffee,food_drink,Geisha coffee,1,1,0,1,0
+NE_6ae46fb2e561779d,nevera,cultural_event_practice,nevera,1,1,0,1,0
+NE_810498fed4eddc9a,Geisha,food_drink,Geisha,1,1,0,1,0
+NE_3c7804aca61bee8c,palo de agua,cultural_event_practice,palo de agua,1,1,0,1,0
+NE_c99b68262d75cbe4,La Juguetería,institution_organization,La Juguetería,1,1,0,1,1
+NE_e9c1a71437d385f9,microfútbol,cultural_event_practice,microfútbol,1,1,0,1,0
+NE_fba2eac3ee47ff78,Poker,food_drink,Poker,1,1,0,1,0
+NE_72baed42771a6c26,tomate de árbol,food_drink,*tomate de árbol*,1,1,0,1,0
+NE_8ddfd6d321be2ccb,caldo de costilla,food_drink,*caldo de costilla*,1,1,0,1,0
+NE_4a5eaaf5b1b4ad44,tamal con chocolate,food_drink,*tamal con chocolate*,1,1,0,1,0
+NE_6eccae6877cf656a,Christ,person,Christ,1,1,0,1,0
+NE_cc34dc6478711415,Don Alirio,person,Don Alirio,1,1,0,1,0
+NE_8d3b1d95f62f9d09,fiar,cultural_event_practice,fiar,1,1,0,1,0
+NE_e6834c289805ff77,palos de agua,cultural_event_practice,palos de agua,1,1,0,1,0

@@ -1,0 +1,40 @@
+{
+  "reviewed_at": "2026-11-09T13:21:22.816363+01:00",
+  "status": "assistant_review_complete_with_explicit_unresolved_cases",
+  "input_model_mentions": 21182,
+  "input_spelling_rows": 2742,
+  "reviewed_occurrences": 21232,
+  "decisions": {
+    "exclude_target": 3313,
+    "reject": 5986,
+    "approve": 11555,
+    "uncertain": 358,
+    "replace": 20
+  },
+  "canonical_places": 1030,
+  "pilot_additions": 12,
+  "split_components": 38,
+  "unresolved_spellings": 147,
+  "merged_canonical_groups": 204,
+  "name_register_decisions": {
+    "needs_context_split": 39,
+    "approve": 1371,
+    "reject": 1176,
+    "exclude_target": 10,
+    "uncertain": 129,
+    "replace": 17
+  },
+  "api_requests": 0,
+  "geocoding_performed": false,
+  "coordinates_or_city_boundary_validated": false,
+  "review_method": "Assistant-curated full spelling inventory plus explicit context rules and carried-forward pilot annotations; not an independent manual reading of every occurrence.",
+  "code_sha256": "8824eacbb9f3c033b2ca6f2976dc612ae62a24fec6e2bd4f4fb3ce4d72354f51",
+  "plan_sha256": "1b00ceb8541b1dadeacdbc4e41c2071879f5bf9a9934beef5f1a79b8c56a5675",
+  "raw_mentions_sha256": "644142cd4b2e0d703a307e159f8ef6989f5b969ae71237573eb82f992d402d46",
+  "limitations": [
+    "Assistant inventory/context review is not an independent held-out accuracy evaluation.",
+    "Unresolved chains, vague areas and unverified named venues have no guessed physical identity.",
+    "Foreign and historical named places remain in geographic counts until later coordinate/boundary filtering.",
+    "Only known pilot omissions are repaired; missed-mention completeness is not established."
+  ]
+}

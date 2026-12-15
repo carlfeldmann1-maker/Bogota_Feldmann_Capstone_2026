@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-16T11:02:09.192754+01:00",
+  "documents": 574,
+  "changed_documents": 75,
+  "existing_name_mentions_unchanged": 4539,
+  "place_mentions_projected": 14999,
+  "formatted_place_surfaces_changed_in_new_copies_only": 9,
+  "checks": [
+    "all source/copy hashes",
+    "complete monotonic offset maps and literal character provenance",
+    "all 4539 saved non-geographic mentions preserved",
+    "all 14999 original place mention offsets retained and projected",
+    "all human texts and currency untouched",
+    "observed command rendering and fraction/degree/superscript examples",
+    "cleaning idempotence",
+    "no unsupported commands",
+    "canonical workbooks and spatial inputs unchanged"
+  ],
+  "limits": "These checks establish preservation and consistency, not recall/completeness of the original extraction.",
+  "read_only_notebook_network_disabled_test": "passed",
+  "risk_review": "all 30 cases resolved locally; no additional paid rerun identified"
+}

@@ -1,0 +1,27 @@
+{
+  "additional_groups": 176,
+  "additional_descriptions": 880,
+  "all_llm_groups_including_original": 288,
+  "mention_status_counts": {
+    "excluded_nonspecific_detection": 4737,
+    "approved_inside": 15714,
+    "unresolved": 1297,
+    "assigned_inside_best_fit": 344,
+    "excluded_broad_region": 247,
+    "excluded_outside_study": 329
+  },
+  "unresolved_name_keys": 534,
+  "mapping_bases": {
+    "reused existing reviewed reference": 16030,
+    "local OSM exact named-road geometry": 28
+  },
+  "bandwidth_m": 500.0,
+  "grid_cell_m": 100.0,
+  "shared_llm_legend_max": 30,
+  "colour_gamma": 0.5,
+  "api_requests": 0,
+  "state": "local draft with unresolved geocodes",
+  "maps_rendered": 176,
+  "maps_above_legend_max": 2,
+  "max_peak_mentions_per_km2": 31.588234881386114
+}

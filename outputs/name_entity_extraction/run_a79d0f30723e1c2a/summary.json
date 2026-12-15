@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-11-15T20:30:37.122538+01:00",
+  "complete": false,
+  "documents": 574,
+  "completed_documents": 553,
+  "completed_llm_documents": 539,
+  "completed_human_documents": 14,
+  "unique_payloads": 565,
+  "saved_responses": 544,
+  "valid_responses": 544,
+  "output_failures": {},
+  "entity_mentions": 4539,
+  "normalized_spelling_groups": 1307,
+  "categories": {
+    "institution_organization": 1388,
+    "person": 246,
+    "cultural_group": 515,
+    "named_product_work": 113,
+    "food_drink": 1022,
+    "cultural_event_practice": 505,
+    "transport_service": 750
+  },
+  "alignment_statuses": {
+    "grounded": 4664,
+    "not_grounded": 1
+  },
+  "overlap_review_flags": 76,
+  "usage": {
+    "completionTokens": 76710,
+    "promptTokens": 650586,
+    "totalTokens": 727296
+  },
+  "normalization_status": "conservative spelling grouping; contextual alias and scope review pending",
+  "independent_accuracy_evaluation": false,
+  "jaccard_computed": false
+}

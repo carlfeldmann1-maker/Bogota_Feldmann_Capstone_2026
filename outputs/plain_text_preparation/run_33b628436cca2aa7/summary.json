@@ -1,0 +1,96 @@
+{
+  "policy": "conservative-latex-plaintext-with-offset-map-v1",
+  "generated_at": "2026-11-16T11:00:44.718962+01:00",
+  "documents": 574,
+  "changed_documents": 75,
+  "changed_by_model": {
+    "gpt-5.5": 3,
+    "gemini-3.5-flash": 72
+  },
+  "math_expressions": 346,
+  "edit_operations": 850,
+  "unknown_commands": 0,
+  "existing_name_mentions_checked": 4539,
+  "existing_place_mentions_checked": 14999,
+  "unchanged_existing_mention_surfaces": 19529,
+  "entity_risk_candidates": 30,
+  "entity_risk_documents": 17,
+  "pending_name_documents": 21,
+  "api_requests_made": 0,
+  "existing_extractions_replaced": false,
+  "existing_offsets_rewritten": false,
+  "script_sha256": "5dc15ca9963814b48f448e7058da230f1354cd15e938a96cdb78de8735656faf",
+  "source_files": {
+    "outputs\\geocoding\\best_fit_v1\\documents.csv": "7221040f5dc1fc77444c5cba70112f9c585747886b345f0dcabc32194ed26fb6",
+    "outputs\\name_entity_extraction\\run_a79d0f30723e1c2a\\entity_mentions.csv": "2764e3383c1af890831d12dc9f5b9191821a7bdcdb43e23ab08448c721880529",
+    "outputs\\gpt_required_place_extraction\\run_14ab26a26baf4cbf\\mentions.csv": "6dec0ee314acaafeebf393806a4587ff56ed8c42640ea6a378fc079f04b09b65"
+  },
+  "preview": [
+    {
+      "doc_id": "L_7487503b82a1148983a2",
+      "before": "$Jumu'ah$",
+      "after": "Jumu'ah"
+    },
+    {
+      "doc_id": "L_f87f36629131464fefa0",
+      "before": "$2{,}640$",
+      "after": "2,640"
+    },
+    {
+      "doc_id": "L_9a80e2cafc6d18a67419",
+      "before": "$Jumu’ah$",
+      "after": "Jumu’ah"
+    },
+    {
+      "doc_id": "L_05e12990088106ca535e",
+      "before": "$h \\approx 2640\\text{ meters}$",
+      "after": "h ≈ 2640 meters"
+    },
+    {
+      "doc_id": "L_05e12990088106ca535e",
+      "before": "$14^\\circ\\text{C}$",
+      "after": "14°C"
+    },
+    {
+      "doc_id": "L_d6615d3ab2ade70df183",
+      "before": "$14^\\circ\\text{C}$",
+      "after": "14°C"
+    },
+    {
+      "doc_id": "L_d6615d3ab2ade70df183",
+      "before": "$57^\\circ\\text{F}$",
+      "after": "57°F"
+    },
+    {
+      "doc_id": "L_bad52f154efc4d92c206",
+      "before": "$2,640\\text{ meters}$",
+      "after": "2,640 meters"
+    },
+    {
+      "doc_id": "L_bad52f154efc4d92c206",
+      "before": "$8,660\\text{ feet}$",
+      "after": "8,660 feet"
+    },
+    {
+      "doc_id": "L_6fd85c6f9a01ecaaaf08",
+      "before": "$h \\approx 2,640\\text{ meters}$",
+      "after": "h ≈ 2,640 meters"
+    },
+    {
+      "doc_id": "L_6fd85c6f9a01ecaaaf08",
+      "before": "$T \\approx 14^\\circ\\text{C}$",
+      "after": "T ≈ 14°C"
+    },
+    {
+      "doc_id": "L_c1712a6c67ff3d6d6d66",
+      "before": "$14^\\circ\\text{C}$",
+      "after": "14°C"
+    }
+  ],
+  "limitations": [
+    "Finite known-name and textual-math checks do not establish extraction completeness.",
+    "Plain text is a separate view with separate hashes/offsets. Original spatial and semantic registers remain authoritative for saved extraction spans.",
+    "Do not run the earlier resume command as a cleaned-text request: it is intentionally tied to original-source cache hashes. A later cleaned-input collection must use separate cache keys and project offsets back.",
+    "No claim is made that all LaTeX-bearing descriptions require another paid request."
+  ]
+}

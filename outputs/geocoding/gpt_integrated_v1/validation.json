@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-10T13:07:47.691252+00:00",
+  "accepted_mentions": 11954,
+  "mapped_mentions": 10390,
+  "documents": 574,
+  "llm_groups": 112,
+  "human_groups": 10,
+  "checks": [
+    "all input fingerprints",
+    "all 11908 previous accepted mentions preserved",
+    "all 9712 previous approved map references preserved",
+    "explicit manual uncertainty preserved",
+    "exact original text hashes and character spans",
+    "no duplicate or overlapping accepted mentions",
+    "model perspective repetition source and group links",
+    "inside-city coordinates and axis order",
+    "independent projected geometry centroids",
+    "frequency conservation per document and map group",
+    "all 180 uncertain GPT detections audited",
+    "all 122 map groups retained"
+  ]
+}

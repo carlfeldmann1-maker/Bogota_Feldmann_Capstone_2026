@@ -1,0 +1,29 @@
+{
+  "embedding_model": "text-embedding-3-large",
+  "requests": 2,
+  "chunks": 50,
+  "embedding_input_tokens": 77908,
+  "human_vectors": 14,
+  "llm_vectors_used": 1440,
+  "ai_human_heatmaps": 16,
+  "human_human_heatmaps": 1,
+  "ai_human_cells": 4032,
+  "ai_human_pairs": 20160,
+  "best_ai_human_cell": {
+    "perspective": "first-time tourist visiting",
+    "model": "claude-opus-4-8",
+    "temperature": "default",
+    "reasoning": "xhigh",
+    "human_doc_id": "H009",
+    "human_source": "Wendy Perrin",
+    "mean_cosine": 0.7962346587139452,
+    "place_jaccard": 0.22486772452455947,
+    "named_entity_jaccard": 0.09959927278812727
+  },
+  "best_human_pair": [
+    0.940054085102901,
+    "Wikivoyage",
+    "Wikitravel"
+  ],
+  "verified_all_means_from_saved_pair_rows": true
+}

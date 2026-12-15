@@ -1,0 +1,1480 @@
+{
+  "queries": [
+    "Cinemateca de Bogotá, Bogotá, Colombia",
+    "District University of Bogotá, Bogotá, Colombia",
+    "Nueva Granada Military University, Bogotá, Colombia",
+    "Central University, Colombia, Bogotá, Colombia",
+    "El Bosque University, Bogotá, Colombia",
+    "Sergio Arboleda University, Bogotá, Colombia",
+    "Jorge Tadeo Lozano University, Bogotá, Colombia",
+    "Catholic University of Colombia, Bogotá, Colombia",
+    "Universidad Pedagógica Nacional, Bogotá, Colombia",
+    "Biblioteca Julio Mario Santo Domingo, Bogotá, Colombia",
+    "Instituto de Ciencias Naturales (UN), Bogotá, Colombia",
+    "Bogotá Colombia Temple of the Church of Jesus Christ of Latter-day Saints, Bogotá, Colombia",
+    "Bogotá Baptist Chapel, Bogotá, Colombia",
+    "BMX track Mario Andrés Soto, Bogotá, Colombia",
+    "Club Campestre de Bogotá, Bogotá, Colombia",
+    "W Bogotá, Bogotá, Colombia",
+    "Hard Rock Cafe Bogota, Bogotá, Colombia",
+    "Bogota B&B hostel, Bogotá, Colombia",
+    "Chapinorte Hostel Bogota, Bogotá, Colombia",
+    "Hotel Confort Bogota, Bogotá, Colombia",
+    "Furnished Flat in Bogota (Carrera 15 # 109-56), Bogotá, Colombia",
+    "Bogotá on Holidays (Calle 51A # 74-20), Bogotá, Colombia",
+    "Hotel Bogotá Virrey, Bogotá, Colombia",
+    "Hotel Egina Bogota, Bogotá, Colombia",
+    "Hotel Emaus Bogota, Bogotá, Colombia",
+    "Hotel Le Manoir Bogota, Bogotá, Colombia",
+    "Bogota Marriott Hotel, Bogotá, Colombia",
+    "La Fontana Hotel, Bogotá, Colombia",
+    "Bogotá Royal, Bogotá, Colombia",
+    "Andino Royal, Bogotá, Colombia",
+    "Hacienda Royal, Bogotá, Colombia",
+    "Casa Dann Carlton, Bogotá, Colombia",
+    "Meliá Santa Fe, Bogotá, Colombia",
+    "La Boheme Royal, Bogotá, Colombia",
+    "Bogotá Plaza, Bogotá, Colombia",
+    "Cosmos 100 Hotel y Centro de Convenciones, Bogotá, Colombia",
+    "Hotel Capital, Bogotá, Colombia",
+    "Tequendama Crowne Plaza Hotel, Bogotá, Colombia",
+    "La Cabrera barrio, Bogotá, Colombia",
+    "El Nogal barrio, Bogotá, Colombia",
+    "El Retiro barrio, Bogotá, Colombia",
+    "Santa Ana barrio, Bogotá, Colombia",
+    "Galerías barrio, Bogotá, Colombia",
+    "San Felipe barrio, Bogotá, Colombia",
+    "Normandía barrio, Bogotá, Colombia",
+    "Chicó Reservado barrio, Bogotá, Colombia",
+    "Palermo barrio Teusaquillo, Bogotá, Colombia",
+    "Colina Campestre barrio, Bogotá, Colombia",
+    "Plaza de Mercado Paloquemao, Bogotá, Colombia",
+    "Aeropuerto El Dorado, Bogotá, Colombia",
+    "Corabastos, Bogotá, Colombia",
+    "Portal Eldorado, Bogotá, Colombia",
+    "Titán Plaza, Bogotá, Colombia",
+    "Harry Sasson, Bogotá, Colombia",
+    "Calle del Embudo, Bogotá, Colombia",
+    "Museo de la Independencia Casa del Florero, Bogotá, Colombia",
+    "Puente Aéreo terminal, Bogotá, Colombia",
+    "Estación Calle 76, Bogotá, Colombia",
+    "World Trade Center, Bogotá, Colombia",
+    "Cinemateca Distrital, Bogotá, Colombia",
+    "Hotel B3 Virrey, Bogotá, Colombia",
+    "Universidad de La Salle Candelaria, Bogotá, Colombia",
+    "Iglesia Santa Bárbara Usaquén, Bogotá, Colombia",
+    "Estación El Dorado TransMilenio, Bogotá, Colombia",
+    "Café Cultor Quinta Camacho, Bogotá, Colombia",
+    "Devoción café, Bogotá, Colombia",
+    "Varietale café, Bogotá, Colombia",
+    "Masa Quinta Camacho, Bogotá, Colombia",
+    "Govindas Calle 51, Bogotá, Colombia",
+    "ISKCON templo, Bogotá, Colombia",
+    "Estatua Rota bar, Bogotá, Colombia",
+    "Statua Gigante bar, Bogotá, Colombia",
+    "Taj Mahal restaurante Usaquén, Bogotá, Colombia",
+    "Nazca restaurante Calle 74, Bogotá, Colombia",
+    "Country Club Bogotá, Bogotá, Colombia",
+    "El Nogal club, Bogotá, Colombia",
+    "Terminal Salitre, Bogotá, Colombia",
+    "Centro Comercial Galerías, Bogotá, Colombia",
+    "San Victorino barrio, Bogotá, Colombia"
+  ],
+  "spatial_rules": {
+    "World Trade Center": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/437767840"
+      ],
+      "reason": "Named commercial building matches the established building identity; discard generic identity uncertainty."
+    },
+    "Torre Colpatria": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/955123534"
+      ],
+      "reason": "Select named office-tower polygon, rejecting the namesake bus stop."
+    },
+    "Theatron": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/710583131"
+      ],
+      "reason": "Named nightclub polygon matches the explicit nightclub identity."
+    },
+    "Terminal Salitre": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/1324736700"
+      ],
+      "reason": "Named coach-terminal polygon; reject the charging-station point inside it."
+    },
+    "San Victorino": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/9175330741"
+      ],
+      "reason": "Canonical neighborhood identity matches place/neighbourhood, not namesake bus station or building."
+    },
+    "Modelia": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/321117174"
+      ],
+      "reason": "Named Modelia neighborhood point; reject broader UPZ extent and alternative quarter interpretation. Provider point, not fabricated neighborhood centroid."
+    },
+    "Quebrada La Vieja": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/762291998",
+        "way/1100725251"
+      ],
+      "reason": "Union of the two cached named stream segments; use projected centroid of available stream geometry, not namesake park/footway. Partial mapped stream extent is a limitation."
+    },
+    "Centro Comercial Titán Plaza": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/47165675"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Portal El Dorado (TransMilenio)": {
+      "decision": "approve",
+      "candidate_ids": [
+        "relation/13621068"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Cinemateca de Bogotá": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/640058487"
+      ],
+      "reason": "Official Cinemateca visitor page locates current site at Carrera 3 #19-10, matching way 640058487. Reject old cinema point on Carrera 7. https://cinematecadebogota.gov.co/visita"
+    },
+    "El Bosque University": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/52189297"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Sergio Arboleda University": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/320124120"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Universidad de La Salle sede Candelaria": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/402204154"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Hotel Confort Bogota": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/5301196622"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Hotel Emaus Bogota": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/38187757"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Bogota Marriott Hotel": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/313367674"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "La Fontana Hotel": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/8783908981"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Andino Royal": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/529792629"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Hacienda Royal": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/88044345"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Casa Dann Carlton": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/571892326"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "La Boheme Royal": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/540488281"
+      ],
+      "reason": "Named NH Royal La Boheme building matches the source hotel identity; OSM building category is generic but name identifies the hotel property."
+    },
+    "Bogotá Plaza": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/528186387"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Hotel B3 Virrey": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/5145823330"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Iglesia de Santa Bárbara de Usaquén": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/13753482910"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Club El Nogal": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/69020633"
+      ],
+      "reason": "Named club building is part of the identified club complex; footprint centroid is a parent-site reference, not an exact squash court coordinate."
+    },
+    "Torres del Parque": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/24368650",
+        "way/24368652"
+      ],
+      "reason": "Union of the two cached explicitly named apartment-tower polygons in the same complex. Partial mapped complex geometry, not proof that every tower is included."
+    },
+    "Centro Colombo Americano": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/425343993"
+      ],
+      "reason": "Named educational institution building provides a parent-site reference for source mentions; not a guessed satellite classroom."
+    },
+    "Dona Elvira": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/5606072922"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Prudencia": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/4122018892"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Nueva lengua": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/4379949501"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Spanish world institute": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/968822776"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Unicentro de Occidente": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/653802770"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Tintal Plaza": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/83886246"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Tapas Macarena": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/2295113171"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "La Taperia": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/5504160923"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "La Table de Michel": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/5541127904"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Casa Mexicana": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/5041588399"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Andres D.C.": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/1860689342"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Gato Negro": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/10275620312"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Pravda": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/1167726220"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Salome Pagana": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/968119330"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Musicology Hostel": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/4116753897"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Abadia Colonial": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/2337309520"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Lloyd's Apartasuites": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/527972265"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Cabrera Imperial": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/6790390245"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Tejo La Embajada": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/530135531"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Mini-Mal": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/727872598"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Salvo Patria": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/13907869902"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "7 de Agosto": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/561038987"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Teleport": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/47587000"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Cine Tonalá": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/583517857"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Quiebracanto": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/5744986322"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Casa Tomada": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/3462573429"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Video Club": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/4967091422"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Mercado de Paloquemao": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/713156703"
+      ],
+      "reason": "Select directly queried named Plaza de Paloquemao marketplace polygon, confirmed by official tourism page and destination coordinates. This supersedes the named nearby supermarket point. https://visitbogota.co/es/que-hacer-en-bogota/gastronomia/plaza-de-mercado-paloquemao"
+    },
+    "Galerías": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/376244922"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "El Nogal": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/317888303"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Santa Ana": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/319321978"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Normandía": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/5767312053"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Restrepo": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/6638162018"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Aeropuerto Internacional El Dorado": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/175759487"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Puente Aéreo (Terminal 2 El Dorado)": {
+      "decision": "approve",
+      "candidate_ids": [
+        "relation/5143794"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Corabastos": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/9112370053"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Biblioteca Julio Mario Santo Domingo": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/543927184"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Nueva Granada Military University": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/344782227"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Central University, Colombia": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/1529529297"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Cosmos 100 Hotel y Centro de Convenciones": {
+      "decision": "approve",
+      "candidate_ids": [
+        "node/10916147102"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Museo de la Independencia Casa del Florero": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/686984314"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "Plaza de Mercado de Restrepo": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/97868570"
+      ],
+      "reason": "Individually reviewed matching physical-site name and compatible feature type in saved OSM candidates. Select the named venue/building/place, rejecting namesake bus stops and incompatible features. OSM geometry or provider point retained with provenance; current operation and historic footprint are not independently established."
+    },
+    "La Cabrera": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/41110988"
+      ],
+      "proxy": true,
+      "reason": "Operational internal-landmark proxy: park Urbanizacion La Cabrera (Japon) lies in La Cabrera, independently confirmed by the city botanical garden at Carrera 11 between Calles 87 and 86A. Use park centroid as an area anchor, not a neighborhood boundary or true neighborhood centroid. https://jbb.gov.co/jardin-botanico-de-bogota-sigue-replantando-confianza-en-los-parques-de-la-ciudad/"
+    },
+    "Country Club": {
+      "decision": "approve",
+      "candidate_ids": [
+        "way/28256878"
+      ],
+      "required_context": "Country Club",
+      "reason": "Named Country Club golf-course polygon. Applied to explicitly capitalized named-club references only; generic a country club is not a unique location."
+    },
+    "Estación Avenida Jiménez (TransMilenio)": {
+      "decision": "approve",
+      "candidate_ids": [
+        "relation/20054568",
+        "relation/21411580"
+      ],
+      "reason": "Union of named bus-station components on Caracas and Calle 13 identifies the Avenida Jimenez interchange complex, excluding railway and pedestrian corridor candidates. Official TransMilenio explains the two corridors and 2026 temporary relocation. Reference is a station-complex footprint anchor, not a claim of current active boarding platform or historical platform position. https://www.transmilenio.gov.co/index.php/comunicaciones/noticias-de-transmilenio/comunicados-oficiales/transmilenio-habilita-estacion-temporal-avenida-jimenez-en-la-troncal-caracas"
+    },
+    "Uniandes downtown campus reference": {
+      "decision": "approve",
+      "candidate_ids": [
+        "relation/12923963"
+      ],
+      "reason": "Main downtown campus polygon, independently located by university at Carrera 1 #18A-12; use only occurrence contexts explicitly placing the university by Las Aguas, La Candelaria or the historic center. https://www.uniandes.edu.co/es/contactenos"
+    },
+    "Rosario downtown campus reference": {
+      "decision": "approve",
+      "candidate_ids": [
+        "relation/7445710"
+      ],
+      "reason": "Downtown university polygon selected only for occurrences explicitly linked to La Candelaria, Plaza de Bolivar or the historic center; northern campus alternative remains distinct."
+    },
+    "Eje Ambiental": {
+      "decision": "approve",
+      "candidate_ids": [
+        "local_osm_road_union/G_a0f10f027a2552ea6c/b674c1789f89"
+      ],
+      "reason": "User approved on 10 November 2026 the centroid of the available Avenida Jimenez corridor lines as the Eje Ambiental reference. Union of 11 named local OSM road segments, projected centroid in EPSG:32618 transformed to EPSG:4326. This is a line centroid, not a park-polygon centroid or proof of the entire public-space extent. Exclude the namesake Eje ambiental Rio Salitre forest polygon. Source geometry data/osm/bogota_roads.gpkg SHA256 b674c1789f89be740e1593c3ae7643a41b997cc92ab1ca17d0532816b3261008. Identity reference https://www.fundacionrogeliosalmona.org/proyectos/recuperaci%C3%B3n-del-eje-ambiental-av.-jim%C3%A9nez"
+    }
+  },
+  "detection_rules": {
+    "major square": {
+      "decision": "approve",
+      "canonical_name": "Plaza de Bolívar",
+      "feature_type": "square",
+      "reason": "Source explicitly identifies Major Square as the historical name of present Plaza de Bolivar."
+    },
+    "cathedral": {
+      "decision": "approve",
+      "canonical_name": "Catedral Primada de Colombia",
+      "feature_type": "church",
+      "reason": "Sentence locates the Cathedral on Plaza de Bolivar beside the Palace of Justice."
+    },
+    "san francisco": {
+      "decision": "approve",
+      "canonical_name": "Iglesia de San Francisco",
+      "feature_type": "church",
+      "reason": "Source explicitly lists churches beside La Tercera and La Veracruz near Eje Ambiental."
+    },
+    "paloquemao": {
+      "decision": "approve",
+      "canonical_name": "Mercado de Paloquemao",
+      "feature_type": "market",
+      "reason": "Same paragraph explicitly names Plaza de Paloquemao before referring to its flower pavilion."
+    },
+    "heroes": {
+      "decision": "approve",
+      "canonical_name": "Estación Héroes (TransMilenio)",
+      "feature_type": "transport_station",
+      "reason": "Local paragraph describes crowded stations and transit journeys; station meaning supported."
+    },
+    "ricaurte": {
+      "decision": "approve",
+      "canonical_name": "Estación Ricaurte (TransMilenio)",
+      "feature_type": "transport_station",
+      "reason": "Occurrence is in an enumerated TransMilenio station list."
+    },
+    "las americas": {
+      "decision": "approve",
+      "canonical_name": "Avenida de las Américas",
+      "feature_type": "road",
+      "reason": "Explicitly listed as a busy transport corridor alongside Caracas, Suba, Calle 80 and Autonorte."
+    },
+    "sabana": {
+      "decision": "approve",
+      "canonical_name": "Sabana de Bogotá",
+      "feature_type": "plateau",
+      "reason": "Bogota landscape context identifies the surrounding savanna; identity only, no guessed local centroid."
+    },
+    "andean savannah": {
+      "decision": "approve",
+      "canonical_name": "Sabana de Bogotá",
+      "feature_type": "plateau",
+      "reason": "Bogota landscape context identifies the surrounding savanna; identity only, no guessed local centroid."
+    },
+    "altiplano": {
+      "decision": "approve",
+      "canonical_name": "Altiplano Cundiboyacense",
+      "feature_type": "plateau",
+      "reason": "Muisca/Bogota regional plateau context; identity only, broad extent still needs a defensible geographic reference."
+    },
+    "altiplano region": {
+      "decision": "approve",
+      "canonical_name": "Altiplano Cundiboyacense",
+      "feature_type": "plateau",
+      "reason": "Muisca/Bogota regional plateau context; identity only, broad extent still needs a defensible geographic reference."
+    },
+    "bogota altiplano": {
+      "decision": "approve",
+      "canonical_name": "Altiplano Cundiboyacense",
+      "feature_type": "plateau",
+      "reason": "Muisca/Bogota regional plateau context; identity only, broad extent still needs a defensible geographic reference."
+    },
+    "country club de bogota": {
+      "decision": "approve",
+      "canonical_name": "Country Club",
+      "feature_type": "golf_club",
+      "reason": "Explicit round-of-golf context identifies the Bogota Country Club; geometry verified separately."
+    },
+    "criteria": {
+      "decision": "approve",
+      "canonical_name": "Restaurante Criterion",
+      "feature_type": "restaurant",
+      "reason": "Restaurant-list context in Zona G supports spelling correction Criteria to Criterion; identity reviewed separately from coordinates."
+    },
+    "fatima": {
+      "decision": "approve",
+      "canonical_name": "Hostal Fatima",
+      "feature_type": "lodging",
+      "reason": "Source explicitly describes hostels in La Candelaria, supporting named Fatima hostel."
+    },
+    "hoteles b3": {
+      "decision": "approve",
+      "canonical_name": "Hotel B3 Virrey",
+      "feature_type": "lodging",
+      "reason": "Source gives the specific property address Carrera 15 #88-36, disambiguating hotel chain."
+    },
+    "bogota terminal": {
+      "decision": "approve",
+      "canonical_name": "Terminal Salitre",
+      "feature_type": "bus_terminal",
+      "reason": "Description of main national/international coach terminal, largest in city, supports main Salitre terminal rather than satellite terminals."
+    },
+    "white city": {
+      "decision": "approve",
+      "canonical_name": "Universidad Nacional campus Bogotá",
+      "feature_type": "university_campus",
+      "reason": "Source explicitly describes White City/University City at National University of Colombia; campus alias."
+    },
+    "la salle": {
+      "decision": "approve",
+      "canonical_name": "Universidad de La Salle sede Candelaria",
+      "feature_type": "university_campus",
+      "reason": "Hostel context locates campus next to Externado in La Candelaria; campus-qualified identity."
+    },
+    "santa barbara parish": {
+      "decision": "approve",
+      "canonical_name": "Iglesia de Santa Bárbara de Usaquén",
+      "feature_type": "church",
+      "reason": "Paragraph describes northern cobblestone Usaquen plaza and Sunday flea market; parish identity resolved by neighborhood context."
+    },
+    "senor caido": {
+      "decision": "approve",
+      "canonical_name": "Santuario de Monserrate",
+      "feature_type": "church",
+      "reason": "Explicit shrine at Monserrate summit; use named parent sanctuary site rather than an independent statue coordinate."
+    },
+    "chapinero north": {
+      "decision": "approve",
+      "canonical_name": "Chapinero",
+      "feature_type": "administrative_area",
+      "reason": "Source immediately defines heading as the locality of Chapinero; apply existing user locality-centroid default."
+    },
+    "el dorado": {
+      "decision": "approve",
+      "canonical_name": "Estación El Dorado (TransMilenio)",
+      "feature_type": "transport_station",
+      "reason": "Sentence explicitly introduces a list of stations; not airport or entire avenue."
+    },
+    "americas": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "america": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "amazon": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "himalayan foothills": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "ecuadorian border": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "san jose": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "south sea": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "zona cafetera": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "northern colombia": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "southern colombia": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "tequendama": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "chia restaurant": {
+      "decision": "outside_study",
+      "reason": "Source context identifies a geographic reference outside the Bogota city study boundary; retain raw detection and reason, do not add a local KDE point."
+    },
+    "santafe": {
+      "decision": "exclude_target",
+      "reason": "Historical name for the selected city in this source context; follows existing selected-city exclusion policy."
+    },
+    "thybzaca": {
+      "decision": "exclude_target",
+      "reason": "Historical name for the selected city in this source context; follows existing selected-city exclusion policy."
+    },
+    "avenida ciclovia": {
+      "decision": "reject",
+      "reason": "No uniquely named physical site: source describes a cycling program as a supposed avenue, or an institution operating six library branches."
+    },
+    "colsubsidio": {
+      "decision": "reject",
+      "reason": "No uniquely named physical site: source describes a cycling program as a supposed avenue, or an institution operating six library branches."
+    },
+    "las aguas": {
+      "decision": "approve",
+      "canonical_name": "Barrio Las Aguas",
+      "feature_type": "neighborhood",
+      "reason": "Reviewed walking/student/campus contexts identify the Las Aguas area; use neighborhood reference, not a guessed church or station."
+    },
+    "cafe cultor": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "cafe devocion": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "andres carne de res": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "devocion": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "varietale": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "centro historico": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "iskcon temple": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "south eastern bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "archdiocese of bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "bacata": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "bogota beer company": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "bogota bike tours": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "calima": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "carulla": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "centro cultural islamico": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "distrital": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "emerald market": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "exito": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "govinda s": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "masa": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "muisca confederation": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "paramo": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "santa fe": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "southern bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "alliance francaise": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "andean highlands": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "andes region": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "av el dorado business corridor": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "banco de la republica cultural complex": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "banco de la republica museum complex": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "bodytech active": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "bogota region": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "bogotravel tours": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "botanical institute": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "british council": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "carrera 11 northe co": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "chapinero waterfalls": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "conciliar seminary of bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "cultor": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "d1": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "el virrey": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "govinda s restaurant": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "italian institute": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "libertario coffee roasters": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "meboc institute": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "national museum of natural history": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "nazca": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "north of bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "nueva granada": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "radisson": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "salon casa del parque": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "salon sede juniors": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "san diego": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "san mateo": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "south of bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "south western bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "southwestern bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "statua gigante": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "taj mahal": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    },
+    "western bogota": {
+      "decision": "uncertain",
+      "reason": "Reviewed available occurrence context: exact branch, site identity, or defensible geographic extent remains insufficient; preserve for later review rather than inventing coordinates."
+    }
+  },
+  "occurrence_rules": {
+    "GPT_8b5696397d4e9ca7ec14": {
+      "decision": "approve",
+      "canonical_name": "Estación Las Aguas (TransMilenio)",
+      "feature_type": "transport_station",
+      "reason": "This occurrence specifically follows crowded stations and the rush at a list of TransMilenio stops; distinguish from other walking/area occurrences."
+    },
+    "GPT_924e6a6a057b171a4c1f": {
+      "decision": "approve",
+      "canonical_name": "Localidad Santa Fe",
+      "feature_type": "administrative_area",
+      "reason": "Neighborhood/nightlife geographic list alongside Usaquen, Chapinero and La Candelaria; apply documented locality-centroid default."
+    },
+    "GPT_ddd78826421b3f5bcb2f": {
+      "decision": "exclude_target",
+      "reason": "Historical city-name etymology, not the locality or an independently located Spanish place mention."
+    }
+  },
+  "outside_names": {
+    "europe": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "north america": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "latin america": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "south america": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "medellin": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "cali": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "london": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "cartagena": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "santa marta": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "soacha": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "catedral de sal de zipaquira": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "departamento de boyaca": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "anapoima": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "la calera": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "cundinamarca": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "departamento de santander": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "funza": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "salto del tequendama": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "laguna de guatavita": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "paris": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "mesa de yeguas country club": "Named city, region or site outside the Bogota district; kept in the linguistic inventory, excluded from city KDE.",
+    "middle east": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "south asia": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "north africa": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "caribbean coast": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "ibero america": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "huila": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "himalayas": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "cota": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "armenia": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "manizales": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "ipiales": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "asia": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "amazon rainforest": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "washington dc": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "choachi": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "sesquile": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "amazon jungle": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "toronto": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "melgar": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "delhi": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "pacific coast": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "el infiernito": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "el abra": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "cocuy": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "santander region": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "guataqui": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "cartagena de indias": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "san andres": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "providencia": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "britain": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "briceno": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "mosquera": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "cucuta": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "arboletes": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "barracajermeca": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "barranquilla": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "tolu": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "florence": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "neiva": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "palmira": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "fusagasuga": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "villavicencio": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "martinique": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "calera": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "santo domingo": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "shanghai": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "washington dulles": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "barcelona": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "guayaquil": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "oranjestad": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "willemstad": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "munich": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "chicago": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "dallas fort worth": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "newark": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "houston": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "atlanta": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "havana": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "amsterdam": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "san gil": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "antioquia": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "louvre": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "california": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "los angeles": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "tunja": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "paipa": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "sogamoso": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "la mesa": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "tobia": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "puerto berrio": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "region caribe": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "valle del cauca": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "new jersey": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "guasca": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "villeta": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "cairo": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "kuala lumpur": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "ganges": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "villa de leyva": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "lima": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "parque jaime duque": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "bucaramanga": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "universidad de la sabana": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "la vega": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "guatavita": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "suesca": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "parque natural chicaque": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "replica del taj mahal parque jaime duque": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "el rincon de cajica": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE.",
+    "pionono national park": "Source identifies an external city, country, geographic region or attraction outside the Bogota district. Preserve linguistic occurrence but exclude from city KDE."
+  },
+  "spatial_aliases": {
+    "calle real": {
+      "target": "Carrera Séptima",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "royal street": {
+      "target": "Carrera Séptima",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "seventh street": {
+      "target": "Carrera Séptima",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "virgilio barco": {
+      "target": "Biblioteca Virgilio Barco",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "university city": {
+      "target": "Universidad Nacional campus Bogotá",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "avenida 19": {
+      "target": "Avenida Carrera 19",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "libreria wilborada 1047": {
+      "target": "Wilborada 1047",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "la avenida chile": {
+      "target": "Avenida Chile",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "el virrey park": {
+      "target": "Parque El Virrey",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "santuario de monserrate": {
+      "target": "Basílica Santuario del Señor Caído de Monserrate",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "parque museo el chico": {
+      "target": "Museo del Chicó",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "emerald museum": {
+      "target": "Museo de la Esmeralda",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "malls santa fe": {
+      "target": "Centro Comercial Santafé",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "calima": {
+      "target": "Centro Comercial Calima",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "northern terminal": {
+      "target": "Terminal Satélite del Norte",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "egypto": {
+      "target": "Egipto",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "opera house": {
+      "target": "Teatro Colón",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "explora hostels": {
+      "target": "Calle 12C # 3-19",
+      "reason": "Reviewed named-place translation/shorthand in the source context; reuse the existing verified site reference. Parent-site/address proxies are retained as such, without inventing an exact subfeature location."
+    },
+    "chapi york": {
+      "target": "Chapinero",
+      "reason": "Context-reviewed translated/shorthand site name; reuse the individually identified geographic reference."
+    },
+    "church of santa barbara": {
+      "target": "Iglesia de Santa Bárbara de Usaquén",
+      "reason": "Context-reviewed translated/shorthand site name; reuse the individually identified geographic reference."
+    },
+    "santa barbara church": {
+      "target": "Iglesia de Santa Bárbara de Usaquén",
+      "reason": "Context-reviewed translated/shorthand site name; reuse the individually identified geographic reference."
+    },
+    "santa barbara de usaquen": {
+      "target": "Iglesia de Santa Bárbara de Usaquén",
+      "reason": "Context-reviewed translated/shorthand site name; reuse the individually identified geographic reference."
+    },
+    "eldorado bus station": {
+      "target": "Portal El Dorado (TransMilenio)",
+      "reason": "Context-reviewed translated/shorthand site name; reuse the individually identified geographic reference."
+    },
+    "chapiyork": {
+      "target": "Chapinero",
+      "reason": "Context-reviewed translated/shorthand site name; reuse the individually identified geographic reference."
+    },
+    "district university of bogota": {
+      "target": "Universidad Distrital Francisco José de Caldas",
+      "reason": "Translation of institution name only; no campus guessed."
+    }
+  },
+  "mention_spatial_rules": {
+    "P_dca3f9e61bfeca1c0f0b77bd": {
+      "analysis_text_sha256": "24d3ca82b75968890be21dc3d29367d8c334a504e6e105c0246e393f69fa506d",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: is much more crowded and police officers are posted every hundred meters or so. The beginning of the way up to Monserrate can be found near Los Andes university. The path up the mountain is possible during 5am to 1pm (Aug 2018). Transmilenio station Las Aguas is conveniently located. 10,000 one way,"
+    },
+    "P_cde3ec55f0803a70a7eb6477": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: tant to me because many universities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the "
+    },
+    "P_8d35921aa7f0143eae92b3a8": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: iversities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the narrow streets near the C"
+    },
+    "P_a8054353a820a962bcf8b5e7": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: tant to me because many universities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the "
+    },
+    "P_147ac8df6239440e6541c460": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: iversities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the narrow streets near the C"
+    },
+    "P_58887ea0bde9216bae62da4e": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: tant to me because many universities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the "
+    },
+    "P_03fbf4ee7e82f5b46717e9f8": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: iversities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the narrow streets near the C"
+    },
+    "P_6b0c79f4b0cf7f979f3dd3aa": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: tant to me because many universities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the "
+    },
+    "P_18489485cf0754d2933f7f4a": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: iversities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the narrow streets near the C"
+    },
+    "P_0e00f4207474ab922d369be9": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: tant to me because many universities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the "
+    },
+    "P_953a16777624b995dce3066f": {
+      "analysis_text_sha256": "84ce93b7328479c125d865ecb772d0280efae91637f81ab2a2fc3ba762c09909",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: iversities, bookstores, cafés, and cultural spaces are concentrated there. Around La Candelaria, near places like Universidad de los Andes, Universidad del Rosario, and the Universidad Externado, the city feels historic and academic at the same time. I like walking through the narrow streets near the C"
+    },
+    "P_ac79b0d116f6db3b510faa8b": {
+      "analysis_text_sha256": "2ba62815ec7783d2753b30d73b05373b35218f5b665acdf2eb9dad62cfedefc9",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: s. I also connect the city with the area around La Candelaria and the Centro, especially if I have classes, errands, or cultural plans near Universidad de los Andes, Universidad del Rosario, Universidad Externado, or the National University area farther west. La Candelaria feels different from the rest "
+    },
+    "P_ed1f6539b914be37a3aef094": {
+      "analysis_text_sha256": "2ba62815ec7783d2753b30d73b05373b35218f5b665acdf2eb9dad62cfedefc9",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context:  with the area around La Candelaria and the Centro, especially if I have classes, errands, or cultural plans near Universidad de los Andes, Universidad del Rosario, Universidad Externado, or the National University area farther west. La Candelaria feels different from the rest of Bogotá: older, more hi"
+    },
+    "P_7166e9dd16ffa9421150160f": {
+      "analysis_text_sha256": "b47d1e573578f81dd92778a4e54d855c9bb7278609df84cc18bed0215077ef12",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context:  important area for me, especially because of its historic streets, museums, and universities. Walking through the area near Las Aguas, the Universidad de los Andes, the Universidad Externado, and the old colonial streets feels very different from being in the north of the city. The narrow streets, colo"
+    },
+    "P_b07fa32d83135ae52c6a8ef1": {
+      "analysis_text_sha256": "9fea54c5c18955cd70a33110e956c25888e8995a2c3a8e2725418e6407afa8ce",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: t are good for walking. When I want a more central atmosphere, I go toward La Candelaria, especially near Las Aguas, the Eje Ambiental, the Universidad de los Andes area, and the historic center. La Candelaria is where Bogotá feels most connected to its history: narrow streets, colonial buildings,"
+    },
+    "P_e3abff553e99c91a3afd6ef1": {
+      "analysis_text_sha256": "fbe340663d0375e995de467882052af68b42e91afe8214a64de88e9825d5edd5",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context:  pass by landmarks such as Plaza de Bolívar, the Catedral Primada, the Capitolio Nacional, and the Palacio de Justicia. The area around the Universidad de los Andes, the Universidad del Rosario, and the Universidad Externado has a strong student atmosphere, with bookstores, small restaurants, copy shops"
+    },
+    "P_abd10b9a7e180aa025a2b6a5": {
+      "analysis_text_sha256": "8c39e0950e7c27656581e5e9b23c3b2fccbef9c8a33789317d52adabfce16530",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context:  the city. Walking near Plaza de Bolívar, the Catedral Primada, the Capitolio Nacional, the Palacio de Justicia, and the streets around the Universidad de los Andes, Universidad Externado, and Universidad del Rosario feels different from the rest of Bogotá. The narrow streets, colonial houses, graffiti,"
+    },
+    "P_646ed8199c5b82cd82ff42ed": {
+      "analysis_text_sha256": "76fe3be3d4f54092d6ee2a3346241598ac6124f669591b96ea34ac6dadc09645",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: nd a lot of time around university areas. If I am near the city center, I connect Bogotá with La Candelaria, Las Aguas, and the area around Universidad de los Andes, Universidad del Rosario, Universidad Externado, and the libraries and cafés close to the historic center. The streets there feel older and"
+    },
+    "P_836badd35b64ce353c0e715c": {
+      "analysis_text_sha256": "76fe3be3d4f54092d6ee2a3346241598ac6124f669591b96ea34ac6dadc09645",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: iversity areas. If I am near the city center, I connect Bogotá with La Candelaria, Las Aguas, and the area around Universidad de los Andes, Universidad del Rosario, Universidad Externado, and the libraries and cafés close to the historic center. The streets there feel older and more academic, with colo"
+    },
+    "P_3189e1c5550e5c431be7e04d": {
+      "analysis_text_sha256": "182dc887269a2a12dda674760bca121260ba3c5ec8efb94b4fe8444af8d36839",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: otá feel like a capital city with a deep political and historical identity. On some afternoons, after class, I might sit in a café near the Universidad de los Andes, the Universidad del Rosario, or around Chorro de Quevedo, drinking tinto or hot chocolate and reading, studying Spanish, or meeting friend"
+    },
+    "P_01ca79b9d843d73ea1613aa1": {
+      "analysis_text_sha256": "182dc887269a2a12dda674760bca121260ba3c5ec8efb94b4fe8444af8d36839",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: ith a deep political and historical identity. On some afternoons, after class, I might sit in a café near the Universidad de los Andes, the Universidad del Rosario, or around Chorro de Quevedo, drinking tinto or hot chocolate and reading, studying Spanish, or meeting friends. Chorro de Quevedo is one o"
+    },
+    "P_713587d38b7c31579266a118": {
+      "analysis_text_sha256": "51e7200889711eceb0e67069b5d232cfd1ad0c17237ac8d89692156e28fe2768",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: areas around major universities. La Candelaria feels historical and academic at the same time. Walking through its narrow streets, near the Universidad de los Andes, Universidad Externado, or Universidad del Rosario, I notice colonial houses, steep sidewalks, graffiti, cafés, bookstores, and museums. I "
+    },
+    "P_b0a3ce8a8def009d874a43c0": {
+      "analysis_text_sha256": "51e7200889711eceb0e67069b5d232cfd1ad0c17237ac8d89692156e28fe2768",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context:  historical and academic at the same time. Walking through its narrow streets, near the Universidad de los Andes, Universidad Externado, or Universidad del Rosario, I notice colonial houses, steep sidewalks, graffiti, cafés, bookstores, and museums. I often pass by Plaza de Bolívar, the Catedral Primad"
+    },
+    "P_7dc71befc2825753c94e8def": {
+      "analysis_text_sha256": "622b4d4f3ddf3a9d9617a83fa39f2dc0e993d26bfce6bc66772b8e914ffe6a67",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: ickly between classes. La Candelaria is one of the places I most strongly connect with the academic side of the city. I often pass near the Universidad de los Andes, the Universidad Externado, or the Universidad del Rosario, depending on where I have plans, and I like the mix of colonial houses, museums"
+    },
+    "P_3355dae51e7a5e2adec4b426": {
+      "analysis_text_sha256": "b449f311a7a867a588f2531ada37fe4d26a6d54771db5aea245e513333a5870a",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: h the city’s identity. La Candelaria, the Plaza de Bolívar, the Biblioteca Luis Ángel Arango, the Museo del Oro, and the streets around the Universidad de los Andes, the Universidad del Rosario, and Las Aguas feel like the historic and cultural heart of Bogotá. When I go there, it is often for a class v"
+    },
+    "P_3dcd3aadfffd9faa092fd727": {
+      "analysis_text_sha256": "b449f311a7a867a588f2531ada37fe4d26a6d54771db5aea245e513333a5870a",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: elaria, the Plaza de Bolívar, the Biblioteca Luis Ángel Arango, the Museo del Oro, and the streets around the Universidad de los Andes, the Universidad del Rosario, and Las Aguas feel like the historic and cultural heart of Bogotá. When I go there, it is often for a class visit, a museum plan, or just "
+    },
+    "P_f02d3feea5ddb804a8761b29": {
+      "analysis_text_sha256": "8fab2be991ca9129925a26f6b547d4fbbcbdd6fe40c4aac19238117815150951",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: o, especially La Candelaria, is another part of the city I connect with its identity. Walking around Plaza de Bolívar, the streets near the Universidad de los Andes, the Chorro de Quevedo, and the museums makes me feel close to Bogotá’s older and more cultural side. I might go there for a class, a museu"
+    },
+    "P_2bb6edc4d79163d80b5b3eb3": {
+      "analysis_text_sha256": "d1ccfdf6889c69e1da7993374ddb0604c0f992ac7b197740c36acada6fd5320c",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: stretches simply walking, drinking coffee, and watching how people use public space. In La Candelaria, I would stop in small cafés near the Universidad de los Andes or along streets such as Carrera 2 and Calle 10, trying Colombian coffee and perhaps ajiaco, empanadas, arepas, or chocolate santafereño. I"
+    },
+    "P_08537c3dacefbafcd6e243d3": {
+      "analysis_text_sha256": "838b6ab56ba0b41051a34b28e7a448eb2f518b983804c4b99e1e4f0c74dfd3d4",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: fe with areas like Chapinero, Teusaquillo, La Candelaria, and the university corridor near the Universidad Nacional, Universidad Javeriana, Universidad de los Andes, Universidad del Rosario, and Universidad Externado. Around these areas there are always photocopy shops, cheap lunch places, bakeries, sma"
+    },
+    "P_9cb1a94ee0b67c0e3ede7da3": {
+      "analysis_text_sha256": "838b6ab56ba0b41051a34b28e7a448eb2f518b983804c4b99e1e4f0c74dfd3d4",
+      "reference": "Rosario downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: ro, Teusaquillo, La Candelaria, and the university corridor near the Universidad Nacional, Universidad Javeriana, Universidad de los Andes, Universidad del Rosario, and Universidad Externado. Around these areas there are always photocopy shops, cheap lunch places, bakeries, small cafés, stationery stor"
+    },
+    "P_6221c8c444cfaf2e3b786846": {
+      "analysis_text_sha256": "915517ffd617e52e12a4b01b75796ae4f7a8999e8fa260b63cef038eac5e2e96",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: g the dedicated *ciclorruta* or squeeze into the crimson TransMilenio buses to head south toward the historic center. My classes are at the Universidad de los Andes, nestled beautifully at the foot of the mountains in Las Aguas. Walking through the cobbled streets of La Candelaria to get to campus is li"
+    },
+    "P_2eb37db26680efa917d3fce9": {
+      "analysis_text_sha256": "1dea246f54929db8f860784542d6baa384bd6342a01a2b199a348de9cfe8be4b",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: erves as the spine of the city, connecting my residential pocket to the historic and academic heart of Bogotá.\n\nTo get to my classes at the Universidad de los Andes, I usually commute south along the Séptima, sometimes opting for the frantic energy of the TransMilenio bus system, and other times enjoyin"
+    },
+    "P_92cb4ac2da248b7c56395080": {
+      "analysis_text_sha256": "f079c2792f8a58e6d934916f8dbd0647d1ae8aa6e66f39762e5b76ed6d2f7355",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context:  winter coats.\n\nStudying in the historic center means my academic life is deeply intertwined with Bogotá’s colonial heritage. The campus of Uniandes climbs up the foothills of the mountains, offering beautiful terraced gardens where my classmates and I gather between lectures. Just a sho"
+    },
+    "P_a9fd65398a53dbeb376d49e4": {
+      "analysis_text_sha256": "96623489f88233813324033c8d6da0d2e3469ba68d17d86bb9eb3de3b5708656",
+      "reference": "Uniandes downtown campus reference",
+      "reason": "Occurrence context explicitly locates this university reference in the downtown/historic-center area; select downtown campus, not a namesake northern site. Context: ve spending the remaining minutes of my lunch break sitting on a bench in the Parque de la Independencia, watching students from the nearby Universidad de los Andes and street vendors selling *obelas* and hot *tinto* (sweet black coffee). The mix of the historic Colpatria Tower soaring into the sky and "
+    }
+  },
+  "broad_region_exclusions": {
+    "G_16999aecf2b7a21d92": {
+      "canonical_name": "Cordillera de los Andes",
+      "reason": "User decision 10 November 2026: general regional reference is too geographically broad for city-scale KDE. Retain the entity and every occurrence/frequency in the linguistic register. This is not a claim that the region is wholly outside Bogota; specific city hills remain mapped."
+    },
+    "G_3be6d64253f4fa2eec": {
+      "canonical_name": "Sabana de Bogotá",
+      "reason": "User decision 10 November 2026: general regional reference is too geographically broad for city-scale KDE. Retain the entity and every occurrence/frequency in the linguistic register. This is not a claim that the region is wholly outside Bogota; specific city hills remain mapped."
+    }
+  }
+}

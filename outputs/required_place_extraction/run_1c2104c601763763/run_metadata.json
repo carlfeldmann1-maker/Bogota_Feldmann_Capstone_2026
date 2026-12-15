@@ -1,0 +1,84 @@
+{
+  "created_or_resumed": "2026-11-08T14:54:44.433472+01:00",
+  "fingerprint": "1c2104c6017637639b5bac2032e833324189ff7a1299b274029595be9f5fb64a",
+  "policy": "required-kde-place-candidates-v1",
+  "settings": {
+    "spacy_model": "en_core_web_lg",
+    "spacy_place_labels": [
+      "GPE",
+      "LOC",
+      "FAC",
+      "ORG"
+    ],
+    "gliner_labels": [
+      "city",
+      "district",
+      "neighborhood",
+      "street",
+      "square",
+      "park",
+      "landmark",
+      "building",
+      "museum",
+      "palace",
+      "restaurant",
+      "cafe",
+      "market",
+      "shopping center",
+      "transport station",
+      "river",
+      "canal",
+      "bridge"
+    ],
+    "gliner_model": "gliner-community/gliner_medium-v2.5",
+    "gliner_max_length": 512,
+    "gliner_threshold": 0.4
+  },
+  "tutor_notebook_sha256": {
+    "spaCy.ipynb": "b65ff2f218a620cff056d2730bdfb91c3c6079ef5fb8157b8086d8ab15eb9bd7",
+    "GLiNER.ipynb": "0bd03557a2847898200ddcf2254046fb1dc3a66bf5b281670635a65402940c98"
+  },
+  "model_lock": {
+    "model_id": "gliner-community/gliner_medium-v2.5",
+    "model_revision": "88c3b98b57ad5e7d66fb209ed61c53f4b1fd05da",
+    "local_snapshot_path": "C:\\Users\\carlf\\.cache\\huggingface\\hub\\models--gliner-community--gliner_medium-v2.5\\snapshots\\88c3b98b57ad5e7d66fb209ed61c53f4b1fd05da",
+    "encoder_id": "microsoft/deberta-v3-base",
+    "encoder_revision": "8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+    "local_encoder_path": "C:\\Users\\carlf\\.cache\\huggingface\\hub\\models--microsoft--deberta-v3-base\\snapshots\\8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+    "format": "original_fp32_pytorch_weights",
+    "spacy_model": "en_core_web_lg",
+    "network_purpose": "Public package/model downloads only; no corpus text uploaded."
+  },
+  "dependencies": {
+    "gliner": "0.2.27",
+    "torch": "2.15.0",
+    "transformers": "5.6.2",
+    "huggingface_hub": "1.33.0",
+    "sentencepiece": "0.2.3"
+  },
+  "batch_size": 4,
+  "window_tokens": 128,
+  "overlap_tokens": 32,
+  "device": "cpu",
+  "document_count": 574,
+  "required_llm_count": 560,
+  "human_count": 14,
+  "required_kde_groups": 112,
+  "human_grouping": "Provisional source/thread grouping; Tripadvisor pooling remains to confirm.",
+  "api_requests_made": 0,
+  "geocoding_performed": false,
+  "candidate_review_status": "pending",
+  "source_hashes": {
+    "analysis_documents.csv": "e86d4309523a0bef6d31e16012d6e270c02f14f60758b4a492c8c36ac1bcb9a9",
+    "quality_review.csv": "4ddb0a78b80e472bffc6a579db72b11657189101d38f46cced90cac0c7b21b89",
+    "required_kde_groups.csv": "dbf92bd7feaa3dcb4efbfe18ac28fa8af0c291010db7bfca0932de546ca1c6c3",
+    "human_kde_groups.csv": "4b5db59ee4893ccfbfa29c40c9dbc42a6fb8d3761907019c5d79364406903a9b"
+  },
+  "limitations": [
+    "Tutor geographic labels and threshold are candidate extraction, not validated entity types or coordinates.",
+    "Narrative-quality decisions are retained; mechanical trimming/translation do not imply factual approval.",
+    "Name keys group spelling variants only; a name key is not a canonical place ID. Identical strings can name different referents.",
+    "Alias suggestions from the small pilot are not automatically approved or applied to frequencies.",
+    "Outside-city candidates remain until explicit coordinate/boundary validation."
+  ]
+}

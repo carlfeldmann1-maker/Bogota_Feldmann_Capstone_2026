@@ -1,0 +1,20 @@
+{
+  "model": "text-embedding-3-large",
+  "human_sources": 14,
+  "chunks": 50,
+  "unique_chunks": 50,
+  "cached_chunks": 0,
+  "chunks_to_embed": 50,
+  "long_sources": [
+    "Wikipedia",
+    "Wikivoyage",
+    "Wikitravel",
+    "Wendy Perrin"
+  ],
+  "max_bytes_per_chunk": 7800,
+  "utf8_bytes_to_embed": 324927,
+  "aggregation": "Average chunk vectors weighted by their word counts, then L2-normalize once.",
+  "api_requests_made": 2,
+  "chunks_embedded": 50,
+  "embedding_input_tokens": 77908
+}

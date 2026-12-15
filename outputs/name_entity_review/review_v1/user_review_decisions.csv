@@ -1,0 +1,5 @@
+﻿mention_id,doc_id,raw_mention,user_decision,user_canonical_name,user_category,review_notes
+NEM_8269a1ba7e8dc322e38a,H003,Muisca Confederation,retain,,cultural_group,
+NEM_53a5191ea3dcd82d06a4,H003,Muisca Confederation,retain,,cultural_group,
+NEM_cb41e3acc460ed3c8a99,H009,Museum of Modern Art,exclude,,,
+NEM_fdb5b7469ac8ef6d4acf,H013,Colombian High court,exclude,,,

@@ -1,0 +1,10 @@
+{
+  "model_id": "urchade/gliner_multi-v2.1",
+  "model_revision": "443d26d654e0324125a96bebd8e796c14ff2efe6",
+  "local_snapshot_path": "C:\\Users\\carlf\\.cache\\huggingface\\hub\\models--urchade--gliner_multi-v2.1\\snapshots\\443d26d654e0324125a96bebd8e796c14ff2efe6",
+  "encoder_id": "microsoft/mdeberta-v3-base",
+  "encoder_revision": "a0484667b22365f84929a935b5e50a51f71f159d",
+  "local_encoder_path": "C:\\Users\\carlf\\.cache\\huggingface\\hub\\models--microsoft--mdeberta-v3-base\\snapshots\\a0484667b22365f84929a935b5e50a51f71f159d",
+  "format": "safetensors",
+  "network_purpose": "Public model/tokenizer downloads only; analysis texts are processed locally."
+}

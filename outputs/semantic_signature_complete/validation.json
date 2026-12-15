@@ -1,0 +1,16 @@
+{
+  "all_configurations_jaccard": 18,
+  "jaccard_pairs_verified": 5760,
+  "undefined_jaccard_pairs": 27,
+  "previous_jaccard_pairs_identical": 1920,
+  "human_jaccard_matrices_identical": 2,
+  "llm_embedding_records_verified": 1440,
+  "unique_llm_embeddings_valid": 1381,
+  "existing_cosine_matrices_valid": 34,
+  "human_embedding_inputs_verified": 14,
+  "held_occurrences_by_kind": {
+    "places": 261,
+    "entities": 240
+  },
+  "paid_requests": 0
+}

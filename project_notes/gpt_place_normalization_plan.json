@@ -1,0 +1,885 @@
+{
+  "basis": "Assistant contextual review of additional GPT forms; source narratives retained. No external existence/coordinate claims.",
+  "name_rules": {
+    "colombian": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "north american": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "european": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "middle-eastern": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "asian": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "thai": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "arabian": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "peruvian": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "parisian": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "indian": {
+      "decision": "reject",
+      "reason": "Demonym or cultural/cuisine adjective in the source, not a separately named geographic place."
+    },
+    "earth": {
+      "decision": "reject",
+      "reason": "Generic planet/world comparison, not a distinct geographic feature for this city place inventory."
+    },
+    "andean valley": {
+      "decision": "reject",
+      "reason": "Descriptive scenery/sky/unnamed valley, not an explicitly named geographic feature; do not invent a specific location."
+    },
+    "andean mountain": {
+      "decision": "reject",
+      "reason": "Descriptive scenery/sky/unnamed valley, not an explicitly named geographic feature; do not invent a specific location."
+    },
+    "andean landscape": {
+      "decision": "reject",
+      "reason": "Descriptive scenery/sky/unnamed valley, not an explicitly named geographic feature; do not invent a specific location."
+    },
+    "andean sky": {
+      "decision": "reject",
+      "reason": "Descriptive scenery/sky/unnamed valley, not an explicitly named geographic feature; do not invent a specific location."
+    },
+    "congress of colombia": {
+      "decision": "reject",
+      "reason": "Legislative/police/orchestra organization, without an identified physical venue in this mention; retain for semantic entity work."
+    },
+    "bogota metropolitan police": {
+      "decision": "reject",
+      "reason": "Legislative/police/orchestra organization, without an identified physical venue in this mention; retain for semantic entity work."
+    },
+    "national symphony orchestra of colombia": {
+      "decision": "reject",
+      "reason": "Legislative/police/orchestra organization, without an identified physical venue in this mention; retain for semantic entity work."
+    },
+    "bogota metro": {
+      "decision": "reject",
+      "reason": "Transport network as a whole, not a uniquely located station or named individual path."
+    },
+    "bogota's ciclorutas": {
+      "decision": "reject",
+      "reason": "Transport network as a whole, not a uniquely located station or named individual path."
+    },
+    "bogota digital library": {
+      "decision": "reject",
+      "reason": "Digital library, online guide or media information source, not a physical geographic site in this context."
+    },
+    "bogota study spanish colombia": {
+      "decision": "reject",
+      "reason": "Digital library, online guide or media information source, not a physical geographic site in this context."
+    },
+    "bogota brilliance": {
+      "decision": "reject",
+      "reason": "Digital library, online guide or media information source, not a physical geographic site in this context."
+    },
+    "bogota film festival": {
+      "decision": "reject",
+      "reason": "Festival, tour experience or instructor network; no distinct physical venue identified by this span."
+    },
+    "bogota salsa tour": {
+      "decision": "reject",
+      "reason": "Festival, tour experience or instructor network; no distinct physical venue identified by this span."
+    },
+    "salsa classes bogota": {
+      "decision": "reject",
+      "reason": "Festival, tour experience or instructor network; no distinct physical venue identified by this span."
+    },
+    "radio santa fe": {
+      "decision": "reject",
+      "reason": "Radio/media organization in a news-source list, not a physical studio/site reference."
+    },
+    "bogota street": {
+      "decision": "reject",
+      "reason": "Photo/caption description of an unnamed street in the city, not a distinct street name."
+    },
+    "bogota's wetlands": {
+      "decision": "reject",
+      "reason": "Collective unnamed wetlands, not one explicitly named wetland/site."
+    },
+    "historic center of the city": {
+      "decision": "reject",
+      "reason": "Generic historic-center descriptor; do not equate it with a named district without explicit name evidence."
+    },
+    "battle of boyaca": {
+      "decision": "reject",
+      "reason": "Historical event, not an independently named physical place in this span."
+    },
+    "avianca (aerovias nacionales de colombia)": {
+      "decision": "reject",
+      "reason": "Airline organization; no terminal, office or named physical site specified."
+    },
+    "hungary": {
+      "decision": "reject",
+      "reason": "This source occurrence is embedded in the saint/person name Elizabeth of Hungary, not an independent place reference."
+    },
+    "bogota d.c": {
+      "decision": "exclude_target",
+      "canonical_name": "Bogotá",
+      "feature_type": "city",
+      "reason": "Explicit current/historical name of the selected whole city in the source; preserve in audit, exclude spatial target."
+    },
+    "city of bogota": {
+      "decision": "exclude_target",
+      "canonical_name": "Bogotá",
+      "feature_type": "city",
+      "reason": "Explicit current/historical name of the selected whole city in the source; preserve in audit, exclude spatial target."
+    },
+    "bogota's district": {
+      "decision": "exclude_target",
+      "canonical_name": "Bogotá",
+      "feature_type": "city",
+      "reason": "Explicit current/historical name of the selected whole city in the source; preserve in audit, exclude spatial target."
+    },
+    "santa fe de bacata": {
+      "decision": "exclude_target",
+      "canonical_name": "Bogotá",
+      "feature_type": "city",
+      "reason": "Explicit current/historical name of the selected whole city in the source; preserve in audit, exclude spatial target."
+    },
+    "republic of colombia": {
+      "decision": "exclude_target",
+      "canonical_name": "Colombia",
+      "feature_type": "country",
+      "reason": "Formal name of the selected country; not a separate geographic target."
+    },
+    "bogota savanna": {
+      "decision": "alias",
+      "canonical_entity_id": "G_3be6d64253f4fa2eec",
+      "reason": "Source identifies the Bogotá savanna/high plain; English and parenthetical variants of the existing plateau name."
+    },
+    "sabana (savannah) de bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_3be6d64253f4fa2eec",
+      "reason": "Source identifies the Bogotá savanna/high plain; English and parenthetical variants of the existing plateau name."
+    },
+    "bogota's high plain": {
+      "decision": "alias",
+      "canonical_entity_id": "G_3be6d64253f4fa2eec",
+      "reason": "Source identifies the Bogotá savanna/high plain; English and parenthetical variants of the existing plateau name."
+    },
+    "andes mountain range": {
+      "decision": "alias",
+      "canonical_entity_id": "G_16999aecf2b7a21d92",
+      "reason": "Explicit mountain-range spelling, not a university reference."
+    },
+    "monserrate mountains": {
+      "decision": "alias",
+      "canonical_entity_id": "G_d1480753f770e3fb08",
+      "reason": "Source names the Monserrate mountain alongside Guadalupe; retain the existing hill identity."
+    },
+    "bogota s east hills": {
+      "decision": "alias",
+      "canonical_entity_id": "G_2ec65daf5c0d59c0ea",
+      "reason": "Explicit eastern hills of Bogotá in mountain-biking context; same named range, not the tour operator."
+    },
+    "bogota botanical garden": {
+      "decision": "alias",
+      "canonical_entity_id": "G_58af1ad33460510853",
+      "reason": "English/Spanish Bogotá botanical-garden references and paired translation in the source; reuse the established garden identity."
+    },
+    "jardin botanico de bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_58af1ad33460510853",
+      "reason": "English/Spanish Bogotá botanical-garden references and paired translation in the source; reuse the established garden identity."
+    },
+    "national capitol of colombia": {
+      "decision": "alias",
+      "canonical_entity_id": "G_d342c28ac26348e6a1",
+      "reason": "Explicit national capitol building at Plaza de Bolívar; translated building name."
+    },
+    "cathedral of bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_dbbfc30ea2164deef5",
+      "reason": "Bogotá cathedral/primatial church in the source seat-of-archbishop or Plaza de Bolívar context; translation variant."
+    },
+    "primate cathedral of bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_dbbfc30ea2164deef5",
+      "reason": "Bogotá cathedral/primatial church in the source seat-of-archbishop or Plaza de Bolívar context; translation variant."
+    },
+    "primatial cathedral of bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_dbbfc30ea2164deef5",
+      "reason": "Bogotá cathedral/primatial church in the source seat-of-archbishop or Plaza de Bolívar context; translation variant."
+    },
+    "museum of modern art of bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_dc199013651e0b2741",
+      "reason": "Full English MAMBO museum name and abbreviation/address in the source."
+    },
+    "maloka interactice sciences museum": {
+      "decision": "alias",
+      "canonical_entity_id": "G_0628ab1844b6e0c6a6",
+      "reason": "Named Maloka science museum; source misspelling retained, existing identity reused."
+    },
+    "colonial museum of bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_53f3c0e60d36a61a1d",
+      "reason": "English colonial-museum label in the same source museum inventory."
+    },
+    "planetarium of bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_a269aee9d28ed97966",
+      "reason": "Explicit Bogotá planetarium, including source typo; reuse the formal existing district-planetarium identity."
+    },
+    "planetery of bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_a269aee9d28ed97966",
+      "reason": "Explicit Bogotá planetarium, including source typo; reuse the formal existing district-planetarium identity."
+    },
+    "parque los periodistas": {
+      "decision": "alias",
+      "canonical_entity_id": "G_6b2bd54252fb6edc63",
+      "reason": "Missing preposition in the same named downtown park."
+    },
+    "transmilenio's north portal": {
+      "decision": "alias",
+      "canonical_entity_id": "G_803cdbff35663ebeea",
+      "reason": "Explicit northern TransMilenio portal in the intermunicipal-bus directions."
+    },
+    "el terminal de transporte de bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_d4e04936fa50a73ea4",
+      "reason": "The source explicitly provides Terminal Salitre in parentheses; do not merge every generic bus terminal."
+    },
+    "carrera 7^{\\text{a}}": {
+      "decision": "alias",
+      "canonical_entity_id": "G_7fb5c89df0cbf2d244",
+      "reason": "Source explicitly pairs the mathematical ordinal with Carrera Séptima; preserve the raw LaTeX spelling."
+    },
+    "iberoamerica": {
+      "decision": "alias",
+      "canonical_entity_id": "G_5eadebedfc54e5a68b",
+      "reason": "Unhyphenated regional spelling; not Latin America or the selected country."
+    },
+    "samerica": {
+      "decision": "alias",
+      "canonical_entity_id": "G_dd85244bcebd7c99f1",
+      "reason": "Source abbreviation for South America in the flight-distance context."
+    },
+    "uae": {
+      "decision": "alias",
+      "canonical_entity_id": "G_9886e8d03994b91803",
+      "reason": "Source explicitly pairs the abbreviation with the full country name."
+    },
+    "francia": {
+      "decision": "alias",
+      "canonical_entity_id": "G_7093ac0f8919285c21",
+      "reason": "Source explicitly pairs French/Spanish country names in parentheses."
+    },
+    "alemania": {
+      "decision": "alias",
+      "canonical_entity_id": "G_97ccb0655c71ae4a19",
+      "reason": "Source explicitly pairs English/Spanish country names in parentheses."
+    },
+    "libano": {
+      "decision": "alias",
+      "canonical_entity_id": "G_d6f59bea7acec39e78",
+      "reason": "Source explicitly pairs English/Spanish country names in parentheses."
+    },
+    "suiza": {
+      "decision": "alias",
+      "canonical_entity_id": "G_b8d00d254fc733faf3",
+      "reason": "Source explicitly pairs English/Spanish country names in parentheses."
+    },
+    "kingdom of morroco": {
+      "decision": "alias",
+      "canonical_entity_id": "G_d00943b0bcda13a519",
+      "reason": "Source explicitly pairs the misspelled formal country label and Maruecos; preserve the legacy canonical ID/name rather than creating a duplicate country."
+    },
+    "mexican republic": {
+      "decision": "alias",
+      "canonical_entity_id": "G_38c447f66c27b0e6ca",
+      "reason": "Formal country reference in embassy description, not a separate embassy building name."
+    },
+    "usa": {
+      "decision": "alias",
+      "canonical_entity_id": "G_99b0263356b11b63cb",
+      "reason": "Unambiguous country abbreviation in the airline destination list."
+    },
+    "university of the andes, colombia": {
+      "decision": "alias",
+      "canonical_entity_id": "G_18aa4a3c7b640caaea",
+      "reason": "English university name in the Bogotá institution inventory; reuse existing identity, coordinates remain separately reviewed."
+    },
+    "la salle university, colombia": {
+      "decision": "alias",
+      "canonical_entity_id": "G_e8a7d0492668e26709",
+      "reason": "English/Spanish institution-name variant; no new branch coordinate inferred."
+    },
+    "university of la sabana": {
+      "decision": "alias",
+      "canonical_entity_id": "G_5c9e7bd833b55960a9",
+      "reason": "English university-name variant, not the savanna or railway station."
+    },
+    "pontifical xavierian university": {
+      "decision": "alias",
+      "canonical_entity_id": "G_66d9da788e886f7b87",
+      "reason": "English university-name variant in the Bogotá source inventory."
+    },
+    "our lady of the rosary university": {
+      "decision": "alias",
+      "canonical_entity_id": "G_efe7112a692af4e083",
+      "reason": "English university-name variant; retain existing site identity and unresolved coordinate status."
+    },
+    "universidad externado de colombia": {
+      "decision": "alias",
+      "canonical_entity_id": "G_b63f4f629aa9dbf27a",
+      "reason": "Full institutional name in the Bogotá university inventory; existing campus identity."
+    },
+    "university of america": {
+      "decision": "alias",
+      "canonical_entity_id": "G_542a7cd46f91c1d745",
+      "reason": "English/Spanish university-name variant in the same city source context."
+    },
+    "pilot university of colombia": {
+      "decision": "alias",
+      "canonical_entity_id": "G_e0aef4cf3e2c81d554",
+      "reason": "English university-name variant; no guessed new campus."
+    },
+    "saint thomas aquinas university": {
+      "decision": "alias",
+      "canonical_entity_id": "G_819459a42987ba8fa2",
+      "reason": "English name variants in the Bogotá university inventory; no additional campus geometry implied."
+    },
+    "university of santo tomas": {
+      "decision": "alias",
+      "canonical_entity_id": "G_819459a42987ba8fa2",
+      "reason": "English name variants in the Bogotá university inventory; no additional campus geometry implied."
+    },
+    "nicaragua": {
+      "decision": "approve",
+      "canonical_name": "Nicaragua",
+      "feature_type": "country_or_territory",
+      "reason": "Explicit named country/territory in the source narrative or travel destination list. Retain geographic identity; outside-city eligibility remains separate."
+    },
+    "costa rica": {
+      "decision": "approve",
+      "canonical_name": "Costa Rica",
+      "feature_type": "country_or_territory",
+      "reason": "Explicit named country/territory in the source narrative or travel destination list. Retain geographic identity; outside-city eligibility remains separate."
+    },
+    "aruba": {
+      "decision": "approve",
+      "canonical_name": "Aruba",
+      "feature_type": "country_or_territory",
+      "reason": "Explicit named country/territory in the source narrative or travel destination list. Retain geographic identity; outside-city eligibility remains separate."
+    },
+    "curacao": {
+      "decision": "approve",
+      "canonical_name": "Curaçao",
+      "feature_type": "country_or_territory",
+      "reason": "Explicit named country/territory in the source narrative or travel destination list. Retain geographic identity; outside-city eligibility remains separate."
+    },
+    "french guiana": {
+      "decision": "approve",
+      "canonical_name": "French Guiana",
+      "feature_type": "country_or_territory",
+      "reason": "Explicit named country/territory in the source narrative or travel destination list. Retain geographic identity; outside-city eligibility remains separate."
+    },
+    "guadeloupe": {
+      "decision": "approve",
+      "canonical_name": "Guadeloupe",
+      "feature_type": "country_or_territory",
+      "reason": "Explicit named country/territory in the source narrative or travel destination list. Retain geographic identity; outside-city eligibility remains separate."
+    },
+    "sweden": {
+      "decision": "approve",
+      "canonical_name": "Sweden",
+      "feature_type": "country_or_territory",
+      "reason": "Source explicitly pairs Sweden and Suecia; one country identity, not an embassy location."
+    },
+    "suecia": {
+      "decision": "approve",
+      "canonical_name": "Sweden",
+      "feature_type": "country_or_territory",
+      "reason": "Source explicitly pairs Sweden and Suecia; one country identity, not an embassy location."
+    },
+    "europe": {
+      "decision": "approve",
+      "canonical_name": "Europe",
+      "feature_type": "continent",
+      "reason": "Standalone continent name in the source; inside-word European substrings are separately rejected."
+    },
+    "north america": {
+      "decision": "approve",
+      "canonical_name": "North America",
+      "feature_type": "continent",
+      "reason": "Explicit continent name, distinct from adjective North American and from the United States."
+    },
+    "middle-east": {
+      "decision": "approve",
+      "canonical_name": "Middle East",
+      "feature_type": "geographic_region",
+      "reason": "Named broad geographic region; not a cuisine adjective or inferred point in Bogotá."
+    },
+    "caribbean": {
+      "decision": "approve",
+      "canonical_name": "Caribbean",
+      "feature_type": "geographic_region",
+      "reason": "Named broad Caribbean region in the route list; do not equate it with only the Colombian Región Caribe."
+    },
+    "spanish empire": {
+      "decision": "approve",
+      "canonical_name": "Spanish Empire",
+      "feature_type": "historical_territory",
+      "reason": "Explicit historical geopolitical entity; not modern Spain or a point inside Bogotá."
+    },
+    "province of santafe": {
+      "decision": "approve",
+      "canonical_name": "Province of Santafé (historical)",
+      "feature_type": "historical_territory",
+      "reason": "Source explicitly identifies a historical province; keep separate from the modern city/locality."
+    },
+    "free and independent state of cundinamarca": {
+      "decision": "approve",
+      "canonical_name": "Free and Independent State of Cundinamarca",
+      "feature_type": "historical_territory",
+      "reason": "Explicit historical state in the source, not the modern department."
+    },
+    "united provinces of new granada": {
+      "decision": "approve",
+      "canonical_name": "United Provinces of New Granada",
+      "feature_type": "historical_territory",
+      "reason": "Explicit historical federal entity, distinct from the kingdom, viceroyalty and later republic."
+    },
+    "sacred city of the sun sugamuxi": {
+      "decision": "approve",
+      "canonical_name": "Sugamuxi (historical settlement)",
+      "feature_type": "historical_settlement",
+      "reason": "Source explicitly names Sugamuxi as a historical city; no inferred modern-place equivalence or coordinates."
+    },
+    "metropolitan area of bogota": {
+      "decision": "approve",
+      "canonical_name": "Área metropolitana de Bogotá",
+      "feature_type": "metropolitan_area",
+      "reason": "Broader metropolitan territory explicitly distinguished from the city; normalize English variants without assuming a legal boundary or point."
+    },
+    "bogota metropolitan area": {
+      "decision": "approve",
+      "canonical_name": "Área metropolitana de Bogotá",
+      "feature_type": "metropolitan_area",
+      "reason": "Broader metropolitan territory explicitly distinguished from the city; normalize English variants without assuming a legal boundary or point."
+    },
+    "greater bogota": {
+      "decision": "approve",
+      "canonical_name": "Área metropolitana de Bogotá",
+      "feature_type": "metropolitan_area",
+      "reason": "Broader metropolitan territory explicitly distinguished from the city; normalize English variants without assuming a legal boundary or point."
+    },
+    "greater bogota metropolitan area": {
+      "decision": "approve",
+      "canonical_name": "Área metropolitana de Bogotá",
+      "feature_type": "metropolitan_area",
+      "reason": "Broader metropolitan territory explicitly distinguished from the city; normalize English variants without assuming a legal boundary or point."
+    },
+    "bogota's metropolitan area": {
+      "decision": "approve",
+      "canonical_name": "Área metropolitana de Bogotá",
+      "feature_type": "metropolitan_area",
+      "reason": "Broader metropolitan territory explicitly distinguished from the city; normalize English variants without assuming a legal boundary or point."
+    },
+    "andean natural region": {
+      "decision": "approve",
+      "canonical_name": "Andean natural region, Colombia",
+      "feature_type": "geographic_region",
+      "reason": "Explicit named Colombian natural region in the source; not the entire Andes range or an inferred local point."
+    },
+    "bogota savannah railway": {
+      "decision": "approve",
+      "canonical_name": "Bogotá Savannah Railway",
+      "feature_type": "railway",
+      "reason": "Explicit historical railway right-of-way, distinct from RegioTram service and from La Sabana station."
+    },
+    "bogota-girardot highway": {
+      "decision": "approve",
+      "canonical_name": "Bogotá-Girardot highway",
+      "feature_type": "road",
+      "reason": "Explicit named intercity highway; do not silently equate it with every Bogotá southern road segment."
+    },
+    "bmx track mario andres soto": {
+      "decision": "approve",
+      "canonical_name": "BMX track Mario Andrés Soto",
+      "feature_type": "sports_facility",
+      "reason": "Source explicitly identifies a named BMX track rather than only the person name; geographic verification remains pending."
+    },
+    "instituto de ciencias naturales (un)": {
+      "decision": "approve",
+      "canonical_name": "Instituto de Ciencias Naturales (UN)",
+      "feature_type": "museum_site",
+      "reason": "Source lists this named institution as a natural-science museum; no guessed campus geometry."
+    },
+    "bogota colombia temple of the church of jesus christ of latter-day saints": {
+      "decision": "approve",
+      "canonical_name": "Bogotá Colombia Temple of the Church of Jesus Christ of Latter-day Saints",
+      "feature_type": "temple",
+      "reason": "Explicit named temple in Niza in the source; no unverified exact point supplied."
+    },
+    "bogota baptist chapel": {
+      "decision": "approve",
+      "canonical_name": "Bogotá Baptist Chapel",
+      "feature_type": "church",
+      "reason": "Explicit named physical church in the source religious-venue list."
+    },
+    "cinemateca de bogota": {
+      "decision": "approve",
+      "canonical_name": "Cinemateca de Bogotá",
+      "feature_type": "cinema",
+      "reason": "Explicit named cinema/cultural venue in city visit descriptions; location/date verification remains separate."
+    },
+    "district university of bogota": {
+      "decision": "approve",
+      "canonical_name": "District University of Bogotá",
+      "feature_type": "university_site",
+      "reason": "Explicit named university in the Bogotá source inventory; no guessed Spanish name, campus or coordinates."
+    },
+    "amazon rain-forest": {
+      "decision": "approve",
+      "canonical_name": "Amazon rainforest",
+      "feature_type": "forest_region",
+      "reason": "Explicit named forest region in the source; distinct from an unspecified Amazon settlement, department or river."
+    },
+    "nueva granada military university": {
+      "decision": "approve",
+      "canonical_name": "Nueva Granada Military University",
+      "feature_type": "university_site",
+      "reason": "Explicit named university in the city inventory. Institutional identity is normalized; exact campus, branch, geographic eligibility and coordinates remain unestablished."
+    },
+    "central university, colombia": {
+      "decision": "approve",
+      "canonical_name": "Central University, Colombia",
+      "feature_type": "university_site",
+      "reason": "Explicit named university in the city inventory. Institutional identity is normalized; exact campus, branch, geographic eligibility and coordinates remain unestablished."
+    },
+    "el bosque university": {
+      "decision": "approve",
+      "canonical_name": "El Bosque University",
+      "feature_type": "university_site",
+      "reason": "Explicit named university in the city inventory. Institutional identity is normalized; exact campus, branch, geographic eligibility and coordinates remain unestablished."
+    },
+    "sergio arboleda university": {
+      "decision": "approve",
+      "canonical_name": "Sergio Arboleda University",
+      "feature_type": "university_site",
+      "reason": "Explicit named university in the city inventory. Institutional identity is normalized; exact campus, branch, geographic eligibility and coordinates remain unestablished."
+    },
+    "jorge tadeo lozano university": {
+      "decision": "approve",
+      "canonical_name": "Jorge Tadeo Lozano University",
+      "feature_type": "university_site",
+      "reason": "Explicit named university in the city inventory. Institutional identity is normalized; exact campus, branch, geographic eligibility and coordinates remain unestablished."
+    },
+    "catholic university of colombia": {
+      "decision": "approve",
+      "canonical_name": "Catholic University of Colombia",
+      "feature_type": "university_site",
+      "reason": "Explicit named university in the city inventory. Institutional identity is normalized; exact campus, branch, geographic eligibility and coordinates remain unestablished."
+    },
+    "universidad pedagogica nacional": {
+      "decision": "approve",
+      "canonical_name": "Universidad Pedagógica Nacional",
+      "feature_type": "university_site",
+      "reason": "Explicit named university in the city inventory. Institutional identity is normalized; exact campus, branch, geographic eligibility and coordinates remain unestablished."
+    },
+    "bogota b&b hostel": {
+      "decision": "approve",
+      "canonical_name": "Bogota B&B hostel",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "chapinorte hostel bogota": {
+      "decision": "approve",
+      "canonical_name": "Chapinorte Hostel Bogota",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "hotel confort bogota": {
+      "decision": "approve",
+      "canonical_name": "Hotel Confort Bogota",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "hotel bogota virrey": {
+      "decision": "approve",
+      "canonical_name": "Hotel Bogotá Virrey",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "hotel egina bogota": {
+      "decision": "approve",
+      "canonical_name": "Hotel Egina Bogota",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "hotel emaus bogota": {
+      "decision": "approve",
+      "canonical_name": "Hotel Emaus Bogota",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "hotel le manoir bogota": {
+      "decision": "approve",
+      "canonical_name": "Hotel Le Manoir Bogota",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "bogota marriott hotel": {
+      "decision": "approve",
+      "canonical_name": "Bogota Marriott Hotel",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "la fontana hotel": {
+      "decision": "approve",
+      "canonical_name": "La Fontana Hotel",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "bogota royal": {
+      "decision": "approve",
+      "canonical_name": "Bogotá Royal",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "andino royal": {
+      "decision": "approve",
+      "canonical_name": "Andino Royal",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "hacienda royal": {
+      "decision": "approve",
+      "canonical_name": "Hacienda Royal",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "casa dann carlton": {
+      "decision": "approve",
+      "canonical_name": "Casa Dann Carlton",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "melia santa fe": {
+      "decision": "approve",
+      "canonical_name": "Meliá Santa Fe",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "la boheme royal": {
+      "decision": "approve",
+      "canonical_name": "La Boheme Royal",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "bogota plaza": {
+      "decision": "approve",
+      "canonical_name": "Bogotá Plaza",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "hotel capital": {
+      "decision": "approve",
+      "canonical_name": "Hotel Capital",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "tequendama crowne plaza hotel": {
+      "decision": "approve",
+      "canonical_name": "Tequendama Crowne Plaza Hotel",
+      "feature_type": "lodging",
+      "reason": "Explicit named lodging/property in the saved source listing, with an address or unambiguous hotel-list head. This does not verify current existence, brand history or exact coordinates."
+    },
+    "cosmos 100 hotel y centro de convenciones": {
+      "decision": "approve",
+      "canonical_name": "Cosmos 100 Hotel y Centro de Convenciones",
+      "feature_type": "lodging",
+      "reason": "Explicit full hotel property name; not a generic convention-center descriptor."
+    },
+    "hard rock cafe bogota": {
+      "decision": "approve",
+      "canonical_name": "Hard Rock Cafe Bogota",
+      "feature_type": "restaurant",
+      "reason": "Named branch with an explicit Calle 81 address/Atlantis Mall context in the source."
+    },
+    "club campestre de bogota": {
+      "decision": "approve",
+      "canonical_name": "Club Campestre de Bogotá",
+      "feature_type": "golf_club",
+      "reason": "Named golf-course entry in the source. Do not assume equivalence with Country Club de Bogotá or invent coordinates."
+    },
+    "furnished flat in bogota": {
+      "decision": "approve",
+      "canonical_name": "Furnished Flat in Bogota (Carrera 15 # 109-56)",
+      "feature_type": "lodging",
+      "reason": "Address-qualified named rental listing; identity tied to the explicit source address, not a generic class of apartments."
+    },
+    "bogota on holidays": {
+      "decision": "approve",
+      "canonical_name": "Bogotá on Holidays (Calle 51A # 74-20)",
+      "feature_type": "lodging",
+      "reason": "Named lodging listing with explicit address; preserve exact source wording and distinguish it from the selected city."
+    },
+    "w hotel bogota": {
+      "decision": "approve",
+      "canonical_name": "W Bogotá",
+      "feature_type": "lodging",
+      "reason": "Explicit named W hotel property in the Bogotá business-park source context; not a new point assignment."
+    },
+    "america": {
+      "decision": "uncertain",
+      "reason": "America can mean the Americas or the United States; source does not establish a unique intended geographic identity."
+    },
+    "muisca confederation": {
+      "decision": "uncertain",
+      "reason": "Source describes a historical society/polity; a specific geographic extent or settlement is not identified. Do not merge with modern Bogotá."
+    },
+    "bogota terminal": {
+      "decision": "uncertain",
+      "reason": "Generic city bus-terminal reference; the text does not select Salitre, North or South terminal explicitly."
+    },
+    "bogota region": {
+      "decision": "uncertain",
+      "reason": "Broad region/plateau descriptor lacks enough evidence to choose Sabana de Bogotá, Altiplano Cundiboyacense or the larger Andes. No forced equivalence."
+    },
+    "bogota altiplano": {
+      "decision": "uncertain",
+      "reason": "Broad region/plateau descriptor lacks enough evidence to choose Sabana de Bogotá, Altiplano Cundiboyacense or the larger Andes. No forced equivalence."
+    },
+    "altiplano region": {
+      "decision": "uncertain",
+      "reason": "Broad region/plateau descriptor lacks enough evidence to choose Sabana de Bogotá, Altiplano Cundiboyacense or the larger Andes. No forced equivalence."
+    },
+    "andean highlands": {
+      "decision": "uncertain",
+      "reason": "Broad region/plateau descriptor lacks enough evidence to choose Sabana de Bogotá, Altiplano Cundiboyacense or the larger Andes. No forced equivalence."
+    },
+    "andean savannah": {
+      "decision": "uncertain",
+      "reason": "Broad region/plateau descriptor lacks enough evidence to choose Sabana de Bogotá, Altiplano Cundiboyacense or the larger Andes. No forced equivalence."
+    },
+    "andes region": {
+      "decision": "uncertain",
+      "reason": "Broad region/plateau descriptor lacks enough evidence to choose Sabana de Bogotá, Altiplano Cundiboyacense or the larger Andes. No forced equivalence."
+    },
+    "southwestern bogota": {
+      "decision": "uncertain",
+      "reason": "Loose directional city sector, not an explicitly bounded named district; no forced locality or whole-city equivalence."
+    },
+    "western bogota": {
+      "decision": "uncertain",
+      "reason": "Loose directional city sector, not an explicitly bounded named district; no forced locality or whole-city equivalence."
+    },
+    "south western bogota": {
+      "decision": "uncertain",
+      "reason": "Loose directional city sector, not an explicitly bounded named district; no forced locality or whole-city equivalence."
+    },
+    "south-eastern bogota": {
+      "decision": "uncertain",
+      "reason": "Loose directional city sector, not an explicitly bounded named district; no forced locality or whole-city equivalence."
+    },
+    "south of bogota": {
+      "decision": "uncertain",
+      "reason": "Loose directional city sector, not an explicitly bounded named district; no forced locality or whole-city equivalence."
+    },
+    "southern bogota": {
+      "decision": "uncertain",
+      "reason": "Loose directional city sector, not an explicitly bounded named district; no forced locality or whole-city equivalence."
+    },
+    "north of bogota": {
+      "decision": "uncertain",
+      "reason": "Loose directional city sector, not an explicitly bounded named district; no forced locality or whole-city equivalence."
+    },
+    "northern colombia": {
+      "decision": "uncertain",
+      "reason": "Broad directional region/border reference lacks a unique named feature or extent; no point or exact identity inferred."
+    },
+    "southern colombia": {
+      "decision": "uncertain",
+      "reason": "Broad directional region/border reference lacks a unique named feature or extent; no point or exact identity inferred."
+    },
+    "ecuadorian border": {
+      "decision": "uncertain",
+      "reason": "Broad directional region/border reference lacks a unique named feature or extent; no point or exact identity inferred."
+    },
+    "bogota beer company": {
+      "decision": "uncertain",
+      "reason": "Named multi-outlet brewery/pub chain without a uniquely identified branch in this occurrence."
+    },
+    "bogota bike tours": {
+      "decision": "uncertain",
+      "reason": "Tour-operator/service name rather than a uniquely identified storefront; locality alone does not establish a physical site identity."
+    },
+    "bogotravel tours": {
+      "decision": "uncertain",
+      "reason": "Tour-operator/service name rather than a uniquely identified storefront; locality alone does not establish a physical site identity."
+    },
+    "radisson": {
+      "decision": "uncertain",
+      "reason": "Hotel chain name without an identified property/branch; do not assume a particular Bogotá hotel."
+    },
+    "archdiocese of bogota": {
+      "decision": "uncertain",
+      "reason": "Diocese/institution versus office or ecclesiastical territory is not fixed by this span; no specific physical site assigned."
+    },
+    "conciliar seminary of bogota": {
+      "decision": "uncertain",
+      "reason": "Seminary/archive institutional reference without an explicit campus/site identity; preserve for later geographic/semantic interpretation."
+    },
+    "banco de la republica cultural complex": {
+      "decision": "uncertain",
+      "reason": "Broad institution/cultural complex may refer to several museums/buildings; do not collapse it to Museo del Oro or Museo Botero without explicit identity evidence."
+    },
+    "banco de la republica museum complex": {
+      "decision": "uncertain",
+      "reason": "Broad institution/cultural complex may refer to several museums/buildings; do not collapse it to Museo del Oro or Museo Botero without explicit identity evidence."
+    },
+    "country club de bogota": {
+      "decision": "uncertain",
+      "reason": "Full club name versus existing generic Country Club sector/club references needs identity-scope verification; do not merge club and neighborhood automatically."
+    },
+    "santa barbara parish": {
+      "decision": "uncertain",
+      "reason": "Usaquén context suggests a parish but the complete named church is absent; avoid conflating other Santa Bárbara churches."
+    },
+    "hub of the americas": {
+      "decision": "reject",
+      "reason": "Promotional airport epithet in the source, not an additional independently named physical feature; the explicit airport name is preserved separately."
+    },
+    "biblioteca julio mario santodomingo": {
+      "decision": "approve",
+      "canonical_name": "Biblioteca Julio Mario Santo Domingo",
+      "feature_type": "library",
+      "reason": "Explicit library head distinguishes this named library from the similarly named theatre. Normalize surname spacing; do not merge the library with the theatre."
+    },
+    "children's museum of bogota": {
+      "decision": "alias",
+      "canonical_entity_id": "G_a4b9d144d45226bf44",
+      "reason": "Full English children-museum name in the Bogotá museum inventory; same museum translation as the prior Kid Museum reference, distinct from Maloka."
+    },
+    "zona cafetera": {
+      "decision": "uncertain",
+      "reason": "Named coffee region is not necessarily identical to every broader Coffee Triangle or UNESCO coffee landscape reference; canonical extent needs definition."
+    }
+  }
+}

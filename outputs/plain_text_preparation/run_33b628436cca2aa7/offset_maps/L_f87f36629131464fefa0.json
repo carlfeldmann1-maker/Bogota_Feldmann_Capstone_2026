@@ -1,0 +1,43 @@
+{
+  "doc_id": "L_f87f36629131464fefa0",
+  "original_text_path": "outputs\\analysis_preparation\\analysis_texts\\L_f87f36629131464fefa0_c4669f95c203.txt",
+  "original_sha256": "c4669f95c20334945386fc2650d2e730d596ad85efd22fd56dee3b093546e0f8",
+  "plain_text_sha256": "abf992b42e9dac0b8191941f52cb6be323b01c18f0ae234aa82f5b1e050066de",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 577,
+      "original_start": 0,
+      "original_end": 577,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 577,
+      "plain_end": 578,
+      "original_start": 578,
+      "original_end": 579,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 578,
+      "plain_end": 579,
+      "original_start": 580,
+      "original_end": 581,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 579,
+      "plain_end": 582,
+      "original_start": 582,
+      "original_end": 585,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 582,
+      "plain_end": 2469,
+      "original_start": 586,
+      "original_end": 2473,
+      "kind": "literal"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "doc_id": "L_104ef1566a2bacad4f52",
+  "original_text_path": "outputs\\analysis_preparation\\analysis_texts\\L_104ef1566a2bacad4f52_e0bd1b6be949.txt",
+  "original_sha256": "e0bd1b6be94900f4ce4cd8cbea07a96d7dadff68e5b97ad1ffc5dc7f911b71d8",
+  "plain_text_sha256": "e0bd1b6be94900f4ce4cd8cbea07a96d7dadff68e5b97ad1ffc5dc7f911b71d8",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 2273,
+      "original_start": 0,
+      "original_end": 2273,
+      "kind": "literal"
+    }
+  ]
+}

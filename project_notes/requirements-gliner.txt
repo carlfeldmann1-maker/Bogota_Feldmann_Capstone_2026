@@ -1,0 +1,8 @@
+# Local pilot environment verified 8 November 2026.
+gliner==0.2.27
+torch==2.15.0
+transformers==5.6.2
+huggingface-hub==1.33.0
+sentencepiece==0.2.3
+hf-xet==1.8.0
+# Public model and encoder commit hashes: gliner_model_lock.json.

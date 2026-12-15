@@ -1,0 +1,37 @@
+{
+  "updated_at": "2026-11-10T11:55:11.854721+01:00",
+  "complete": true,
+  "total_documents": 574,
+  "completed_documents": 574,
+  "completed_llm_documents": 560,
+  "completed_human_documents": 14,
+  "total_chunks": 624,
+  "unique_payloads": 565,
+  "saved_unique_responses": 565,
+  "valid_unique_responses": 565,
+  "origins": {
+    "reused_six_text_pilot": 6,
+    "mandatory_corpus_request": 559
+  },
+  "output_failures": {},
+  "candidate_mentions": 14999,
+  "selected_city_country_mentions": 3018,
+  "overlap_conflicts": 287,
+  "alignment_statuses": {
+    "grounded": 15360,
+    "not_grounded_in_source": 11
+  },
+  "total_cached_usage": {
+    "promptTokens": 569636,
+    "completionTokens": 163300,
+    "totalTokens": 732936
+  },
+  "new_request_usage": {
+    "promptTokens": 564046,
+    "completionTokens": 161546,
+    "totalTokens": 725592
+  },
+  "candidate_review_status": "pending",
+  "geocoding_performed": false,
+  "production_spatial_inputs_replaced": false
+}

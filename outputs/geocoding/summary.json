@@ -1,0 +1,19 @@
+{
+  "exported_at": "2026-11-10T11:52:59.852352+00:00",
+  "canonical_places": 1030,
+  "statuses": {
+    "unresolved_identity_or_extent": 268,
+    "approved_inside": 233,
+    "unresolved_no_valid_candidate": 176,
+    "unresolved_no_match": 277,
+    "approved_identity_outside_boundary": 32,
+    "excluded_nonstudy_country": 44
+  },
+  "boundary_sha256": "667b4032a01846949382c588f6519409173db043170d4e648bbbe2e5c7d16838",
+  "queried_or_routed": 1030,
+  "approved_inside": 233,
+  "candidate_rows": 2070,
+  "policy_version": "osm-candidates-v2",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "limitation": "Candidates are proposals. No coordinate is analysis-ready until explicitly approved; road segments and ambiguous feature extents need review."
+}

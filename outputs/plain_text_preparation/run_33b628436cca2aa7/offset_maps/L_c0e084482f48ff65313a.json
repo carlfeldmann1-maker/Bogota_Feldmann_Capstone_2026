@@ -1,0 +1,50 @@
+{
+  "doc_id": "L_c0e084482f48ff65313a",
+  "original_text_path": "outputs\\analysis_preparation\\corpus\\L_c0e084482f48ff65313a_55041974d247.txt",
+  "original_sha256": "55041974d2472908b0883253078ae53329e9ec4465f1b0bb29a33da03009d632",
+  "plain_text_sha256": "0f2be14af747ea89f4f9388ffb05533862dce021ab2edc102309fab7cb9e8426",
+  "segments": [
+    {
+      "plain_start": 0,
+      "plain_end": 178,
+      "original_start": 0,
+      "original_end": 178,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 178,
+      "plain_end": 182,
+      "original_start": 179,
+      "original_end": 183,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 182,
+      "plain_end": 1934,
+      "original_start": 184,
+      "original_end": 1936,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1934,
+      "plain_end": 1937,
+      "original_start": 1937,
+      "original_end": 1940,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1937,
+      "plain_end": 1940,
+      "original_start": 1946,
+      "original_end": 1949,
+      "kind": "literal"
+    },
+    {
+      "plain_start": 1940,
+      "plain_end": 3577,
+      "original_start": 1951,
+      "original_end": 3588,
+      "kind": "literal"
+    }
+  ]
+}

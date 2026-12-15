@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-11-15T19:01:47.941664+00:00",
+  "map_count": 125,
+  "llm_maps": 112,
+  "human_outputs": 13,
+  "tripadvisor_reviews": 5,
+  "density_maps": 124,
+  "no_local_point_panels": 1,
+  "sparse_exploratory_maps": 3,
+  "excluded_reddit_thread": "reddit_thread_1xd3197",
+  "mapped_mentions": 11129,
+  "formats": [
+    "PNG"
+  ],
+  "dpi": 300,
+  "shared_legend_max": {
+    "llm": 30,
+    "human": 140
+  },
+  "colour_normalization": "square_root",
+  "colour_gamma": 0.5,
+  "total_png_bytes": 143500032,
+  "input_fingerprints": {
+    "outputs\\geocoding\\best_fit_v1\\spatial_mentions.csv": "0c118654337de7c965d3c9e1f118933d1d841cadce7eb7a75ad3c38c5664f093",
+    "outputs\\geocoding\\best_fit_v1\\documents.csv": "7221040f5dc1fc77444c5cba70112f9c585747886b345f0dcabc32194ed26fb6",
+    "outputs\\geocoding\\best_fit_v1\\validation.json": "f61cf66ef88d8ab4ac3ad60f99210156b881abd31f4fc9bfe57aabb3c11ed36d",
+    "outputs\\geocoding\\bogota_boundary.geojson": "667b4032a01846949382c588f6519409173db043170d4e648bbbe2e5c7d16838",
+    "data\\osm\\bogota_roads.gpkg": "b674c1789f89be740e1593c3ae7643a41b997cc92ab1ca17d0532816b3261008",
+    "project_notes\\kde_mapping.py": "e3cb37a61229dc6ac4d3abe7d2401ab3818a2542777fb611095b56300421ac7b",
+    "project_notes\\generate_kde_maps.py": "34fd1c17c6718b7a4c9f5e2806c637f1ec8027edb29c725a391b104b4b4606ca"
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0"
+  },
+  "superseded_artifacts_removed": []
+}

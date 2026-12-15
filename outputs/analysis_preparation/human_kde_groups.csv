@@ -1,0 +1,11 @@
+﻿group_id,doc_ids,grouping_status,status
+reddit_thread_1xd3197,H001,source_or_thread,planned_not_extracted
+reddit_thread_1xcxu0b,H002,source_or_thread,planned_not_extracted
+H003,H003,source_or_thread,planned_not_extracted
+H004,H004,source_or_thread,planned_not_extracted
+H005,H005,source_or_thread,planned_not_extracted
+H006,H006,source_or_thread,planned_not_extracted
+H007,H007,source_or_thread,planned_not_extracted
+H008,H008,source_or_thread,planned_not_extracted
+H009,H009,source_or_thread,planned_not_extracted
+tripadvisor_bogota_reviews,H010;H011;H012;H013;H014,provisional_source_pooling_confirm_review_grouping,planned_not_extracted

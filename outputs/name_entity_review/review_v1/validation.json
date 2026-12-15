@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-16T12:17:39.486526+01:00",
+  "reviewed_flagged_mentions": 978,
+  "resolved": 978,
+  "uncertain": 0,
+  "retained_mentions": 3989,
+  "retained_entities": 1080,
+  "pending_documents": 21,
+  "checks": [
+    "frozen source and implementation hashes",
+    "all flagged IDs receive a decision",
+    "raw occurrences partition into retained/excluded/uncertain without deletion",
+    "exact original source spans, hashes and experimental metadata preserved",
+    "alias identity consistency",
+    "per-document and registry frequency conservation",
+    "strict sets withhold only uncertain mentions; inclusive companion restores them",
+    "all 553 completed inputs and explicit 21 pending inputs retained",
+    "curatorial versus wayfinding context regressions",
+    "language versus adjective regressions",
+    "airport substring versus legend",
+    "historical city-name versus devotional-figure context",
+    "event organizer versus physical museum distinction",
+    "historical institutional predecessor not merged with successor",
+    "canonical workbooks and spatial inputs unchanged"
+  ],
+  "limits": "Rule-assisted review integrity checks do not provide an independent estimate of extraction precision or recall."
+}

@@ -1,0 +1,23 @@
+{
+  "completed_documents": 553,
+  "pending_documents": 21,
+  "raw_mentions": 4539,
+  "retained_mentions": 4319,
+  "excluded_mentions": 220,
+  "normalized_entities": 1221,
+  "flagged_mentions": 978,
+  "flagged_entities": 381,
+  "category_counts": {
+    "institution_organization": 1344,
+    "person": 243,
+    "cultural_group": 479,
+    "named_product_work": 108,
+    "food_drink": 935,
+    "cultural_event_practice": 481,
+    "transport_service": 729
+  },
+  "geographic_register_sha256": "6dec0ee314acaafeebf393806a4587ff56ed8c42640ea6a378fc079f04b09b65",
+  "review_script_sha256": "1e2fc2816366ed02e1854c184e30708066a88158993d5b7eb26d22f9ef021a11",
+  "status": "partially collected, conservative normalization and scoped cleaning complete for saved inputs; flagged contextual cases are provisional",
+  "user_decision": "Leave the remaining 21 LLM descriptions pending until university credits are available; do not mix in another extraction model."
+}

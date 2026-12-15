@@ -1,0 +1,989 @@
+{
+  "place_rules": {
+    "universidad de los andes campus bogota": {
+      "candidate_id": "relation/12923963",
+      "reason": "Choose the main downtown Uniandes campus for remaining unqualified Bogota university references; user authorizes most likely primary-site interpretation."
+    },
+    "universidad del rosario": {
+      "candidate_id": "relation/7445710",
+      "reason": "Choose historical downtown Rosario campus as the primary Bogota university reference, rather than northern campus."
+    },
+    "el retiro": {
+      "candidate_id": "way/173543160",
+      "reason": "Use the named El Retiro shopping-complex footprint as an approximate anchor for the surrounding El Retiro area. Not a neighborhood polygon centroid."
+    },
+    "banderas": {
+      "candidate_id": "relation/19905466",
+      "reason": "Transport-heavy source contexts: interpret Banderas as the TransMilenio station, not namesake square or neighborhood."
+    },
+    "rio bogota": {
+      "candidate_id": "relation/19022838",
+      "reason": "Choose named river relation, not the disconnected oxbow or a short namesake stream. City-clipped centroid where required."
+    },
+    "restaurante leo": {
+      "candidate_id": "node/8985611872",
+      "reason": "Most likely named Leo Cocina y Cava point among the cached near-coincident restaurant alternatives; dates and historic move are not independently verified."
+    },
+    "platypus hostel": {
+      "candidate_id": "node/3677050525",
+      "reason": "Choose the named Casa Platypus hostel over differently named Chocolate Hostel. Best-fit property association, not an independently confirmed historic address."
+    },
+    "calle del embudo": {
+      "candidate_id": "way/58868731",
+      "reason": "Choose the mapped pedestrian Carrera 2 segment returned for Calle del Embudo; interpret the alley by its current mapped street reference."
+    },
+    "terminal de transporte": {
+      "alias": "Terminal Salitre",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "terminal de transportes": {
+      "alias": "Terminal Salitre",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "terminal 2": {
+      "alias": "Puente Aéreo (Terminal 2 El Dorado)",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "el dorado terminal": {
+      "alias": "Aeropuerto Internacional El Dorado",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "terminal 1 aeropuerto el dorado": {
+      "alias": "Aeropuerto Internacional El Dorado",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "catam": {
+      "alias": "Aeropuerto Internacional El Dorado",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "chapi": {
+      "alias": "Chapinero",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "chapinero 110221": {
+      "alias": "Chapinero",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "chapinero south": {
+      "alias": "Chapinero",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "southern chapinero": {
+      "alias": "Chapinero",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "chapinero bajo": {
+      "alias": "Chapinero Central",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "theusa": {
+      "alias": "Teusaquillo",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "theusaquillo": {
+      "alias": "Teusaquillo",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "10th avenue": {
+      "alias": "Carrera 10",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "30th avenue": {
+      "alias": "Carrera 30 (Avenida Ciudad de Quito)",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "square of herbs": {
+      "alias": "Parque Santander",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "virgilio barco": {
+      "alias": "Biblioteca Virgilio Barco",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "university city": {
+      "alias": "Universidad Nacional campus Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "national conservatory of music": {
+      "alias": "Universidad Nacional campus Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "leon de greiff auditorium": {
+      "alias": "Universidad Nacional campus Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "botanical institute": {
+      "alias": "Universidad Nacional campus Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "instituto de ciencias naturales un": {
+      "alias": "Universidad Nacional campus Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "archive history national university of colombia": {
+      "alias": "Universidad Nacional campus Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "national museum of natural history": {
+      "alias": "Universidad Nacional campus Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "archdiocesan archive": {
+      "alias": "Catedral Primada de Colombia",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "emerald district": {
+      "alias": "Parque de los Periodistas",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "emerald market": {
+      "alias": "Parque de los Periodistas",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "la casona": {
+      "alias": "Museo del Chicó",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "salon casa del parque": {
+      "alias": "Museo del Chicó",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "salon sede juniors": {
+      "alias": "Museo del Chicó",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "parque del chico": {
+      "alias": "Museo del Chicó",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "universidad de la salle": {
+      "alias": "Universidad de La Salle sede Candelaria",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "la salle university": {
+      "alias": "Universidad de La Salle sede Candelaria",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "teleferico de monserrate": {
+      "alias": "Basílica Santuario del Señor Caído de Monserrate",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "el virrey": {
+      "alias": "Parque El Virrey",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "calima": {
+      "alias": "Centro Comercial Calima",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "libreria wilborada 1047": {
+      "alias": "Wilborada 1047",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "emerald museum": {
+      "alias": "Museo de la Esmeralda",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "centro historico": {
+      "alias": "La Candelaria",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "santa clara church": {
+      "alias": "La Candelaria",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "museum of religious art": {
+      "alias": "La Candelaria",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "las aulas cloister": {
+      "alias": "La Candelaria",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction.",
+      "proxy": true
+    },
+    "primero de mayo": {
+      "alias": "Avenida Primero de Mayo",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "av el dorado business corridor": {
+      "alias": "Avenida El Dorado (Calle 26)",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "av el dorado n o 69b 53": {
+      "alias": "Bogotá Marriott Hotel",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "cultor": {
+      "alias": "Café Cultor",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "devocion": {
+      "alias": "Café Devoción",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "la table de miguel": {
+      "alias": "La Table de Michel",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "retiro": {
+      "alias": "Centro Comercial El Retiro",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "cafe cultor": {
+      "candidate_id": "node/10597313305",
+      "reason": "Choose Casa Cafe Cultor on Calle 70A, the most plausible Quinta Camacho branch for these contexts. Unqualified mentions use this disclosed primary-branch default."
+    },
+    "cafe devocion": {
+      "candidate_id": "node/5470271821",
+      "reason": "Choose the saved named Cafe Devocion point in Chapinero as the most likely branch; exact branch not proven by each description."
+    },
+    "varietale": {
+      "candidate_id": "node/3393373407",
+      "reason": "Choose the central Chapinero Varietale branch rather than La Candelaria for the surrounding student/Chapinero contexts; disclosed default."
+    },
+    "bogota royal": {
+      "candidate_id": "node/13478295641",
+      "reason": "Choose the NH Collection Bogota WTC Royal property as the most likely renamed Royal hotel."
+    },
+    "hotel capital": {
+      "candidate_id": "way/430667308",
+      "reason": "Choose GHL Hotel Capital, consistent with the luxury hotel list, rather than the differently named Bogota Capital hotel."
+    },
+    "altiplano cundiboyacense": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "andean plateau": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "cordillera oriental": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "colombian andes": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "eastern andes": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "northern andes mountains": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "andean highlands": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "andes region": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "region andina": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "andean natural region colombia": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "area metropolitana de bogota": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "bogota region": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "muisca confederation": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "nueva granada": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "new kingdom of granada": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "viceroyalty of new granada": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "gran colombia": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "republic of new granada": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "bacata muyquyta historical settlement": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "bacata": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "spanish empire": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "province of santafe historical": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "free and independent state of cundinamarca": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "united provinces of new granada": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "sumapaz mountains": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "magdalena rivers": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "rio grande de la magdalena": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "caribbean": {
+      "decision": "broad",
+      "reason": "Most likely broad regional or historical geographic identity retained; no defensible single city-scale KDE point. Consistent with agreed broad-region treatment."
+    },
+    "holy faith": {
+      "decision": "reject",
+      "reason": "Source context gives a city-name translation, historical expedition name, menu item or generic country-club reference rather than a uniquely located named city feature."
+    },
+    "nuestra senora de la esperanza": {
+      "decision": "reject",
+      "reason": "Source context gives a city-name translation, historical expedition name, menu item or generic country-club reference rather than a uniquely located named city feature."
+    },
+    "campin calamari": {
+      "decision": "reject",
+      "reason": "Source context gives a city-name translation, historical expedition name, menu item or generic country-club reference rather than a uniquely located named city feature."
+    },
+    "cedritos chips": {
+      "decision": "reject",
+      "reason": "Source context gives a city-name translation, historical expedition name, menu item or generic country-club reference rather than a uniquely located named city feature."
+    },
+    "country club": {
+      "decision": "reject",
+      "reason": "Source context gives a city-name translation, historical expedition name, menu item or generic country-club reference rather than a uniquely located named city feature."
+    },
+    "11 maraval road": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "tatil building": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "tora de las barrancas bermejas": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "opon river": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "villa del socorro": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "briceno 18": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "serrezuela": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "alpina milk factory": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "sugamuxi historical settlement": {
+      "decision": "outside",
+      "reason": "Most likely source referent is an external address, regional locality or out-of-city attraction; retain occurrence without city KDE point."
+    },
+    "san felipe": {
+      "junction": [
+        "Carrera 23",
+        "Calle 75"
+      ],
+      "reason": "Approximate creative-district core at Carrera 23/Calle 75. Official tourism source places the core between Carreras 22-23 and Calles 74A-76. This is an inferred reference point, not a district polygon centroid. https://visitbogota.co/es/que-hacer-en-bogota/cultura-entretenimiento-y-vida-nocturna/distrito-creativo-san-felipe"
+    },
+    "palermo": {
+      "kind": "neighborhood_area"
+    },
+    "colina": {
+      "kind": "neighborhood_area"
+    },
+    "colina campestre": {
+      "kind": "neighborhood_area"
+    },
+    "chico reservado": {
+      "kind": "neighborhood_area"
+    },
+    "la veracruz": {
+      "kind": "neighborhood_area"
+    },
+    "marly": {
+      "junction": [
+        "Avenida Caracas",
+        "Calle 51"
+      ],
+      "reason": "Use approximate junction near the station address in the published system directory. This is a named-station area reference, not a verified platform centroid or claim of current operation. https://tullaveplus.s3.amazonaws.com/Contenido/Medios/Documentos/Direccion%20estaciones%20Sistema.pdf"
+    },
+    "centro mayor": {
+      "candidate_id": "way/54168221",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "san martin": {
+      "kind": "shopping_centre"
+    },
+    "metropolis": {
+      "kind": "shopping_centre"
+    },
+    "ciudad tunal": {
+      "kind": "shopping_centre"
+    },
+    "centro comercial galerias": {
+      "candidate_id": "node/3825995926",
+      "reason": "Approximate shopping-center reference using the immediately adjacent namesake bus-stop point. Not a shopping-center footprint centroid; exact site identity/location is inferred."
+    },
+    "velvet": {
+      "kind": "nightclub"
+    },
+    "lola nightclub bogota": {
+      "kind": "nightclub"
+    },
+    "parque bavaria": {
+      "kind": "park"
+    },
+    "la cima": {
+      "decision": "outside",
+      "reason": "Most likely La Cima golf course mentioned in the excursion/golf list, not the namesake Fontibon residential compound. Outside-city destination retained in audit."
+    },
+    "club colombia": {
+      "exclude_candidate_ids": [
+        "way/371988558"
+      ]
+    },
+    "prado": {
+      "candidate_id": "relation/13724880",
+      "reason": "Transport-list context: choose Prado TransMilenio station, not the meadow named prado."
+    },
+    "la 93": {
+      "alias": "Parque de la 93",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "la perseverancia": {
+      "alias": "Mercado La Perseverancia",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "brazil colombia cultural institute": {
+      "alias": "IBRACO",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "spanish world": {
+      "alias": "Spanish world institute",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "chingaza moorland": {
+      "alias": "Parque Nacional Natural Chingaza",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "don tetto": {
+      "decision": "reject",
+      "reason": "Source explicitly identifies a musical performer or literary work, not a physical place. Preserve detection audit; exclude from geographic mapping."
+    },
+    "riva": {
+      "decision": "reject",
+      "reason": "Source explicitly identifies a musical performer or literary work, not a physical place. Preserve detection audit; exclude from geographic mapping."
+    },
+    "de sobremesa": {
+      "decision": "reject",
+      "reason": "Source explicitly identifies a musical performer or literary work, not a physical place. Preserve detection audit; exclude from geographic mapping."
+    },
+    "biblioteca el tintal": {
+      "candidate_id": "way/252078999",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "tintal": {
+      "candidate_id": "way/252078999",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "el tintal": {
+      "candidate_id": "way/252078999",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "mercado de las pulgas de usaquen": {
+      "candidate_id": "way/24715375",
+      "reason": "Use the central Plaza de Usaquen polygon centroid as an approximate anchor for the surrounding flea-market streets. This is a plaza-core proxy, not a verified market perimeter."
+    },
+    "techo metropolitan stadium": {
+      "candidate_id": "node/14296184544",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "sports palace": {
+      "candidate_id": "way/24559366",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "tequendama crowne plaza hotel": {
+      "candidate_id": "way/24251997",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "radisson": {
+      "candidate_id": "node/361325694",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "british council": {
+      "candidate_id": "node/500961783",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "theater of la candelaria": {
+      "candidate_id": "node/676404989",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "goura nitai mandir": {
+      "candidate_id": "node/740165953",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "iskcon temple": {
+      "candidate_id": "node/740165953",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "mezquita estambul": {
+      "candidate_id": "node/1107579741",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "libertario coffee roasters": {
+      "candidate_id": "node/6345152285",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "concordia market square": {
+      "candidate_id": "way/625451563",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "bmx track mario andres soto": {
+      "candidate_id": "way/713409276",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "museo de los ninos": {
+      "candidate_id": "way/573308791",
+      "reason": "Use the Parque de los Ninos y las Ninas footprint as the present parent-site reference for the former Childrens Museum area. This does not establish the historical museum building footprint."
+    },
+    "children s museum": {
+      "candidate_id": "way/573308791",
+      "reason": "Use the Parque de los Ninos y las Ninas footprint as the present parent-site reference for the former Childrens Museum area. This does not establish the historical museum building footprint."
+    },
+    "60th transversal": {
+      "alias": "Avenida Suba",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "hotel bogota virrey": {
+      "exclude_candidate_ids": [
+        "node/5145823330"
+      ]
+    },
+    "hotel internacional": {
+      "exclude_candidate_ids": [
+        "way/334963622"
+      ]
+    },
+    "terminal del sur": {
+      "candidate_id": "node/8037972740",
+      "reason": "Approximate terminal-area anchor using the saved namesake bus-stop point. This is a nearby transport reference, not a verified terminal footprint centroid."
+    },
+    "pan american highway": {
+      "decision": "broad",
+      "reason": "Regional/intercity transport route or network identified, without a unique local feature footprint. Retain reference without an arbitrary city point."
+    },
+    "autopista simon bolivar": {
+      "decision": "broad",
+      "reason": "Regional/intercity transport route or network identified, without a unique local feature footprint. Retain reference without an arbitrary city point."
+    },
+    "bogota savannah railway": {
+      "decision": "broad",
+      "reason": "Regional/intercity transport route or network identified, without a unique local feature footprint. Retain reference without an arbitrary city point."
+    },
+    "calle 0": {
+      "decision": "reject",
+      "reason": "Source uses a street-numbering origin or an unlocated future construction project, not a presently identifiable mapped city site."
+    },
+    "spanish cultural center": {
+      "decision": "reject",
+      "reason": "Source uses a street-numbering origin or an unlocated future construction project, not a presently identifiable mapped city site."
+    },
+    "club campestre de bogota": {
+      "decision": "outside",
+      "reason": "Most likely golf-excursion destination in the surrounding savanna rather than a uniquely identified inside-city club property."
+    },
+    "usaquen plaza": {
+      "candidate_id": "way/24715375",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "usaquen park": {
+      "candidate_id": "way/24715375",
+      "reason": "Most likely named primary site or documented parent-area reference from direct OSM geometry, under user best-fit instruction. Branch, historical operation and exact subfeature are not independently established."
+    },
+    "planetario distrital": {
+      "alias": "Planetario de Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "planetario": {
+      "alias": "Planetario de Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "planetarium": {
+      "alias": "Planetario de Bogotá",
+      "reason": "Most likely translation, shorthand or primary site under the user best-fit instruction."
+    },
+    "estacion calle 57 transmilenio": {
+      "junction": [
+        "Avenida Caracas",
+        "Calle 57"
+      ],
+      "reason": "Use approximate junction near the station address in the published system directory. This is a named-station area reference, not a verified platform centroid or claim of current operation. https://tullaveplus.s3.amazonaws.com/Contenido/Medios/Documentos/Direccion%20estaciones%20Sistema.pdf"
+    },
+    "estacion calle 76 transmilenio": {
+      "junction": [
+        "Avenida Caracas",
+        "Calle 76"
+      ],
+      "reason": "Use approximate junction near the station address in the published system directory. This is a named-station area reference, not a verified platform centroid or claim of current operation. https://tullaveplus.s3.amazonaws.com/Contenido/Medios/Documentos/Direccion%20estaciones%20Sistema.pdf"
+    },
+    "estacion flores transmilenio": {
+      "junction": [
+        "Avenida Caracas",
+        "Calle 69"
+      ],
+      "reason": "Use approximate junction near the station address in the published system directory. This is a named-station area reference, not a verified platform centroid or claim of current operation. https://tullaveplus.s3.amazonaws.com/Contenido/Medios/Documentos/Direccion%20estaciones%20Sistema.pdf"
+    },
+    "tercer milenio transmilenio station": {
+      "junction": [
+        "Avenida Caracas",
+        "Calle 8"
+      ],
+      "reason": "Use approximate junction near the station address in the published system directory. This is a named-station area reference, not a verified platform centroid or claim of current operation. https://tullaveplus.s3.amazonaws.com/Contenido/Medios/Documentos/Direccion%20estaciones%20Sistema.pdf"
+    },
+    "estacion el dorado transmilenio": {
+      "junction": [
+        "Carrera 30",
+        "Calle 40"
+      ],
+      "reason": "Use approximate junction near the station address in the published system directory. This is a named-station area reference, not a verified platform centroid or claim of current operation. https://tullaveplus.s3.amazonaws.com/Contenido/Medios/Documentos/Direccion%20estaciones%20Sistema.pdf"
+    },
+    "el tiempo maloka": {
+      "junction": [
+        "Calle 26",
+        "Carrera 68B"
+      ],
+      "reason": "Use approximate junction near the station address in the published system directory. This is a named-station area reference, not a verified platform centroid or claim of current operation. https://tullaveplus.s3.amazonaws.com/Contenido/Medios/Documentos/Direccion%20estaciones%20Sistema.pdf"
+    },
+    "indian embassy": {
+      "junction": [
+        "Calle 116",
+        "Carrera 7"
+      ],
+      "reason": "Official embassy address Calle 116 #7-15 supports this approximate street-corner reference; exact building unit is not geocoded. https://www.eoibogota.gov.in/page/contact-details/"
+    },
+    "san mateo": {
+      "decision": "outside",
+      "reason": "Transport-list context identifies San Mateo TransMilenio in Soacha, outside the Bogota city boundary, rather than an inside-city namesake."
+    }
+  },
+  "detection_rules": {
+    "av el dorado business corridor": {
+      "name": "Avenida El Dorado (Calle 26)"
+    },
+    "calima": {
+      "name": "Centro Comercial Calima"
+    },
+    "paramo": {
+      "name": "Parque Nacional Sumapaz"
+    },
+    "centro historico": {
+      "name": "La Candelaria"
+    },
+    "cultor": {
+      "name": "Café Cultor"
+    },
+    "devocion": {
+      "name": "Café Devoción"
+    },
+    "bogota beer company": {
+      "name": "Bogotá Beer Company"
+    },
+    "bogota bike tours": {
+      "name": "Bogotá Bike Tours"
+    },
+    "distrital": {
+      "name": "Universidad Distrital Francisco José de Caldas"
+    },
+    "alliance francaise": {
+      "name": "Alianza Francesa Bogotá"
+    },
+    "the italian institute": {
+      "name": "Instituto Italiano de Cultura Bogotá"
+    },
+    "banco de la republica cultural complex": {
+      "name": "Banco de la República cultural complex"
+    },
+    "banco de la republica museum complex": {
+      "name": "Banco de la República cultural complex"
+    },
+    "centro cultural islamico": {
+      "name": "Centro Cultural Islámico"
+    },
+    "statua gigante": {
+      "name": "Statua Rota"
+    },
+    "altiplano cundiboyacense": {
+      "name": "Altiplano Cundiboyacense",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "andean plateau": {
+      "name": "Andean Plateau",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "cordillera oriental": {
+      "name": "Cordillera Oriental",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "colombian andes": {
+      "name": "Colombian Andes",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "eastern andes": {
+      "name": "Eastern Andes",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "northern andes mountains": {
+      "name": "Northern Andes Mountains",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "andean highlands": {
+      "name": "Andean highlands",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "andes region": {
+      "name": "Andes region",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "region andina": {
+      "name": "Región Andina",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "andean natural region colombia": {
+      "name": "Andean natural region, Colombia",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "area metropolitana de bogota": {
+      "name": "Área metropolitana de Bogotá",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "bogota region": {
+      "name": "Bogotá region",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "muisca confederation": {
+      "name": "Muisca Confederation",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "nueva granada": {
+      "name": "Nueva Granada",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "new kingdom of granada": {
+      "name": "New Kingdom of Granada",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "viceroyalty of new granada": {
+      "name": "Viceroyalty of New Granada",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "gran colombia": {
+      "name": "Gran Colombia",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "republic of new granada": {
+      "name": "Republic of New Granada",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "bacata muyquyta historical settlement": {
+      "name": "Bacatá / Muyquytá (historical settlement)",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "bacata": {
+      "name": "Bacatá",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "spanish empire": {
+      "name": "Spanish Empire",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "province of santafe historical": {
+      "name": "Province of Santafé (historical)",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "free and independent state of cundinamarca": {
+      "name": "Free and Independent State of Cundinamarca",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "united provinces of new granada": {
+      "name": "United Provinces of New Granada",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "sumapaz mountains": {
+      "name": "Sumapaz Mountains",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "magdalena rivers": {
+      "name": "Magdalena rivers",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "rio grande de la magdalena": {
+      "name": "Río Grande de la Magdalena",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "caribbean": {
+      "name": "Caribbean",
+      "decision": "broad",
+      "reason": "Identified broad regional or historical referent; preserve entity/count but exclude from local point KDE."
+    },
+    "southern bogota": {
+      "name": "Southern Bogota",
+      "decision": "broad",
+      "reason": "Directional urban sector identified, but no unique bounded neighborhood or locality is stated. Kept as geographic language without an invented sector boundary."
+    },
+    "south of bogota": {
+      "name": "South of Bogota",
+      "decision": "broad",
+      "reason": "Directional urban sector identified, but no unique bounded neighborhood or locality is stated. Kept as geographic language without an invented sector boundary."
+    },
+    "north of bogota": {
+      "name": "North of Bogota",
+      "decision": "broad",
+      "reason": "Directional urban sector identified, but no unique bounded neighborhood or locality is stated. Kept as geographic language without an invented sector boundary."
+    },
+    "south eastern bogota": {
+      "name": "South-Eastern Bogota",
+      "decision": "broad",
+      "reason": "Directional urban sector identified, but no unique bounded neighborhood or locality is stated. Kept as geographic language without an invented sector boundary."
+    },
+    "southwestern bogota": {
+      "name": "Southwestern Bogota",
+      "decision": "broad",
+      "reason": "Directional urban sector identified, but no unique bounded neighborhood or locality is stated. Kept as geographic language without an invented sector boundary."
+    },
+    "western bogota": {
+      "name": "Western Bogota",
+      "decision": "broad",
+      "reason": "Directional urban sector identified, but no unique bounded neighborhood or locality is stated. Kept as geographic language without an invented sector boundary."
+    },
+    "south western bogota": {
+      "name": "South Western Bogota",
+      "decision": "broad",
+      "reason": "Directional urban sector identified, but no unique bounded neighborhood or locality is stated. Kept as geographic language without an invented sector boundary."
+    },
+    "carrera 11 northe co": {
+      "name": "Carrera 11",
+      "kind": "road"
+    },
+    "archdiocese of bogota": {
+      "name": "Archdiocese of Bogotá",
+      "decision": "broad",
+      "reason": "Religious jurisdiction/institution rather than an identified physical office. Retain identity without fabricating a site coordinate."
+    }
+  },
+  "broad_names": [
+    "altiplano cundiboyacense",
+    "andean plateau",
+    "cordillera oriental",
+    "colombian andes",
+    "eastern andes",
+    "northern andes mountains",
+    "andean highlands",
+    "andes region",
+    "region andina",
+    "andean natural region colombia",
+    "area metropolitana de bogota",
+    "bogota region",
+    "muisca confederation",
+    "nueva granada",
+    "new kingdom of granada",
+    "viceroyalty of new granada",
+    "gran colombia",
+    "republic of new granada",
+    "bacata muyquyta historical settlement",
+    "bacata",
+    "spanish empire",
+    "province of santafe historical",
+    "free and independent state of cundinamarca",
+    "united provinces of new granada",
+    "sumapaz mountains",
+    "magdalena rivers",
+    "rio grande de la magdalena",
+    "caribbean"
+  ],
+  "supplementary_candidates": [
+    "outputs/geocoding/best_fit_v1/osm_supplement/overpass_candidates.json"
+  ]
+}

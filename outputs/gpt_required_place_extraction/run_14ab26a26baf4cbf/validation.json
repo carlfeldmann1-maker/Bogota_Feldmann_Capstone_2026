@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-10T11:55:31.231157+01:00",
+  "documents": 574,
+  "completed_documents": 574,
+  "candidate_mentions": 14999,
+  "unique_responses": 565,
+  "new_requests": 559,
+  "reused_pilot_responses": 6,
+  "llm_groups": 112,
+  "human_groups": 10,
+  "checks": [
+    "mandatory-only document scope and hashes",
+    "full-window coverage",
+    "all exact occurrence offsets",
+    "non-overlapping reconciled spans",
+    "document count conservation",
+    "group count conservation and metadata",
+    "all 112 five-repetition LLM groups",
+    "empty groups retained",
+    "response prompt and payload provenance",
+    "six existing pilot requests reused",
+    "fully cached resume sends zero API calls",
+    "old reviewed spatial inputs unchanged"
+  ]
+}

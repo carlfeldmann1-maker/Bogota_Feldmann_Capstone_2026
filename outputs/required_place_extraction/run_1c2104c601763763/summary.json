@@ -1,0 +1,30 @@
+{
+  "updated_at": "2026-11-08T14:54:45.538269+01:00",
+  "fingerprint": "1c2104c6017637639b5bac2032e833324189ff7a1299b274029595be9f5fb64a",
+  "status": "complete",
+  "documents_completed": 574,
+  "documents_expected": 574,
+  "llm_completed": 560,
+  "human_completed": 14,
+  "window_count": 3422,
+  "mention_count": 21182,
+  "target_city_country_mentions": 3289,
+  "name_register_rows": 2742,
+  "non_target_name_rows": 2736,
+  "context_split_flagged_names": 4,
+  "required_llm_groups_complete": 112,
+  "provisional_human_groups": 10,
+  "api_requests_made": 0,
+  "geocoding_performed": false,
+  "normalization_approval": "Assistant-assisted review applied; explicit unresolved cases remain. See normalization summary and audit.",
+  "pilot_reference_sha256": "d6e3e5d4214c58eb11ab9928e0bbd264ac5c1695217e75a1ca1423ac7cc58705",
+  "pilot_reference_crosswalk": {
+    "selected_city_country_reference": 39,
+    "exact_model_span": 68,
+    "model_span_with_article_boundary_difference": 23,
+    "missing_model_candidate_review_reference": 12,
+    "non_geographic_reference_separate_workflow": 53,
+    "uncertain_reference_requires_review": 4
+  },
+  "normalization_review_path": "outputs/place_normalization/review_v1"
+}

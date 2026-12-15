@@ -1,0 +1,23 @@
+{
+  "valid_saved_new_requests": {
+    "entities": 931,
+    "places": 910
+  },
+  "collective_requests_saved": 136,
+  "grounded_candidate_occurrences": {
+    "places": 22668,
+    "entities": 10293
+  },
+  "completed_extension_descriptions": {
+    "places": 880,
+    "entities": 901
+  },
+  "remaining_llm_named_entity_descriptions": 0,
+  "remaining_named_entity_requests": 0,
+  "exact_span_checks": 32961,
+  "full_coverage_per_type": {
+    "llm": 1440,
+    "human": 14
+  },
+  "confirmed_workbook_alignment_llm_descriptions": 1440
+}

@@ -1,0 +1,363 @@
+﻿doc_id,original_start,original_end,original_expression,plain_expression,existing_name_mentions,name_extraction_complete
+L_7487503b82a1148983a2,2319,2328,$Jumu'ah$,Jumu'ah,NEM_1c47e993db4570478867,True
+L_f87f36629131464fefa0,577,586,"$2{,}640$","2,640",,True
+L_9a80e2cafc6d18a67419,1064,1073,$Jumu’ah$,Jumu’ah,NEM_95973904cb81e31d7d12,True
+L_05e12990088106ca535e,515,545,$h \approx 2640\text{ meters}$,h ≈ 2640 meters,,True
+L_05e12990088106ca535e,600,618,$14^\circ\text{C}$,14°C,,True
+L_d6615d3ab2ade70df183,484,502,$14^\circ\text{C}$,14°C,,True
+L_d6615d3ab2ade70df183,504,522,$57^\circ\text{F}$,57°F,,True
+L_bad52f154efc4d92c206,26,47,"$2,640\text{ meters}$","2,640 meters",,True
+L_bad52f154efc4d92c206,49,68,"$8,660\text{ feet}$","8,660 feet",,True
+L_bad52f154efc4d92c206,220,238,$14^\circ\text{C}$,14°C,,True
+L_bad52f154efc4d92c206,240,258,$57^\circ\text{F}$,57°F,,True
+L_bad52f154efc4d92c206,1018,1036,$300\text{-meter}$,300-meter,,True
+L_bad52f154efc4d92c206,2323,2336,$5\text{ km}$,5 km,,True
+L_bad52f154efc4d92c206,2365,2383,$45\text{-minute}$,45-minute,,True
+L_bad52f154efc4d92c206,3605,3621,$7:00\text{ AM}$,7:00 AM,,True
+L_bad52f154efc4d92c206,3625,3641,$2:00\text{ PM}$,2:00 PM,,True
+L_bad52f154efc4d92c206,3666,3689,$120\text{ kilometers}$,120 kilometers,,True
+L_6fd85c6f9a01ecaaaf08,141,172,"$h \approx 2,640\text{ meters}$","h ≈ 2,640 meters",,True
+L_6fd85c6f9a01ecaaaf08,602,630,$T \approx 14^\circ\text{C}$,T ≈ 14°C,,True
+L_6fd85c6f9a01ecaaaf08,3250,3273,$120\text{ kilometers}$,120 kilometers,,True
+L_c1712a6c67ff3d6d6d66,381,399,$14^\circ\text{C}$,14°C,,True
+L_c1712a6c67ff3d6d6d66,479,495,$6\text{:30 AM}$,6:30 AM,,True
+L_c1712a6c67ff3d6d6d66,1745,1761,$7\text{:00 AM}$,7:00 AM,,True
+L_c1712a6c67ff3d6d6d66,1765,1781,$2\text{:00 PM}$,2:00 PM,,True
+L_c1712a6c67ff3d6d6d66,2654,2682,$A \approx 1.13\text{ km}^2$,A ≈ 1.13 km²,,True
+L_c1712a6c67ff3d6d6d66,3486,3516,$h \approx 2640\text{ meters}$,h ≈ 2640 meters,,True
+L_47867f7ba554d8616480,465,486,"$2,640\text{ meters}$","2,640 meters",,True
+L_47867f7ba554d8616480,551,569,$14^\circ\text{C}$,14°C,,True
+L_47867f7ba554d8616480,682,685,$8$,8,,True
+L_47867f7ba554d8616480,708,712,$11$,11,,True
+L_47867f7ba554d8616480,952,970,$d = 10\text{ km}$,d = 10 km,,True
+L_47867f7ba554d8616480,995,1018,$t = 45\text{ minutes}$,t = 45 minutes,,True
+L_47867f7ba554d8616480,1971,1986,$120\text{ km}$,120 km,,True
+L_47867f7ba554d8616480,2613,2634,"$3,152\text{ meters}$","3,152 meters",,True
+L_a1eeeeacc64702d132d8,253,257,$10$,10,,True
+L_a1eeeeacc64702d132d8,288,291,$6$,6,,True
+L_a1eeeeacc64702d132d8,539,560,"$2,640\text{ meters}$","2,640 meters",,True
+L_a1eeeeacc64702d132d8,624,642,$14^\circ\text{C}$,14°C,,True
+L_a1eeeeacc64702d132d8,975,991,$6:15\text{ AM}$,6:15 AM,,True
+L_a1eeeeacc64702d132d8,1855,1878,$120\text{ kilometers}$,120 kilometers,,True
+L_a1eeeeacc64702d132d8,3132,3153,"$3,152\text{ meters}$","3,152 meters",,True
+L_a1eeeeacc64702d132d8,3182,3200,$8\text{ million}$,8 million,,True
+L_c38b982aa32059ef1af9,273,277,$10$,10,,True
+L_c38b982aa32059ef1af9,290,293,$7$,7,,True
+L_c38b982aa32059ef1af9,425,443,$14^\circ\text{C}$,14°C,,True
+L_c38b982aa32059ef1af9,2314,2320,$7:00$,7:00,,True
+L_c38b982aa32059ef1af9,2327,2333,$2:00$,2:00,,True
+L_c38b982aa32059ef1af9,2359,2374,$120\text{ km}$,120 km,,True
+L_c38b982aa32059ef1af9,3043,3059,"$3,152\text{ m}$","3,152 m",,True
+L_23af249e6c2950b1043b,138,154,$110\text{ m}^2$,110 m²,,True
+L_23af249e6c2950b1043b,664,681,$9^\circ\text{C}$,9°C,,True
+L_23af249e6c2950b1043b,982,985,$4$,4,,True
+L_23af249e6c2950b1043b,1912,1915,$x$,x,,True
+L_23af249e6c2950b1043b,1936,1949,$3x + 5 = 20$,3x + 5 = 20,,True
+L_23af249e6c2950b1043b,2031,2048,$8^\circ\text{C}$,8°C,,True
+L_23af249e6c2950b1043b,2344,2359,$120\text{ km}$,120 km,,True
+L_23af249e6c2950b1043b,2543,2557,$12\text{ km}$,12 km,,True
+L_23af249e6c2950b1043b,3620,3636,"$2,640\text{ m}$","2,640 m",,True
+L_23af249e6c2950b1043b,3728,3756,$T \approx 28^\circ\text{C}$,T ≈ 28°C,,True
+L_1e76c505c9882152d2f8,357,364,"$2,640$","2,640",,True
+L_1e76c505c9882152d2f8,663,680,$8^\circ\text{C}$,8°C,,True
+L_1e76c505c9882152d2f8,707,725,$19^\circ\text{C}$,19°C,,True
+L_1e76c505c9882152d2f8,1530,1540,"$\$15,000$","$15,000",,True
+L_1e76c505c9882152d2f8,1544,1554,"$\$20,000$","$20,000",,True
+L_1e76c505c9882152d2f8,1580,1585,$\$4$,$4,,True
+L_1e76c505c9882152d2f8,1589,1594,$\$5$,$5,,True
+L_1e76c505c9882152d2f8,2980,2985,$120$,120,,True
+L_0633fe50cd986d1515b9,311,318,"$2,600$","2,600",,True
+L_de4c11dcb5d57338bf83,3295,3316,"$2,600\text{ meters}$","2,600 meters",,True
+L_75eb73e9fda90eee0f30,850,875,"$S \le 80,000\text{ COP}$","S ≤ 80,000 COP",,True
+L_75eb73e9fda90eee0f30,926,945,"$15,000\text{ COP}$","15,000 COP",,True
+L_75eb73e9fda90eee0f30,3030,3045,$120\text{ km}$,120 km,,True
+L_ee9eb2792f2529fc93f9,122,143,"$2,640\text{ meters}$","2,640 meters",,True
+L_ee9eb2792f2529fc93f9,524,540,$7:00\text{ AM}$,7:00 AM,,True
+L_ee9eb2792f2529fc93f9,563,607,$9^\circ\text{C} \le T \le 12^\circ\text{C}$,9°C ≤ T ≤ 12°C,,True
+L_ee9eb2792f2529fc93f9,1059,1062,$x$,x,,True
+L_ee9eb2792f2529fc93f9,1080,1083,$y$,y,,True
+L_ee9eb2792f2529fc93f9,3233,3248,$120\text{ km}$,120 km,,True
+L_ee9eb2792f2529fc93f9,3294,3310,$7:00\text{ AM}$,7:00 AM,,True
+L_ee9eb2792f2529fc93f9,3314,3330,$2:00\text{ PM}$,2:00 PM,,True
+L_ee9eb2792f2529fc93f9,3634,3641,"$1,605$","1,605",,True
+L_ee9eb2792f2529fc93f9,3708,3729,"$3,152\text{ meters}$","3,152 meters",,True
+L_ee9eb2792f2529fc93f9,3885,3900,$8 \times 10^6$,8 × 10⁶,,True
+L_cbcbcc0aab93e19861b2,412,430,$12^\circ\text{C}$,12°C,,True
+L_cbcbcc0aab93e19861b2,435,453,$18^\circ\text{C}$,18°C,,True
+L_cbcbcc0aab93e19861b2,2420,2443,"$3{,}152\text{ meters}$","3,152 meters",,True
+L_cbcbcc0aab93e19861b2,2821,2844,$120\text{ kilometers}$,120 kilometers,,True
+L_b0dfb02106db4c5e85ca,35,56,"$2,640\text{ meters}$","2,640 meters",,True
+L_b0dfb02106db4c5e85ca,527,544,$8^\circ\text{C}$,8°C,,True
+L_b0dfb02106db4c5e85ca,549,567,$19^\circ\text{C}$,19°C,,True
+L_b0dfb02106db4c5e85ca,1543,1562,"$15,000\text{ COP}$","15,000 COP",,True
+L_b0dfb02106db4c5e85ca,1578,1597,$\$3.75\text{ USD}$,$3.75 USD,,True
+L_b0dfb02106db4c5e85ca,2983,3006,$120\text{ kilometers}$,120 kilometers,,True
+L_b0dfb02106db4c5e85ca,3597,3604,"$1,500$","1,500",,True
+L_b0dfb02106db4c5e85ca,3648,3669,"$3,152\text{ meters}$","3,152 meters",,True
+L_72dbf9fb082c800a2fa9,237,263,$h \approx 2640 \text{ m}$,h ≈ 2640  m,,True
+L_72dbf9fb082c800a2fa9,835,853,$14^\circ\text{C}$,14°C,,True
+L_72dbf9fb082c800a2fa9,2045,2061,$120 \text{ km}$,120  km,,True
+L_72dbf9fb082c800a2fa9,2396,2412,$3152 \text{ m}$,3152  m,,True
+L_4f010f4ee782a5deb8b5,128,154,"$h \approx 2,640\text{ m}$","h ≈ 2,640 m",,True
+L_4f010f4ee782a5deb8b5,323,351,$T \approx 14^\circ\text{C}$,T ≈ 14°C,,True
+L_4f010f4ee782a5deb8b5,2393,2408,$120\text{ km}$,120 km,,True
+L_ab8bda7d817b2024a104,100,116,$h \approx 2640$,h ≈ 2640,,True
+L_ab8bda7d817b2024a104,2424,2439,$120\text{ km}$,120 km,,True
+L_ab8bda7d817b2024a104,3033,3061,$P(\text{rain}) \approx 0.5$,P(rain) ≈ 0.5,,True
+L_5e9197ef5235aca177fe,161,179,$14^\circ\text{C}$,14°C,,True
+L_5e9197ef5235aca177fe,325,345,$2640\text{ meters}$,2640 meters,,True
+L_5e9197ef5235aca177fe,459,475,$5:30\text{ AM}$,5:30 AM,,True
+L_5e9197ef5235aca177fe,1842,1858,$7:00\text{ AM}$,7:00 AM,,True
+L_5e9197ef5235aca177fe,1865,1881,$2:00\text{ PM}$,2:00 PM,,True
+L_5e9197ef5235aca177fe,2650,2668,$8\text{ million}$,8 million,,True
+L_aeacfff1d3d40acc0bc4,29,33,$10$,10,,True
+L_aeacfff1d3d40acc0bc4,343,349,$5:45$,5:45,,True
+L_aeacfff1d3d40acc0bc4,445,463,$14^\circ\text{C}$,14°C,,True
+L_aeacfff1d3d40acc0bc4,1424,1427,$7$,7,,True
+L_aeacfff1d3d40acc0bc4,1480,1486,$7:00$,7:00,,True
+L_aeacfff1d3d40acc0bc4,1493,1499,$2:00$,2:00,,True
+L_aeacfff1d3d40acc0bc4,2271,2278,"$3,100$","3,100",,True
+L_39e606ffff9d922ebd7e,389,407,$14^\circ\text{C}$,14°C,,True
+L_39e606ffff9d922ebd7e,1494,1514,$2640\text{ meters}$,2640 meters,,True
+L_39e606ffff9d922ebd7e,1560,1580,$2640\text{ meters}$,2640 meters,,True
+L_ff102f61b611da37cc35,209,233,$h = 2640\text{ meters}$,h = 2640 meters,,True
+L_4e16c509d515c7acb3d3,144,165,"$2,600\text{ meters}$","2,600 meters",,True
+L_9f024d1601f21ba97435,10,25,$2600\text{ m}$,2600 m,,True
+L_9f024d1601f21ba97435,128,132,$24$,24,,True
+L_9f024d1601f21ba97435,350,368,$12^\circ\text{C}$,12°C,,True
+L_9f024d1601f21ba97435,370,414,$8^\circ\text{C} \le T \le 16^\circ\text{C}$,8°C ≤ T ≤ 16°C,,True
+L_9f024d1601f21ba97435,653,668,$3152\text{ m}$,3152 m,,True
+L_9f024d1601f21ba97435,1087,1105,$8\text{ million}$,8 million,,True
+L_9f024d1601f21ba97435,2050,2078,$A \approx 1.13\text{ km}^2$,A ≈ 1.13 km²,,True
+L_9f024d1601f21ba97435,3280,3295,$120\text{ km}$,120 km,,True
+L_83a32d712938e55c3061,20,24,$24$,24,,True
+L_83a32d712938e55c3061,190,205,$2640\text{ m}$,2640 m,,True
+L_83a32d712938e55c3061,543,561,$14^\circ\text{C}$,14°C,,True
+L_83a32d712938e55c3061,594,611,$8^\circ\text{C}$,8°C,,True
+L_83a32d712938e55c3061,638,656,$19^\circ\text{C}$,19°C,,True
+L_83a32d712938e55c3061,1168,1185,$2950\text{ COP}$,2950 COP,,True
+L_83a32d712938e55c3061,2195,2210,$3000\text{ m}$,3000 m,,True
+L_83a32d712938e55c3061,2325,2341,$7:00\text{ AM}$,7:00 AM,,True
+L_83a32d712938e55c3061,2345,2361,$2:00\text{ PM}$,2:00 PM,,True
+L_83a32d712938e55c3061,2384,2399,$120\text{ km}$,120 km,,True
+L_83a32d712938e55c3061,2865,2869,$45$,45,,True
+L_27093cd08f0d2db57654,10,30,$2640\text{ meters}$,2640 meters,,True
+L_27093cd08f0d2db57654,786,804,$14^\circ\text{C}$,14°C,,True
+L_27093cd08f0d2db57654,2857,2880,$120\text{ kilometers}$,120 kilometers,,True
+L_33930db500f3ad98ff67,206,227,"$2,640\text{ meters}$","2,640 meters",,True
+L_33930db500f3ad98ff67,293,311,$14^\circ\text{C}$,14°C,,True
+L_33930db500f3ad98ff67,1310,1338,$P(\text{rain}) \approx 0.8$,P(rain) ≈ 0.8,,True
+L_33930db500f3ad98ff67,2791,2814,$120\text{ kilometers}$,120 kilometers,,True
+L_63f9c741a980ef96657e,527,548,"$2,600\text{ meters}$","2,600 meters",,True
+L_63f9c741a980ef96657e,635,652,$8^\circ\text{C}$,8°C,,True
+L_63f9c741a980ef96657e,686,704,$19^\circ\text{C}$,19°C,,True
+L_63f9c741a980ef96657e,2004,2027,$120\text{ kilometers}$,120 kilometers,,True
+L_bbde9e09df2c4e37c89d,3,7,$70$,70,,True
+L_bbde9e09df2c4e37c89d,147,154,"$2,640$","2,640",,True
+L_bbde9e09df2c4e37c89d,1106,1124,$14^\circ\text{C}$,14°C,,True
+L_6c8a1a00a0aea1c93eb0,3,7,$72$,72,,True
+L_6c8a1a00a0aea1c93eb0,228,235,"$2,640$","2,640",,True
+L_6c8a1a00a0aea1c93eb0,288,304,$6:00\text{ am}$,6:00 am,,True
+L_6c8a1a00a0aea1c93eb0,1713,1727,$1930\text{s}$,1930s,,True
+L_de51ee784107bb8e8c39,281,299,$12^\circ\text{C}$,12°C,,True
+L_de51ee784107bb8e8c39,3106,3121,$3152\text{ m}$,3152 m,,True
+L_de51ee784107bb8e8c39,3208,3223,$2640\text{ m}$,2640 m,,True
+L_fec58885ab260b1e4b88,226,232,$2640$,2640,,True
+L_fec58885ab260b1e4b88,549,567,$11^\circ\text{C}$,11°C,,True
+L_fec58885ab260b1e4b88,966,984,$18^\circ\text{C}$,18°C,,True
+L_fec58885ab260b1e4b88,2513,2516,$8$,8,,True
+L_2626f836a6db167a41d6,218,239,"$2,640\text{ meters}$","2,640 meters",,True
+L_2626f836a6db167a41d6,241,260,"$8,660\text{ feet}$","8,660 feet",,True
+L_2626f836a6db167a41d6,742,760,$14^\circ\text{C}$,14°C,,True
+L_2626f836a6db167a41d6,762,780,$57^\circ\text{F}$,57°F,,True
+L_2626f836a6db167a41d6,1166,1187,"$3,152\text{ meters}$","3,152 meters",,True
+L_2626f836a6db167a41d6,1189,1209,"$10,341\text{ feet}$","10,341 feet",,True
+L_2626f836a6db167a41d6,1260,1323,"$$
+\Delta h = 3,152\text{ m} - 2,640\text{ m} = 512\text{ m}
+$$","
+Δ h = 3,152 m - 2,640 m = 512 m
+",,True
+L_2626f836a6db167a41d6,1621,1644,$120\text{ kilometers}$,120 kilometers,,True
+L_a6c37aa16c1012f2d437,342,363,"$2,640\text{ meters}$","2,640 meters",,True
+L_a6c37aa16c1012f2d437,365,384,"$8,660\text{ feet}$","8,660 feet",,True
+L_a6c37aa16c1012f2d437,460,478,$14^\circ\text{C}$,14°C,,True
+L_a6c37aa16c1012f2d437,480,498,$57^\circ\text{F}$,57°F,,True
+L_a6c37aa16c1012f2d437,1210,1215,$C_a$,C_a,,True
+L_a6c37aa16c1012f2d437,1250,1255,$C_r$,C_r,,True
+L_a6c37aa16c1012f2d437,1990,1993,$V$,V,,True
+L_a6c37aa16c1012f2d437,2035,2040,$k^3$,k³,,True
+L_a6c37aa16c1012f2d437,2047,2054,$k > 1$,k > 1,,True
+L_a6c37aa16c1012f2d437,2433,2454,"$3,152\text{ meters}$","3,152 meters",,True
+L_a6c37aa16c1012f2d437,2507,2568,"$$\Delta h = 3,152\text{ m} - 2,640\text{ m} = 512\text{ m}$$","Δ h = 3,152 m - 2,640 m = 512 m",,True
+L_a6c37aa16c1012f2d437,2847,2870,$120\text{ kilometers}$,120 kilometers,,True
+L_c96ac33aa1f36d9e938f,221,242,"$2,640\text{ meters}$","2,640 meters",,True
+L_c96ac33aa1f36d9e938f,1305,1326,"$3,152\text{ meters}$","3,152 meters",,True
+L_c96ac33aa1f36d9e938f,2464,2487,$120\text{ kilometers}$,120 kilometers,,True
+L_67089d9f8e80b41ccc2c,241,262,"$2,640\text{ meters}$","2,640 meters",,True
+L_67089d9f8e80b41ccc2c,537,555,$14^\circ\text{C}$,14°C,,True
+L_67089d9f8e80b41ccc2c,559,577,$15^\circ\text{C}$,15°C,,True
+L_67089d9f8e80b41ccc2c,1794,1815,"$3,152\text{ meters}$","3,152 meters",,True
+L_67089d9f8e80b41ccc2c,2762,2785,$120\text{ kilometers}$,120 kilometers,,True
+L_399bc856596fb768c487,597,618,"$2,640\text{ meters}$","2,640 meters",,True
+L_399bc856596fb768c487,620,639,"$8,660\text{ feet}$","8,660 feet",,True
+L_008f57a5c90846143c3f,184,205,"$2,640\text{ meters}$","2,640 meters",,True
+L_008f57a5c90846143c3f,280,298,$14^\circ\text{C}$,14°C,,True
+L_008f57a5c90846143c3f,2630,2651,"$3,152\text{ meters}$","3,152 meters",,True
+L_12ffef430a804dac4498,904,922,$14^\circ\text{C}$,14°C,,True
+L_12ffef430a804dac4498,924,942,$57^\circ\text{F}$,57°F,,True
+L_12ffef430a804dac4498,2171,2194,$120\text{ kilometers}$,120 kilometers,,True
+L_12ffef430a804dac4498,2743,2764,"$3,152\text{ meters}$","3,152 meters",,True
+L_9dcaeee8202268c639d8,163,184,"$2,640\text{ meters}$","2,640 meters",,True
+L_9dcaeee8202268c639d8,1966,1989,$120\text{ kilometers}$,120 kilometers,,True
+L_28e2da31b606b6d92aea,26,29,$4$,4,,True
+L_28e2da31b606b6d92aea,122,129,"$2,640$","2,640",,True
+L_28e2da31b606b6d92aea,815,833,$90^\circ\text{C}$,90°C,,True
+L_28e2da31b606b6d92aea,1103,1106,$8$,8,,True
+L_28e2da31b606b6d92aea,1305,1308,$7$,7,,True
+L_28e2da31b606b6d92aea,1778,1782,$93$,93,,True
+L_28e2da31b606b6d92aea,2290,2295,$120$,120,,True
+L_28e2da31b606b6d92aea,2341,2344,$7$,7,,True
+L_28e2da31b606b6d92aea,2635,2642,"$1,605$","1,605",,True
+L_28e2da31b606b6d92aea,2713,2720,"$3,152$","3,152",,True
+L_28e2da31b606b6d92aea,3113,3116,$5$,5,,True
+L_b11488ad5f02ba547a7c,244,251,"$2,640$","2,640",,True
+L_b11488ad5f02ba547a7c,414,431,$8^\circ\text{C}$,8°C,,True
+L_b11488ad5f02ba547a7c,435,453,$19^\circ\text{C}$,19°C,,True
+L_b11488ad5f02ba547a7c,1568,1582,$7^{\text{a}}$,7ᵃ,,True
+L_b11488ad5f02ba547a7c,2104,2119,$120\text{ km}$,120 km,,True
+L_b11488ad5f02ba547a7c,2156,2170,$7^{\text{a}}$,7ᵃ,,True
+L_b11488ad5f02ba547a7c,3350,3357,"$3,152$","3,152",,True
+L_c0e084482f48ff65313a,178,184,$2600$,2600,,True
+L_c0e084482f48ff65313a,1936,1951,$120\text{ km}$,120 km,,True
+L_4bbc5e6ce6141a82a98e,122,153,"$h \approx 2,640\text{ meters}$","h ≈ 2,640 meters",,True
+L_4bbc5e6ce6141a82a98e,228,231,$T$,T,,True
+L_4bbc5e6ce6141a82a98e,264,282,$14^\circ\text{C}$,14°C,,True
+L_4bbc5e6ce6141a82a98e,2017,2040,$120\text{ kilometers}$,120 kilometers,,True
+L_da007be82ef84525448f,144,165,"$2,640\text{ meters}$","2,640 meters",,True
+L_da007be82ef84525448f,3235,3251,$7:00\text{ AM}$,7:00 AM,,True
+L_da007be82ef84525448f,3255,3271,$2:00\text{ PM}$,2:00 PM,,True
+L_da007be82ef84525448f,3298,3321,$120\text{ kilometers}$,120 kilometers,,True
+L_4bfe370a0b796c9a8b66,35,60,"$h = 2,640\text{ meters}$","h = 2,640 meters",,True
+L_4bfe370a0b796c9a8b66,2294,2317,$120\text{ kilometers}$,120 kilometers,,True
+L_4bfe370a0b796c9a8b66,2972,2988,$s \approx 15\%$,s ≈ 15%,,True
+L_68d8f1ab084a19da4e30,276,297,"$2,640\text{ meters}$","2,640 meters",,True
+L_68d8f1ab084a19da4e30,1219,1222,$x$,x,,True
+L_68d8f1ab084a19da4e30,1307,1310,$y$,y,,True
+L_68d8f1ab084a19da4e30,2850,2873,$120\text{ kilometers}$,120 kilometers,,True
+L_138e69bf50cae015324d,787,803,"$P = COP\,2,950$","P = COP 2,950",,True
+L_138e69bf50cae015324d,878,945,"$$
+\text{Monthly Cost} = 2 \times 26 \times 2,950 = COP\,153,400
+$$","
+Monthly Cost = 2 × 26 × 2,950 = COP 153,400
+",,True
+L_138e69bf50cae015324d,995,1011,"$COP\,1,300,000$","COP 1,300,000",,True
+L_138e69bf50cae015324d,1048,1056,$11.8\%$,11.8%,,True
+L_e4cd25af1eddd531ed97,660,669,"$\$3,250$","$3,250",,True
+L_e4cd25af1eddd531ed97,685,693,$\$0.80$,$0.80,,True
+L_e4cd25af1eddd531ed97,1603,1615,"$\$12{,}000$","$12,000",,True
+L_e4cd25af1eddd531ed97,2516,2525,"$1{,}605$","1,605",,True
+L_328ae33238175130a507,285,311,"$h \approx 2,800\text{ m}$","h ≈ 2,800 m",,True
+L_328ae33238175130a507,340,356,$4:30\text{ AM}$,4:30 AM,,True
+L_328ae33238175130a507,383,410,$T \approx 8^\circ\text{C}$,T ≈ 8°C,,True
+L_328ae33238175130a507,1080,1120,$t \approx 1.5\text{ to }2\text{ hours}$,t ≈ 1.5 to 2 hours,,True
+L_328ae33238175130a507,1154,1190,$T_{\text{travel}} = 4\text{ hours}$,T_travel = 4 hours,,True
+L_328ae33238175130a507,1292,1321,"$W \approx 43,000\text{ COP}$","W ≈ 43,000 COP",,True
+L_328ae33238175130a507,1372,1390,"$5,900\text{ COP}$","5,900 COP",,True
+L_328ae33238175130a507,1406,1414,$13.7\%$,13.7%,,True
+L_328ae33238175130a507,1438,1507,"$$\text{Transport Cost Share} = \frac{5,900}{43,000} \approx 13.7\%$$","Transport Cost Share = (5,900)/(43,000) ≈ 13.7%",,True
+L_328ae33238175130a507,2208,2227,"$12,000\text{ COP}$","12,000 COP",,True
+L_328ae33238175130a507,2769,2785,"$3,152\text{ m}$","3,152 m",,True
+L_4b7eea5da7eeb1761d5c,1092,1115,"$W = 43,000\text{ COP}$","W = 43,000 COP",,True
+L_4b7eea5da7eeb1761d5c,1199,1217,"$2,950\text{ COP}$","2,950 COP",,True
+L_4b7eea5da7eeb1761d5c,1319,1322,$F$,F,,True
+L_4b7eea5da7eeb1761d5c,1369,1422,"$$
+F = \frac{2 \times 2,950}{43,000} \approx 0.137
+$$","
+F = (2 × 2,950)/(43,000) ≈ 0.137
+",,True
+L_4b7eea5da7eeb1761d5c,1442,1450,$13.7\%$,13.7%,,True
+L_4b7eea5da7eeb1761d5c,2170,2189,"$10,000\text{ COP}$","10,000 COP",,True
+L_d98c04eae32093ec66c1,57,78,"$2,640\text{ meters}$","2,640 meters",,True
+L_d98c04eae32093ec66c1,635,652,$9^\circ\text{C}$,9°C,,True
+L_d98c04eae32093ec66c1,656,674,$12^\circ\text{C}$,12°C,,True
+L_d98c04eae32093ec66c1,1749,1789,"$\$18,000\text{ to }\$22,000\text{ COP}$","$18,000 to $22,000 COP",,True
+L_d98c04eae32093ec66c1,1798,1834,$\$4.50\text{ to }\$5.50\text{ USD}$,$4.50 to $5.50 USD,,True
+L_d98c04eae32093ec66c1,2765,2788,$120\text{ kilometers}$,120 kilometers,,True
+L_a8719bf15d6b7e3fc38c,410,426,$6:00\text{ AM}$,6:00 AM,,True
+L_a8719bf15d6b7e3fc38c,467,484,$9^\circ\text{C}$,9°C,,True
+L_a8719bf15d6b7e3fc38c,952,956,$40$,40,,True
+L_a8719bf15d6b7e3fc38c,960,964,$60$,60,,True
+L_a8719bf15d6b7e3fc38c,1329,1339,"$15{,}000$","15,000",,True
+L_a8719bf15d6b7e3fc38c,1343,1353,"$20{,}000$","20,000",,True
+L_a8719bf15d6b7e3fc38c,1379,1384,$\$4$,$4,,True
+L_a8719bf15d6b7e3fc38c,1388,1393,$\$5$,$5,,True
+L_a8719bf15d6b7e3fc38c,2731,2754,$120\text{ kilometers}$,120 kilometers,,True
+L_a8719bf15d6b7e3fc38c,2853,2869,$7:00\text{ AM}$,7:00 AM,,True
+L_a8719bf15d6b7e3fc38c,2873,2889,$2:00\text{ PM}$,2:00 PM,,True
+L_a8719bf15d6b7e3fc38c,3392,3415,"$2{,}600\text{ meters}$","2,600 meters",,True
+L_4f4c032e307ffba48546,123,139,$6:00\text{ AM}$,6:00 AM,,True
+L_4f4c032e307ffba48546,227,258,"$h \approx 2,600\text{ meters}$","h ≈ 2,600 meters",,True
+L_4f4c032e307ffba48546,980,1000,"$\$2,950\text{ COP}$","$2,950 COP",,True
+L_4f4c032e307ffba48546,1267,1284,$12:30\text{ PM}$,12:30 PM,,True
+L_4f4c032e307ffba48546,1452,1473,"$\$16,000\text{ COP}$","$16,000 COP",,True
+L_4f4c032e307ffba48546,1852,1889,"$[9^\circ\text{C}, 19^\circ\text{C}]$","[9°C, 19°C]",,True
+L_4f4c032e307ffba48546,2958,2974,$7:00\text{ AM}$,7:00 AM,,True
+L_4f4c032e307ffba48546,2978,2994,$2:00\text{ PM}$,2:00 PM,,True
+L_4f4c032e307ffba48546,3017,3040,$120\text{ kilometers}$,120 kilometers,,True
+L_4f4c032e307ffba48546,3359,3379,"$\$8,000\text{ COP}$","$8,000 COP",,True
+L_970dedf8396d2bab1887,54,74,$2640\text{ meters}$,2640 meters,,True
+L_970dedf8396d2bab1887,1339,1349,"$\$15,000$","$15,000",,True
+L_970dedf8396d2bab1887,1353,1363,"$\$22,000$","$22,000",,True
+L_970dedf8396d2bab1887,1383,1388,$\$4$,$4,,True
+L_970dedf8396d2bab1887,1392,1400,$\$5.50$,$5.50,,True
+L_970dedf8396d2bab1887,2043,2061,$20^\circ\text{C}$,20°C,,True
+L_970dedf8396d2bab1887,2073,2090,$8^\circ\text{C}$,8°C,,True
+L_970dedf8396d2bab1887,2452,2475,$120\text{ kilometers}$,120 kilometers,,True
+L_b5922a9369166cdc1ab3,1034,1037,$C$,C,,False
+L_b5922a9369166cdc1ab3,1082,1104,"$F = 2,950\text{ COP}$","F = 2,950 COP",,False
+L_b5922a9369166cdc1ab3,1110,1118,$d = 22$,d = 22,,False
+L_b5922a9369166cdc1ab3,1171,1248,"$$
+C = 2 \times d \times F = 2 \times 22 \times 2,950 = 129,800\text{ COP}
+$$","
+C = 2 × d × F = 2 × 22 × 2,950 = 129,800 COP
+",,False
+L_0b5038cefaf3e19a8e5b,352,359,"$2,640$","2,640",,False
+L_0b5038cefaf3e19a8e5b,368,375,"$8,660$","8,660",,False
+L_0b5038cefaf3e19a8e5b,3559,3577,$28^\circ\text{C}$,28°C,,False
+L_0b5038cefaf3e19a8e5b,3579,3597,$82^\circ\text{F}$,82°F,,False
+L_2cb217782db6f5bb3d3d,201,222,"$2,640\text{ meters}$","2,640 meters",,False
+L_9d66a1aa140db60e1bbe,241,257,"$2,600\text{ m}$","2,600 m",,False
+L_9d66a1aa140db60e1bbe,985,990,$100$,100,,False
+L_9d66a1aa140db60e1bbe,1558,1562,$93$,93,,False
+L_9d66a1aa140db60e1bbe,2437,2455,$28^\circ\text{C}$,28°C,,False
+L_4e8886c99b068ee12280,506,524,$14^\circ\text{C}$,14°C,,False
+L_4e8886c99b068ee12280,528,546,$15^\circ\text{C}$,15°C,,False
+L_4e8886c99b068ee12280,836,852,"$2,820\text{ m}$","2,820 m",,False
+L_4e8886c99b068ee12280,3386,3401,$2\text{-hour}$,2-hour,,False
+L_4e8886c99b068ee12280,3636,3654,$28^\circ\text{C}$,28°C,,False
+L_d9eeffe0d85414c58fe4,371,378,"$2,640$","2,640",,False
+L_d9eeffe0d85414c58fe4,2379,2397,$10^\circ\text{C}$,10°C,,False
+L_d9eeffe0d85414c58fe4,2401,2419,$12^\circ\text{C}$,12°C,,False
+L_654a7b6c400809679e16,240,261,"$2,640\text{ meters}$","2,640 meters",,False
+L_654a7b6c400809679e16,1200,1218,$14^\circ\text{C}$,14°C,,False
+L_654a7b6c400809679e16,2839,2858,$500\text{ meters}$,500 meters,,False
+L_49f89ee4437fc8dcdb0c,108,129,"$2,640\text{ meters}$","2,640 meters",,False
+L_8d6839748681f5450e69,1800,1821,"$3,152\text{ meters}$","3,152 meters",,False
+L_88a58ce093f472dc5563,2365,2372,"$3,152$","3,152",,False
+L_0e37336e972d0b2f896b,178,194,"$2,640\text{ m}$","2,640 m",,False
+L_0e37336e972d0b2f896b,2560,2575,$120\text{ km}$,120 km,,False
+L_58257ef06c7f1b14362c,338,368,$h \approx 2600\text{ meters}$,h ≈ 2600 meters,,False
+L_58257ef06c7f1b14362c,452,480,$T \approx 10^\circ\text{C}$,T ≈ 10°C,,False
+L_58257ef06c7f1b14362c,614,639,$\theta \approx 67^\circ$,θ ≈ 67°,,False
+L_8cad1f45068a392029d7,169,190,"$2,640\text{ meters}$","2,640 meters",,False
+L_8cad1f45068a392029d7,1165,1182,$9^\circ\text{C}$,9°C,,False
+L_8cad1f45068a392029d7,1186,1204,$12^\circ\text{C}$,12°C,,False
+L_8cad1f45068a392029d7,2761,2782,$113\text{ hectares}$,113 hectares,,False
+L_8cad1f45068a392029d7,3446,3453,$salat$,salat,,False
+L_6726db7b7bb08fa2783a,343,374,$h \approx 2640 \text{ meters}$,h ≈ 2640  meters,,False
+L_6726db7b7bb08fa2783a,823,851,$T \approx 14^\circ\text{C}$,T ≈ 14°C,,False
+L_6726db7b7bb08fa2783a,1182,1214,$d \approx 8 \text{ kilometers}$,d ≈ 8  kilometers,,False
+L_c437e16a3ea4434625d7,149,170,"$2,640\text{ meters}$","2,640 meters",,False
+L_c437e16a3ea4434625d7,2648,2667,$500\text{ meters}$,500 meters,,False
+L_ed8567fe223c925c599a,239,257,$14^\circ\text{C}$,14°C,,False
+L_ed8567fe223c925c599a,2287,2303,$3152 \text{ m}$,3152  m,,False

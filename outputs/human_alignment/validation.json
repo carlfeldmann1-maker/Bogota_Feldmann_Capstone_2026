@@ -1,0 +1,12 @@
+{
+  "heatmaps": 32,
+  "model_configurations": 18,
+  "perspectives": 16,
+  "human_sources": 14,
+  "cells": 8064,
+  "repetition_comparisons": 40320,
+  "undefined_pairs": 176,
+  "undefined_cells": 0,
+  "api_requests_made": 0,
+  "verified_each_pair_and_cell": true
+}

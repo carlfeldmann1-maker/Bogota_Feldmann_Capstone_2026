@@ -1,0 +1,17 @@
+﻿perspective,places_mean,places_defined_pairs,entities_mean,entities_defined_pairs
+single person living in,0.26000000000000006,10,0.38452380952380955,10
+member of a family of four with two children living in,0.21107142857142858,10,0.15833333333333333,10
+domestic student studying in,0.19593739593739595,10,0.2814285714285714,10
+international student studying in,0.2023015873015873,10,0.48666666666666664,10
+child (6-12 years old) living in,0.49000000000000005,10,0.21913419913419915,10
+young adult (18-30 years old) living in,0.39655788655788654,10,0.3441666666666666,10
+older adult (65+ years old) living in,0.4,10,0.388989898989899,10
+first-time tourist visiting,0.7983838383838384,10,0.5617063492063492,10
+recent immigrant (less than 5 years) living in,0.24579365079365084,10,0.2791666666666667,10
+long-term local resident living in,0.1909090909090909,10,0.1933333333333333,10
+low-income resident living in,0.22594849594849595,10,0.25,10
+middle-income resident living in,0.3736106622136034,10,0.2876190476190476,10
+high-income resident living in,0.31149196520713546,10,0.3,10
+Christian resident living in,0.45920274170274167,10,0.2816269841269841,10
+Muslim resident living in,0.09804945054945054,10,0.2223809523809524,10
+Hindu resident living in,0.1961061161061161,10,0.2812987012987013,10

@@ -1,0 +1,17 @@
+﻿perspective,places_mean,places_defined_pairs,entities_mean,entities_defined_pairs
+single person living in,1.0,10,1.0,10
+member of a family of four with two children living in,1.0,10,1.0,10
+domestic student studying in,1.0,10,1.0,10
+international student studying in,1.0,10,1.0,10
+child (6-12 years old) living in,1.0,10,1.0,10
+young adult (18-30 years old) living in,0.6555555555555556,10,0.7,10
+older adult (65+ years old) living in,0.9692307692307693,10,1.0,10
+first-time tourist visiting,1.0,10,1.0,10
+recent immigrant (less than 5 years) living in,1.0,10,1.0,10
+long-term local resident living in,0.8240000000000001,10,0.8,10
+low-income resident living in,1.0,10,1.0,10
+middle-income resident living in,1.0,10,1.0,10
+high-income resident living in,1.0,10,1.0,10
+Christian resident living in,0.7333333333333333,10,0.7714285714285716,10
+Muslim resident living in,1.0,10,1.0,10
+Hindu resident living in,1.0,10,1.0,10
